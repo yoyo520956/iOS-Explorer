@@ -1,1 +1,15 @@
-aW1wb3J0IEZvdW5kYXRpb24KCnN0cnVjdCBEZXZpY2VJbmZvSXRlbTogSWRlbnRpZmlhYmxlIHsKICAgIGxldCBpZCA9IFVVSUQoKQogICAgbGV0IHRpdGxlOiBTdHJpbmcKICAgIGxldCB2YWx1ZTogU3RyaW5nCiAgICBsZXQgc3lzdGVtSW1hZ2U6IFN0cmluZwp9CgpzdHJ1Y3QgRGV2aWNlSW5mb1NlY3Rpb246IElkZW50aWZpYWJsZSB7CiAgICBsZXQgaWQgPSBVVUlEKCkKICAgIGxldCB0aXRsZTogU3RyaW5nCiAgICBsZXQgc3lzdGVtSW1hZ2U6IFN0cmluZwogICAgbGV0IGl0ZW1zOiBbRGV2aWNlSW5mb0l0ZW1dCn0K
+import Foundation
+
+struct DeviceInfoItem: Identifiable {
+    let id = UUID()
+    let title: String
+    let value: String
+    let systemImage: String
+}
+
+struct DeviceInfoSection: Identifiable {
+    let id = UUID()
+    let title: String
+    let systemImage: String
+    let items: [DeviceInfoItem]
+}
