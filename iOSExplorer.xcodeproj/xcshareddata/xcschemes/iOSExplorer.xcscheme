@@ -1,1 +1,19 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPFNjaGVtZSBMYXN0VXBncmFkZVZlcnNpb24gPSAiMTUwMCIgdmVyc2lvbiA9ICIxLjciPgogICA8QnVpbGRBY3Rpb24gcGFyYWxsZWxpemVCdWlsZGFibGVzID0gIllFUyIgYnVpbGRJbXBsaWNpdERlcGVuZGVuY2llcyA9ICJZRVMiPgogICAgICA8QnVpbGRBY3Rpb25FbnRyaWVzPgogICAgICAgICA8QnVpbGRBY3Rpb25FbnRyeSBidWlsZEZvclRlc3RpbmcgPSAiWUVTIiBidWlsZEZvclJ1bm5pbmcgPSAiWUVTIiBidWlsZEZvclByb2ZpbGluZyA9ICJZRVMiIGJ1aWxkRm9yQXJjaGl2aW5nID0gIllFUyIgYnVpbGRGb3JBbmFseXppbmcgPSAiWUVTIj4KICAgICAgICAgICAgPEJ1aWxkYWJsZVJlZmVyZW5jZSBCdWlsZGFibGVJZGVudGlmaWVyID0gInByaW1hcnkiIEJsdWVwcmludElkZW50aWZpZXIgPSAiNDJBRUZCQUUwMUQyREZEOTgxRjdEQTdEIiBCdWlsZGFibGVOYW1lID0gImlPU0V4cGxvcmVyLmFwcCIgQmx1ZXByaW50TmFtZSA9ICJpT1NFeHBsb3JlciIgUmVmZXJlbmNlZENvbnRhaW5lciA9ICJjb250YWluZXI6aU9TRXhwbG9yZXIueGNvZGVwcm9qIj4KICAgICAgICAgICAgPC9CdWlsZGFibGVSZWZlcmVuY2U+CiAgICAgICAgIDwvQnVpbGRBY3Rpb25FbnRyeT4KICAgICAgPC9CdWlsZEFjdGlvbkVudHJpZXM+CiAgIDwvQnVpbGRBY3Rpb24+CiAgIDxMYXVuY2hBY3Rpb24gYnVpbGRDb25maWd1cmF0aW9uID0gIkRlYnVnIiBzZWxlY3RlZERlYnVnZ2VySWRlbnRpZmllciA9ICJYY29kZS5EZWJ1Z2dlckZvdW5kYXRpb24uRGVidWdnZXIuTExEQiIgc2VsZWN0ZWRMYXVuY2hlcklkZW50aWZpZXIgPSAiWGNvZGUuRGVidWdnZXJGb3VuZGF0aW9uLkxhdW5jaGVyLkxMREIiIGxhdW5jaFN0eWxlID0gIjAiIHVzZUN1c3RvbVdvcmtpbmdEaXJlY3RvcnkgPSAiTk8iIGlnbm9yZXNQZXJzaXN0ZW50U3RhdGVPbkxhdW5jaCA9ICJOTyIgZGVidWdEb2N1bWVudFZlcnNpb25pbmcgPSAiWUVTIiBkZWJ1Z1NlcnZpY2VFeHRlbnNpb24gPSAiaW50ZXJuYWwiIGFsbG93TG9jYXRpb25TaW11bGF0aW9uID0gIllFUyI+CiAgICAgIDxCdWlsZGFibGVQcm9kdWN0UnVubmFibGUgcnVubmFibGVEZWJ1Z2dpbmdNb2RlID0gIjAiPgogICAgICAgICA8QnVpbGRhYmxlUmVmZXJlbmNlIEJ1aWxkYWJsZUlkZW50aWZpZXIgPSAicHJpbWFyeSIgQmx1ZXByaW50SWRlbnRpZmllciA9ICI0MkFFRkJBRTAxRDJERkQ5ODFGN0RBN0QiIEJ1aWxkYWJsZU5hbWUgPSAiaU9TRXhwbG9yZXIuYXBwIiBCbHVlcHJpbnROYW1lID0gImlPU0V4cGxvcmVyIiBSZWZlcmVuY2VkQ29udGFpbmVyID0gImNvbnRhaW5lcjppT1NFeHBsb3Jlci54Y29kZXByb2oiPgogICAgICAgICA8L0J1aWxkYWJsZVJlZmVyZW5jZT4KICAgICAgPC9CdWlsZGFibGVQcm9kdWN0UnVubmFibGU+CiAgIDwvTGF1bmNoQWN0aW9uPgogICA8QXJjaGl2ZUFjdGlvbiBidWlsZENvbmZpZ3VyYXRpb24gPSAiUmVsZWFzZSIgcmV2ZWFsQXJjaGl2ZUluT3JnYW5pemVyID0gIllFUyI+CiAgIDwvQXJjaGl2ZUFjdGlvbj4KPC9TY2hlbWU+Cg==
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme LastUpgradeVersion = "1500" version = "1.7">
+   <BuildAction parallelizeBuildables = "YES" buildImplicitDependencies = "YES">
+      <BuildActionEntries>
+         <BuildActionEntry buildForTesting = "YES" buildForRunning = "YES" buildForProfiling = "YES" buildForArchiving = "YES" buildForAnalyzing = "YES">
+            <BuildableReference BuildableIdentifier = "primary" BlueprintIdentifier = "42AEFBAE01D2DFD981F7DA7D" BuildableName = "iOSExplorer.app" BlueprintName = "iOSExplorer" ReferencedContainer = "container:iOSExplorer.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <LaunchAction buildConfiguration = "Debug" selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB" launchStyle = "0" useCustomWorkingDirectory = "NO" ignoresPersistentStateOnLaunch = "NO" debugDocumentVersioning = "YES" debugServiceExtension = "internal" allowLocationSimulation = "YES">
+      <BuildableProductRunnable runnableDebuggingMode = "0">
+         <BuildableReference BuildableIdentifier = "primary" BlueprintIdentifier = "42AEFBAE01D2DFD981F7DA7D" BuildableName = "iOSExplorer.app" BlueprintName = "iOSExplorer" ReferencedContainer = "container:iOSExplorer.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </LaunchAction>
+   <ArchiveAction buildConfiguration = "Release" revealArchiveInOrganizer = "YES">
+   </ArchiveAction>
+</Scheme>
