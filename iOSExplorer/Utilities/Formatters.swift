@@ -1,1 +1,17 @@
-aW1wb3J0IEZvdW5kYXRpb24KCmVudW0gQXBwRm9ybWF0dGVycyB7CiAgICBzdGF0aWMgZnVuYyBieXRlcyhfIHZhbHVlOiBJbnQ2NCkgLT4gU3RyaW5nIHsKICAgICAgICBCeXRlQ291bnRGb3JtYXR0ZXIuc3RyaW5nKGZyb21CeXRlQ291bnQ6IHZhbHVlLCBjb3VudFN0eWxlOiAuZmlsZSkKICAgIH0KICAgIHN0YXRpYyBmdW5jIGRhdGUoXyBkYXRlOiBEYXRlKSAtPiBTdHJpbmcgewogICAgICAgIGxldCBmID0gRGF0ZUZvcm1hdHRlcigpCiAgICAgICAgZi5sb2NhbGUgPSBMb2NhbGUoaWRlbnRpZmllcjogInpoX0NOIikKICAgICAgICBmLmRhdGVGb3JtYXQgPSAieXl5eeW5tE3mnIhk5pelIEhIOm1tIgogICAgICAgIHJldHVybiBmLnN0cmluZyhmcm9tOiBkYXRlKQogICAgfQogICAgc3RhdGljIGZ1bmMgcGVyY2VudChfIHVzZWQ6IEludDY0LCBfIHRvdGFsOiBJbnQ2NCkgLT4gRG91YmxlIHsKICAgICAgICBndWFyZCB0b3RhbCA+IDAgZWxzZSB7IHJldHVybiAwIH0KICAgICAgICByZXR1cm4gRG91YmxlKHVzZWQpIC8gRG91YmxlKHRvdGFsKQogICAgfQp9Cg==
+import Foundation
+
+enum AppFormatters {
+    static func bytes(_ value: Int64) -> String {
+        ByteCountFormatter.string(fromByteCount: value, countStyle: .file)
+    }
+    static func date(_ date: Date) -> String {
+        let f = DateFormatter()
+        f.locale = Locale(identifier: "zh_CN")
+        f.dateFormat = "yyyy年M月d日 HH:mm"
+        return f.string(from: date)
+    }
+    static func percent(_ used: Int64, _ total: Int64) -> Double {
+        guard total > 0 else { return 0 }
+        return Double(used) / Double(total)
+    }
+}
