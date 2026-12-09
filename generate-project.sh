@@ -1,1 +1,10 @@
-IyEvYmluL3NoCiMg5Y+v6YCJ6ISa5pys77ya5Zyo6KOF5pyJIFhjb2RlR2VuIOeahCBNYWMg5LiK77yM5qC55o2uIHByb2plY3QueW1sIOmHjeaWsOeUn+aIkCAueGNvZGVwcm9qCiMg5LuT5bqT5Lit5bey5YyF5ZCr55Sf5oiQ5aW955qEIGlPU0V4cGxvcmVyLnhjb2RlcHJvau+8jENJIOS4jeS+nei1luacrOiEmuacrOOAggpzZXQgLWUKaWYgY29tbWFuZCAtdiB4Y29kZWdlbiA+L2Rldi9udWxsIDI+JjE7IHRoZW4KICB4Y29kZWdlbiBnZW5lcmF0ZQogIGVjaG8gIuW3suagueaNriBwcm9qZWN0LnltbCDph43mlrDnlJ/miJDlt6XnqIsiCmVsc2UKICBlY2hvICLmnKrlronoo4UgWGNvZGVHZW7vvIjlj6/miafooYwgYnJldyBpbnN0YWxsIHhjb2RlZ2Vu77yJ77yM55u05o6l5L2/55So5LuT5bqT6Ieq5bim55qEIGlPU0V4cGxvcmVyLnhjb2RlcHJvaiDljbPlj68iCmZpCg==
+#!/bin/sh
+# 可选脚本：在装有 XcodeGen 的 Mac 上，根据 project.yml 重新生成 .xcodeproj
+# 仓库中已包含生成好的 iOSExplorer.xcodeproj，CI 不依赖本脚本。
+set -e
+if command -v xcodegen >/dev/null 2>&1; then
+  xcodegen generate
+  echo "已根据 project.yml 重新生成工程"
+else
+  echo "未安装 XcodeGen（可执行 brew install xcodegen），直接使用仓库自带的 iOSExplorer.xcodeproj 即可"
+fi
