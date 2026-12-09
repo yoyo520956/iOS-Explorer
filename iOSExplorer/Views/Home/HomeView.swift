@@ -1,1 +1,92 @@
-aW1wb3J0IFN3aWZ0VUkKaW1wb3J0IFVJS2l0CgpzdHJ1Y3QgSG9tZVZpZXc6IFZpZXcgewogICAgQFN0YXRlIHByaXZhdGUgdmFyIGJhdHRlcnlMZXZlbDogRmxvYXQgPSBVSURldmljZS5jdXJyZW50LmJhdHRlcnlMZXZlbAogICAgcHJpdmF0ZSB2YXIgdG90YWwgPSBEZXZpY2VJbmZvU2VydmljZS50b3RhbFN0b3JhZ2UKICAgIHByaXZhdGUgdmFyIGZyZWUgPSBEZXZpY2VJbmZvU2VydmljZS5mcmVlU3RvcmFnZQogICAgcHJpdmF0ZSB2YXIgdXNlZDogSW50NjQgeyBtYXgoMCwgdG90YWwgLSBmcmVlKSB9CiAgICBwcml2YXRlIHZhciBzdG9yYWdlRnJhY3Rpb246IERvdWJsZSB7IEFwcEZvcm1hdHRlcnMucGVyY2VudCh1c2VkLCB0b3RhbCkgfQoKICAgIHZhciBib2R5OiBzb21lIFZpZXcgewogICAgICAgIE5hdmlnYXRpb25TdGFjayB7CiAgICAgICAgICAgIFNjcm9sbFZpZXcgewogICAgICAgICAgICAgICAgVlN0YWNrKHNwYWNpbmc6IDE2KSB7CiAgICAgICAgICAgICAgICAgICAgaGVhZGVyQ2FyZAogICAgICAgICAgICAgICAgICAgIHN0b3JhZ2VDYXJkCiAgICAgICAgICAgICAgICAgICAgTGF6eVZHcmlkKGNvbHVtbnM6IFtHcmlkSXRlbSguZmxleGlibGUoKSksIEdyaWRJdGVtKC5mbGV4aWJsZSgpKV0sIHNwYWNpbmc6IDE2KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGluZm9DYXJkKGljb246ICJtZW1vcnljaGlwLmZpbGwiLCBjb2xvcjogLnB1cnBsZSwgdGl0bGU6ICLmgLvlhoXlrZgiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZTogQXBwRm9ybWF0dGVycy5ieXRlcyhJbnQ2NChQcm9jZXNzSW5mby5wcm9jZXNzSW5mby5waHlzaWNhbE1lbW9yeSkpKQogICAgICAgICAgICAgICAgICAgICAgICBpbmZvQ2FyZChpY29uOiBiYXR0ZXJ5TGV2ZWwgPCAwID8gImJhdHRlcnkuMCIgOiAiYmF0dGVyeS43NSIsIGNvbG9yOiAuZ3JlZW4sIHRpdGxlOiAi55S15rGg55S16YePIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWU6IGJhdHRlcnlMZXZlbCA8IDAgPyAi5pyq55+lIiA6ICJcKEludChiYXR0ZXJ5TGV2ZWwgKiAxMDApKSUiKQogICAgICAgICAgICAgICAgICAgICAgICBpbmZvQ2FyZChpY29uOiAiY3B1LmZpbGwiLCBjb2xvcjogLm9yYW5nZSwgdGl0bGU6ICLlpITnkIblmagiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZTogIlwoUHJvY2Vzc0luZm8ucHJvY2Vzc0luZm8ucHJvY2Vzc29yQ291bnQpIOaguCDCtyBhcm02NCIpCiAgICAgICAgICAgICAgICAgICAgICAgIGluZm9DYXJkKGljb246ICJkaXNwbGF5IiwgY29sb3I6IC5waW5rLCB0aXRsZTogIuWxj+W5leWIt+aWsOeOhyIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlOiAiXChVSVNjcmVlbi5tYWluLm1heGltdW1GcmFtZXNQZXJTZWNvbmQpIEh6IikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdGlwc0NhcmQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5wYWRkaW5nKCkKICAgICAgICAgICAgfQogICAgICAgICAgICAuYmFja2dyb3VuZChDb2xvciguc3lzdGVtR3JvdXBlZEJhY2tncm91bmQpKQogICAgICAgICAgICAubmF2aWdhdGlvblRpdGxlKCJpT1Mg5o6i57Si6ICFIikKICAgICAgICAgICAgLm9uQXBwZWFyIHsKICAgICAgICAgICAgICAgIFVJRGV2aWNlLmN1cnJlbnQuaXNCYXR0ZXJ5TW9uaXRvcmluZ0VuYWJsZWQgPSB0cnVlCiAgICAgICAgICAgICAgICBiYXR0ZXJ5TGV2ZWwgPSBVSURldmljZS5jdXJyZW50LmJhdHRlcnlMZXZlbAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgdmFyIGhlYWRlckNhcmQ6IHNvbWUgVmlldyB7CiAgICAgICAgWlN0YWNrKGFsaWdubWVudDogLmJvdHRvbUxlYWRpbmcpIHsKICAgICAgICAgICAgTGluZWFyR3JhZGllbnQoY29sb3JzOiBbLmJsdWUsIC5wdXJwbGUsIC5pbmRpZ29dLCBzdGFydFBvaW50OiAudG9wTGVhZGluZywgZW5kUG9pbnQ6IC5ib3R0b21UcmFpbGluZykKICAgICAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDYpIHsKICAgICAgICAgICAgICAgIEltYWdlKHN5c3RlbU5hbWU6ICJpcGhvbmUuZ2VuMyIpLmZvbnQoLnN5c3RlbShzaXplOiAzNikpLmZvcmVncm91bmRTdHlsZSgud2hpdGUub3BhY2l0eSgwLjkpKQogICAgICAgICAgICAgICAgVGV4dChVSURldmljZS5jdXJyZW50Lm5hbWUpLmZvbnQoLnRpdGxlMi5ib2xkKCkpLmZvcmVncm91bmRTdHlsZSgud2hpdGUpCiAgICAgICAgICAgICAgICBUZXh0KCJcKERldmljZUluZm9TZXJ2aWNlLm1hY2hpbmVJZGVudGlmaWVyKSDCtyBcKFVJRGV2aWNlLmN1cnJlbnQuc3lzdGVtTmFtZSkgXChVSURldmljZS5jdXJyZW50LnN5c3RlbVZlcnNpb24pIikKICAgICAgICAgICAgICAgICAgICAuZm9udCguc3ViaGVhZGxpbmUpLmZvcmVncm91bmRTdHlsZSgud2hpdGUub3BhY2l0eSgwLjg1KSkKICAgICAgICAgICAgfS5wYWRkaW5nKDIwKQogICAgICAgIH0KICAgICAgICAuZnJhbWUoaGVpZ2h0OiAxNzApLmNsaXBTaGFwZShSb3VuZGVkUmVjdGFuZ2xlKGNvcm5lclJhZGl1czogMjQpKS5zaGFkb3coY29sb3I6IC5ibHVlLm9wYWNpdHkoMC4zKSwgcmFkaXVzOiAxMiwgeTogNikKICAgIH0KCiAgICBwcml2YXRlIHZhciBzdG9yYWdlQ2FyZDogc29tZSBWaWV3IHsKICAgICAgICBIU3RhY2soc3BhY2luZzogMjApIHsKICAgICAgICAgICAgWlN0YWNrIHsKICAgICAgICAgICAgICAgIENpcmNsZSgpLnN0cm9rZShDb2xvci5ibHVlLm9wYWNpdHkoMC4xNSksIGxpbmVXaWR0aDogMTIpCiAgICAgICAgICAgICAgICBDaXJjbGUoKS50cmltKGZyb206IDAsIHRvOiBzdG9yYWdlRnJhY3Rpb24pCiAgICAgICAgICAgICAgICAgICAgLnN0cm9rZShMaW5lYXJHcmFkaWVudChjb2xvcnM6IFsuYmx1ZSwgLnB1cnBsZV0sIHN0YXJ0UG9pbnQ6IC50b3AsIGVuZFBvaW50OiAuYm90dG9tKSwgc3R5bGU6IFN0cm9rZVN0eWxlKGxpbmVXaWR0aDogMTIsIGxpbmVDYXA6IC5yb3VuZCkpCiAgICAgICAgICAgICAgICAgICAgLnJvdGF0aW9uRWZmZWN0KC5kZWdyZWVzKC05MCkpCiAgICAgICAgICAgICAgICBWU3RhY2sgeyBUZXh0KFN0cmluZyhmb3JtYXQ6ICIlLjBmJSUiLCBzdG9yYWdlRnJhY3Rpb24gKiAxMDApKS5mb250KC50aXRsZTMuYm9sZCgpKTsgVGV4dCgi5bey55SoIikuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpIH0KICAgICAgICAgICAgfS5mcmFtZSh3aWR0aDogMTEwLCBoZWlnaHQ6IDExMCkKICAgICAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDgpIHsKICAgICAgICAgICAgICAgIFRleHQoIuWtmOWCqOepuumXtCIpLmZvbnQoLmhlYWRsaW5lKQogICAgICAgICAgICAgICAgTGFiZWwoIuaAu+WuuemHjyBcKEFwcEZvcm1hdHRlcnMuYnl0ZXModG90YWwpKSIsIHN5c3RlbUltYWdlOiAiaW50ZXJuYWxkcml2ZSIpCiAgICAgICAgICAgICAgICBMYWJlbCgi5bey5L2/55SoIFwoQXBwRm9ybWF0dGVycy5ieXRlcyh1c2VkKSkiLCBzeXN0ZW1JbWFnZTogImNoYXJ0LnBpZS5maWxsIikKICAgICAgICAgICAgICAgIExhYmVsKCLlj6/nlKggXChBcHBGb3JtYXR0ZXJzLmJ5dGVzKGZyZWUpKSIsIHN5c3RlbUltYWdlOiAiY2hlY2ttYXJrLmNpcmNsZS5maWxsIikuZm9yZWdyb3VuZFN0eWxlKC5ncmVlbikKICAgICAgICAgICAgfS5mb250KC5zdWJoZWFkbGluZSkKICAgICAgICAgICAgU3BhY2VyKCkKICAgICAgICB9CiAgICAgICAgLnBhZGRpbmcoMjApLmJhY2tncm91bmQoQ29sb3IoLnNlY29uZGFyeVN5c3RlbUdyb3VwZWRCYWNrZ3JvdW5kKSkuY2xpcFNoYXBlKFJvdW5kZWRSZWN0YW5nbGUoY29ybmVyUmFkaXVzOiAyNCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIGluZm9DYXJkKGljb246IFN0cmluZywgY29sb3I6IENvbG9yLCB0aXRsZTogU3RyaW5nLCB2YWx1ZTogU3RyaW5nKSAtPiBzb21lIFZpZXcgewogICAgICAgIFZTdGFjayhhbGlnbm1lbnQ6IC5sZWFkaW5nLCBzcGFjaW5nOiAxMCkgewogICAgICAgICAgICBJbWFnZShzeXN0ZW1OYW1lOiBpY29uKS5mb250KC50aXRsZTIpLmZvcmVncm91bmRTdHlsZShjb2xvcikKICAgICAgICAgICAgVGV4dCh0aXRsZSkuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpCiAgICAgICAgICAgIFRleHQodmFsdWUpLmZvbnQoLmhlYWRsaW5lKS5saW5lTGltaXQoMikubWluaW11bVNjYWxlRmFjdG9yKDAuOCkKICAgICAgICB9CiAgICAgICAgLmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHksIGFsaWdubWVudDogLmxlYWRpbmcpLnBhZGRpbmcoMTYpCiAgICAgICAgLmJhY2tncm91bmQoQ29sb3IoLnNlY29uZGFyeVN5c3RlbUdyb3VwZWRCYWNrZ3JvdW5kKSkuY2xpcFNoYXBlKFJvdW5kZWRSZWN0YW5nbGUoY29ybmVyUmFkaXVzOiAyMCkpCiAgICB9CgogICAgcHJpdmF0ZSB2YXIgdGlwc0NhcmQ6IHNvbWUgVmlldyB7CiAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDgpIHsKICAgICAgICAgICAgTGFiZWwoIuS9v+eUqOWwj+i0tOWjqyIsIHN5c3RlbUltYWdlOiAibGlnaHRidWxiLmZpbGwiKS5mb250KC5oZWFkbGluZSkuZm9yZWdyb3VuZFN0eWxlKC5vcmFuZ2UpCiAgICAgICAgICAgIFRleHQoIuOAjOaWh+S7tuOAjemhteeuoeeQhueahOaYr+acrOW6lOeUqOaymeebkuWGheeahOecn+WunuaWh+S7tu+8m+OAjOebuOacuuOAjeaLjeeahOeFp+eJh+S8muWQjOaXtuWtmOWIsOW6lOeUqOWGheaWh+S7tuWkueWSjOezu+e7n+ebuOWGjO+8m+OAjOehrOS7tuOAjemhteWPr+afpeeci+ezu+e7n+WFrOW8gOeahOWFqOmDqOiuvuWkh+S/oeaBr++8jOeCueS7u+aEj+S4gOihjOWNs+WPr+WkjeWItuOAgiIpCiAgICAgICAgICAgICAgICAuZm9udCguc3ViaGVhZGxpbmUpLmZvcmVncm91bmRTdHlsZSguc2Vjb25kYXJ5KQogICAgICAgIH0KICAgICAgICAuZnJhbWUobWF4V2lkdGg6IC5pbmZpbml0eSwgYWxpZ25tZW50OiAubGVhZGluZykucGFkZGluZygyMCkKICAgICAgICAuYmFja2dyb3VuZChDb2xvciguc2Vjb25kYXJ5U3lzdGVtR3JvdXBlZEJhY2tncm91bmQpKS5jbGlwU2hhcGUoUm91bmRlZFJlY3RhbmdsZShjb3JuZXJSYWRpdXM6IDI0KSkKICAgIH0KfQo=
+import SwiftUI
+import UIKit
+
+struct HomeView: View {
+    @State private var batteryLevel: Float = UIDevice.current.batteryLevel
+    private var total = DeviceInfoService.totalStorage
+    private var free = DeviceInfoService.freeStorage
+    private var used: Int64 { max(0, total - free) }
+    private var storageFraction: Double { AppFormatters.percent(used, total) }
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(spacing: 16) {
+                    headerCard
+                    storageCard
+                    LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 16) {
+                        infoCard(icon: "memorychip.fill", color: .purple, title: "总内存",
+                                 value: AppFormatters.bytes(Int64(ProcessInfo.processInfo.physicalMemory)))
+                        infoCard(icon: batteryLevel < 0 ? "battery.0" : "battery.75", color: .green, title: "电池电量",
+                                 value: batteryLevel < 0 ? "未知" : "\(Int(batteryLevel * 100))%")
+                        infoCard(icon: "cpu.fill", color: .orange, title: "处理器",
+                                 value: "\(ProcessInfo.processInfo.processorCount) 核 · arm64")
+                        infoCard(icon: "display", color: .pink, title: "屏幕刷新率",
+                                 value: "\(UIScreen.main.maximumFramesPerSecond) Hz")
+                    }
+                    tipsCard
+                }
+                .padding()
+            }
+            .background(Color(.systemGroupedBackground))
+            .navigationTitle("iOS 探索者")
+            .onAppear {
+                UIDevice.current.isBatteryMonitoringEnabled = true
+                batteryLevel = UIDevice.current.batteryLevel
+            }
+        }
+    }
+
+    private var headerCard: some View {
+        ZStack(alignment: .bottomLeading) {
+            LinearGradient(colors: [.blue, .purple, .indigo], startPoint: .topLeading, endPoint: .bottomTrailing)
+            VStack(alignment: .leading, spacing: 6) {
+                Image(systemName: "iphone.gen3").font(.system(size: 36)).foregroundStyle(.white.opacity(0.9))
+                Text(UIDevice.current.name).font(.title2.bold()).foregroundStyle(.white)
+                Text("\(DeviceInfoService.machineIdentifier) · \(UIDevice.current.systemName) \(UIDevice.current.systemVersion)")
+                    .font(.subheadline).foregroundStyle(.white.opacity(0.85))
+            }.padding(20)
+        }
+        .frame(height: 170).clipShape(RoundedRectangle(cornerRadius: 24)).shadow(color: .blue.opacity(0.3), radius: 12, y: 6)
+    }
+
+    private var storageCard: some View {
+        HStack(spacing: 20) {
+            ZStack {
+                Circle().stroke(Color.blue.opacity(0.15), lineWidth: 12)
+                Circle().trim(from: 0, to: storageFraction)
+                    .stroke(LinearGradient(colors: [.blue, .purple], startPoint: .top, endPoint: .bottom), style: StrokeStyle(lineWidth: 12, lineCap: .round))
+                    .rotationEffect(.degrees(-90))
+                VStack { Text(String(format: "%.0f%%", storageFraction * 100)).font(.title3.bold()); Text("已用").font(.caption).foregroundStyle(.secondary) }
+            }.frame(width: 110, height: 110)
+            VStack(alignment: .leading, spacing: 8) {
+                Text("存储空间").font(.headline)
+                Label("总容量 \(AppFormatters.bytes(total))", systemImage: "internaldrive")
+                Label("已使用 \(AppFormatters.bytes(used))", systemImage: "chart.pie.fill")
+                Label("可用 \(AppFormatters.bytes(free))", systemImage: "checkmark.circle.fill").foregroundStyle(.green)
+            }.font(.subheadline)
+            Spacer()
+        }
+        .padding(20).background(Color(.secondarySystemGroupedBackground)).clipShape(RoundedRectangle(cornerRadius: 24))
+    }
+
+    private func infoCard(icon: String, color: Color, title: String, value: String) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Image(systemName: icon).font(.title2).foregroundStyle(color)
+            Text(title).font(.caption).foregroundStyle(.secondary)
+            Text(value).font(.headline).lineLimit(2).minimumScaleFactor(0.8)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading).padding(16)
+        .background(Color(.secondarySystemGroupedBackground)).clipShape(RoundedRectangle(cornerRadius: 20))
+    }
+
+    private var tipsCard: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Label("使用小贴士", systemImage: "lightbulb.fill").font(.headline).foregroundStyle(.orange)
+            Text("「文件」页管理的是本应用沙盒内的真实文件；「相机」拍的照片会同时存到应用内文件夹和系统相册；「硬件」页可查看系统公开的全部设备信息，点任意一行即可复制。")
+                .font(.subheadline).foregroundStyle(.secondary)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading).padding(20)
+        .background(Color(.secondarySystemGroupedBackground)).clipShape(RoundedRectangle(cornerRadius: 24))
+    }
+}
