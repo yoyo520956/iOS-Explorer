@@ -1,1 +1,30 @@
-aW1wb3J0IEZvdW5kYXRpb24KCnN0cnVjdCBGaWxlSXRlbTogSWRlbnRpZmlhYmxlLCBIYXNoYWJsZSB7CiAgICBsZXQgdXJsOiBVUkwKICAgIGxldCBuYW1lOiBTdHJpbmcKICAgIGxldCBpc0RpcmVjdG9yeTogQm9vbAogICAgbGV0IHNpemU6IEludDY0CiAgICBsZXQgbW9kaWZpY2F0aW9uRGF0ZTogRGF0ZQogICAgdmFyIGlkOiBVUkwgeyB1cmwgfQoKICAgIHZhciBzeXN0ZW1JbWFnZTogU3RyaW5nIHsKICAgICAgICBpZiBpc0RpcmVjdG9yeSB7IHJldHVybiAiZm9sZGVyLmZpbGwiIH0KICAgICAgICBzd2l0Y2ggdXJsLnBhdGhFeHRlbnNpb24ubG93ZXJjYXNlZCgpIHsKICAgICAgICBjYXNlICJqcGciLCAianBlZyIsICJwbmciLCAiaGVpYyIsICJnaWYiOiByZXR1cm4gInBob3RvLmZpbGwiCiAgICAgICAgY2FzZSAibXA0IiwgIm1vdiI6IHJldHVybiAiZmlsbS5maWxsIgogICAgICAgIGNhc2UgIm1wMyIsICJ3YXYiLCAibTRhIjogcmV0dXJuICJtdXNpYy5ub3RlIgogICAgICAgIGNhc2UgInBkZiI6IHJldHVybiAiZG9jLnJpY2h0ZXh0LmZpbGwiCiAgICAgICAgY2FzZSAidHh0IiwgIm1kIiwgImpzb24iLCAic3dpZnQiOiByZXR1cm4gImRvYy50ZXh0LmZpbGwiCiAgICAgICAgY2FzZSAiemlwIjogcmV0dXJuICJhcmNoaXZlYm94LmZpbGwiCiAgICAgICAgZGVmYXVsdDogcmV0dXJuICJkb2MuZmlsbCIKICAgICAgICB9CiAgICB9Cn0KCmVudW0gRmlsZVNvcnRPcHRpb246IFN0cmluZywgQ2FzZUl0ZXJhYmxlLCBJZGVudGlmaWFibGUgewogICAgY2FzZSBuYW1lID0gIuaMieWQjeensCIKICAgIGNhc2Ugc2l6ZSA9ICLmjInlpKflsI8iCiAgICBjYXNlIGRhdGUgPSAi5oyJ5L+u5pS55pe26Ze0IgogICAgdmFyIGlkOiBTdHJpbmcgeyByYXdWYWx1ZSB9Cn0K
+import Foundation
+
+struct FileItem: Identifiable, Hashable {
+    let url: URL
+    let name: String
+    let isDirectory: Bool
+    let size: Int64
+    let modificationDate: Date
+    var id: URL { url }
+
+    var systemImage: String {
+        if isDirectory { return "folder.fill" }
+        switch url.pathExtension.lowercased() {
+        case "jpg", "jpeg", "png", "heic", "gif": return "photo.fill"
+        case "mp4", "mov": return "film.fill"
+        case "mp3", "wav", "m4a": return "music.note"
+        case "pdf": return "doc.richtext.fill"
+        case "txt", "md", "json", "swift": return "doc.text.fill"
+        case "zip": return "archivebox.fill"
+        default: return "doc.fill"
+        }
+    }
+}
+
+enum FileSortOption: String, CaseIterable, Identifiable {
+    case name = "按名称"
+    case size = "按大小"
+    case date = "按修改时间"
+    var id: String { rawValue }
+}
