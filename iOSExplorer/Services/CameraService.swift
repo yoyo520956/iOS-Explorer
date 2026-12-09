@@ -1,1 +1,89 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IEFWRm91bmRhdGlvbgppbXBvcnQgVUlLaXQKaW1wb3J0IFBob3RvcwoKZmluYWwgY2xhc3MgQ2FtZXJhU2VydmljZTogTlNPYmplY3QsIE9ic2VydmFibGVPYmplY3QgewogICAgbGV0IHNlc3Npb24gPSBBVkNhcHR1cmVTZXNzaW9uKCkKICAgIHByaXZhdGUgbGV0IHBob3RvT3V0cHV0ID0gQVZDYXB0dXJlUGhvdG9PdXRwdXQoKQogICAgcHJpdmF0ZSB2YXIgdmlkZW9JbnB1dDogQVZDYXB0dXJlRGV2aWNlSW5wdXQ/CiAgICBAUHVibGlzaGVkIHZhciBpc1VzaW5nRnJvbnRDYW1lcmEgPSBmYWxzZQogICAgQFB1Ymxpc2hlZCB2YXIgZmxhc2hNb2RlOiBBVkNhcHR1cmVEZXZpY2UuRmxhc2hNb2RlID0gLm9mZgogICAgQFB1Ymxpc2hlZCB2YXIgbGFzdFBob3RvOiBVSUltYWdlPwogICAgQFB1Ymxpc2hlZCB2YXIgZXJyb3JNZXNzYWdlOiBTdHJpbmc/CiAgICBwcml2YXRlIGxldCBzZXNzaW9uUXVldWUgPSBEaXNwYXRjaFF1ZXVlKGxhYmVsOiAiY29tLnlveW81MjA5NTYuaW9zZXhwbG9yZXIuY2FtZXJhIikKCiAgICB2YXIgZmxhc2hNb2RlVGV4dDogU3RyaW5nIHsKICAgICAgICBzd2l0Y2ggZmxhc2hNb2RlIHsgY2FzZSAub246IHJldHVybiAi5byA5ZCvIjsgY2FzZSAuYXV0bzogcmV0dXJuICLoh6rliqgiOyBkZWZhdWx0OiByZXR1cm4gIuWFs+mXrSIgfQogICAgfQogICAgZnVuYyBjeWNsZUZsYXNoKCkgeyBmbGFzaE1vZGUgPSBmbGFzaE1vZGUgPT0gLm9mZiA/IC5hdXRvIDogKGZsYXNoTW9kZSA9PSAuYXV0byA/IC5vbiA6IC5vZmYpIH0KCiAgICBmdW5jIGNvbmZpZ3VyZSgpIHsKICAgICAgICBzZXNzaW9uUXVldWUuYXN5bmMgeyBbd2VhayBzZWxmXSBpbgogICAgICAgICAgICBndWFyZCBsZXQgc2VsZiBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAgICAgc2VsZi5zZXNzaW9uLmJlZ2luQ29uZmlndXJhdGlvbigpCiAgICAgICAgICAgIHNlbGYuc2Vzc2lvbi5zZXNzaW9uUHJlc2V0ID0gLnBob3RvCiAgICAgICAgICAgIHNlbGYuYWRkSW5wdXQocG9zaXRpb246IHNlbGYuaXNVc2luZ0Zyb250Q2FtZXJhID8gLmZyb250IDogLmJhY2spCiAgICAgICAgICAgIGlmIHNlbGYuc2Vzc2lvbi5jYW5BZGRPdXRwdXQoc2VsZi5waG90b091dHB1dCkgeyBzZWxmLnNlc3Npb24uYWRkT3V0cHV0KHNlbGYucGhvdG9PdXRwdXQpIH0KICAgICAgICAgICAgc2VsZi5zZXNzaW9uLmNvbW1pdENvbmZpZ3VyYXRpb24oKQogICAgICAgICAgICBpZiAhc2VsZi5zZXNzaW9uLmlzUnVubmluZyB7IHNlbGYuc2Vzc2lvbi5zdGFydFJ1bm5pbmcoKSB9CiAgICAgICAgfQogICAgfQogICAgcHJpdmF0ZSBmdW5jIGFkZElucHV0KHBvc2l0aW9uOiBBVkNhcHR1cmVEZXZpY2UuUG9zaXRpb24pIHsKICAgICAgICBpZiBsZXQgb2xkID0gdmlkZW9JbnB1dCB7IHNlc3Npb24ucmVtb3ZlSW5wdXQob2xkKTsgdmlkZW9JbnB1dCA9IG5pbCB9CiAgICAgICAgZ3VhcmQgbGV0IGRldmljZSA9IEFWQ2FwdHVyZURldmljZS5kZWZhdWx0KC5idWlsdEluV2lkZUFuZ2xlQ2FtZXJhLCBmb3I6IC52aWRlbywgcG9zaXRpb246IHBvc2l0aW9uKQogICAgICAgICAgICA/PyBBVkNhcHR1cmVEZXZpY2UuZGVmYXVsdChmb3I6IC52aWRlbyksCiAgICAgICAgICAgICAgbGV0IGlucHV0ID0gdHJ5PyBBVkNhcHR1cmVEZXZpY2VJbnB1dChkZXZpY2U6IGRldmljZSksIHNlc3Npb24uY2FuQWRkSW5wdXQoaW5wdXQpCiAgICAgICAgZWxzZSB7CiAgICAgICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luYyB7IHNlbGYuZXJyb3JNZXNzYWdlID0gIuacquaJvuWIsOWPr+eUqOaRhOWDj+WktO+8iOaooeaLn+WZqOayoeacieebuOacuuehrOS7tu+8iSIgfQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgc2Vzc2lvbi5hZGRJbnB1dChpbnB1dCk7IHZpZGVvSW5wdXQgPSBpbnB1dAogICAgfQogICAgZnVuYyBzd2l0Y2hDYW1lcmEoKSB7CiAgICAgICAgaXNVc2luZ0Zyb250Q2FtZXJhLnRvZ2dsZSgpCiAgICAgICAgc2Vzc2lvblF1ZXVlLmFzeW5jIHsgW3dlYWsgc2VsZl0gaW4KICAgICAgICAgICAgZ3VhcmQgbGV0IHNlbGYgZWxzZSB7IHJldHVybiB9CiAgICAgICAgICAgIHNlbGYuc2Vzc2lvbi5iZWdpbkNvbmZpZ3VyYXRpb24oKQogICAgICAgICAgICBzZWxmLmFkZElucHV0KHBvc2l0aW9uOiBzZWxmLmlzVXNpbmdGcm9udENhbWVyYSA/IC5mcm9udCA6IC5iYWNrKQogICAgICAgICAgICBzZWxmLnNlc3Npb24uY29tbWl0Q29uZmlndXJhdGlvbigpCiAgICAgICAgfQogICAgfQogICAgZnVuYyBzdG9wKCkgeyBzZXNzaW9uUXVldWUuYXN5bmMgeyBbd2VhayBzZWxmXSBpbiBpZiBzZWxmPy5zZXNzaW9uLmlzUnVubmluZyA9PSB0cnVlIHsgc2VsZj8uc2Vzc2lvbi5zdG9wUnVubmluZygpIH0gfSB9CgogICAgZnVuYyBjYXB0dXJlUGhvdG8oKSB7CiAgICAgICAgbGV0IHNldHRpbmdzID0gQVZDYXB0dXJlUGhvdG9TZXR0aW5ncygpCiAgICAgICAgaWYgdmlkZW9JbnB1dD8uZGV2aWNlLmhhc0ZsYXNoID09IHRydWUgeyBzZXR0aW5ncy5mbGFzaE1vZGUgPSBmbGFzaE1vZGUgfQogICAgICAgIHBob3RvT3V0cHV0LmNhcHR1cmVQaG90byh3aXRoOiBzZXR0aW5ncywgZGVsZWdhdGU6IHNlbGYpCiAgICB9CgogICAgc3RhdGljIHZhciBhcHBQaG90b3NEaXJlY3Rvcnk6IFVSTCB7CiAgICAgICAgbGV0IGRvY3MgPSBGaWxlTWFuYWdlci5kZWZhdWx0LnVybHMoZm9yOiAuZG9jdW1lbnREaXJlY3RvcnksIGluOiAudXNlckRvbWFpbk1hc2spWzBdCiAgICAgICAgbGV0IGRpciA9IGRvY3MuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgi55u45py654Wn54mHIiwgaXNEaXJlY3Rvcnk6IHRydWUpCiAgICAgICAgdHJ5PyBGaWxlTWFuYWdlci5kZWZhdWx0LmNyZWF0ZURpcmVjdG9yeShhdDogZGlyLCB3aXRoSW50ZXJtZWRpYXRlRGlyZWN0b3JpZXM6IHRydWUpCiAgICAgICAgcmV0dXJuIGRpcgogICAgfQogICAgc3RhdGljIGZ1bmMgYXBwUGhvdG9zKCkgLT4gW1VSTF0gewogICAgICAgIGxldCB1cmxzID0gKHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5jb250ZW50c09mRGlyZWN0b3J5KGF0OiBhcHBQaG90b3NEaXJlY3RvcnksIGluY2x1ZGluZ1Byb3BlcnRpZXNGb3JLZXlzOiBbLmNvbnRlbnRNb2RpZmljYXRpb25EYXRlS2V5XSkpID8/IFtdCiAgICAgICAgcmV0dXJuIHVybHMuZmlsdGVyIHsgWyJqcGciLCAianBlZyIsICJwbmciLCAiaGVpYyJdLmNvbnRhaW5zKCQwLnBhdGhFeHRlbnNpb24ubG93ZXJjYXNlZCgpKSB9CiAgICAgICAgICAgIC5zb3J0ZWQgeyAoJDAubGFzdFBhdGhDb21wb25lbnQpID4gKCQxLmxhc3RQYXRoQ29tcG9uZW50KSB9CiAgICB9Cn0KCmV4dGVuc2lvbiBDYW1lcmFTZXJ2aWNlOiBBVkNhcHR1cmVQaG90b0NhcHR1cmVEZWxlZ2F0ZSB7CiAgICBmdW5jIHBob3RvT3V0cHV0KF8gb3V0cHV0OiBBVkNhcHR1cmVQaG90b091dHB1dCwgZGlkRmluaXNoUHJvY2Vzc2luZ1Bob3RvIHBob3RvOiBBVkNhcHR1cmVQaG90bywgZXJyb3I6IEVycm9yPykgewogICAgICAgIGd1YXJkIGVycm9yID09IG5pbCwgbGV0IGRhdGEgPSBwaG90by5maWxlRGF0YVJlcHJlc2VudGF0aW9uKCksIGxldCBpbWFnZSA9IFVJSW1hZ2UoZGF0YTogZGF0YSkgZWxzZSB7CiAgICAgICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luYyB7IHNlbGYuZXJyb3JNZXNzYWdlID0gIuaLjeeFp+Wksei0pe+8jOivt+mHjeivlSIgfQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgLy8gMSkg5L+d5a2Y5YiwIEFwcCDlhoXjgIznm7jmnLrnhafniYfjgI3mlofku7blpLnvvIjmlofku7bnrqHnkIbkuK3lj6/op4HvvIkKICAgICAgICBsZXQgbmFtZSA9ICJJTUdfXChJbnQoRGF0ZSgpLnRpbWVJbnRlcnZhbFNpbmNlMTk3MCkpLmpwZyIKICAgICAgICB0cnk/IGRhdGEud3JpdGUodG86IFNlbGYuYXBwUGhvdG9zRGlyZWN0b3J5LmFwcGVuZGluZ1BhdGhDb21wb25lbnQobmFtZSkpCiAgICAgICAgLy8gMikg5ZCM5pe25L+d5a2Y5Yiw57O757uf54Wn54mH5bqT77yI6ZyA55u45YaM5YaZ5YWl5p2D6ZmQ77yM5aSx6LSl5LiN5b2x5ZONIEFwcCDlhoXkv53lrZjvvIkKICAgICAgICBQSFBob3RvTGlicmFyeS5yZXF1ZXN0QXV0aG9yaXphdGlvbihmb3I6IC5hZGRPbmx5KSB7IHN0YXR1cyBpbgogICAgICAgICAgICBndWFyZCBzdGF0dXMgPT0gLmF1dGhvcml6ZWQgfHwgc3RhdHVzID09IC5saW1pdGVkIGVsc2UgeyByZXR1cm4gfQogICAgICAgICAgICBQSFBob3RvTGlicmFyeS5zaGFyZWQoKS5wZXJmb3JtQ2hhbmdlcyB7IFBIQXNzZXRDcmVhdGlvblJlcXVlc3QuY3JlYXRpb25SZXF1ZXN0Rm9yQXNzZXQoZnJvbTogaW1hZ2UpIH0KICAgICAgICB9CiAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsgc2VsZi5sYXN0UGhvdG8gPSBpbWFnZSB9CiAgICB9Cn0K
+import Foundation
+import AVFoundation
+import UIKit
+import Photos
+
+final class CameraService: NSObject, ObservableObject {
+    let session = AVCaptureSession()
+    private let photoOutput = AVCapturePhotoOutput()
+    private var videoInput: AVCaptureDeviceInput?
+    @Published var isUsingFrontCamera = false
+    @Published var flashMode: AVCaptureDevice.FlashMode = .off
+    @Published var lastPhoto: UIImage?
+    @Published var errorMessage: String?
+    private let sessionQueue = DispatchQueue(label: "com.yoyo520956.iosexplorer.camera")
+
+    var flashModeText: String {
+        switch flashMode { case .on: return "开启"; case .auto: return "自动"; default: return "关闭" }
+    }
+    func cycleFlash() { flashMode = flashMode == .off ? .auto : (flashMode == .auto ? .on : .off) }
+
+    func configure() {
+        sessionQueue.async { [weak self] in
+            guard let self else { return }
+            self.session.beginConfiguration()
+            self.session.sessionPreset = .photo
+            self.addInput(position: self.isUsingFrontCamera ? .front : .back)
+            if self.session.canAddOutput(self.photoOutput) { self.session.addOutput(self.photoOutput) }
+            self.session.commitConfiguration()
+            if !self.session.isRunning { self.session.startRunning() }
+        }
+    }
+    private func addInput(position: AVCaptureDevice.Position) {
+        if let old = videoInput { session.removeInput(old); videoInput = nil }
+        guard let device = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: position)
+            ?? AVCaptureDevice.default(for: .video),
+              let input = try? AVCaptureDeviceInput(device: device), session.canAddInput(input)
+        else {
+            DispatchQueue.main.async { self.errorMessage = "未找到可用摄像头（模拟器没有相机硬件）" }
+            return
+        }
+        session.addInput(input); videoInput = input
+    }
+    func switchCamera() {
+        isUsingFrontCamera.toggle()
+        sessionQueue.async { [weak self] in
+            guard let self else { return }
+            self.session.beginConfiguration()
+            self.addInput(position: self.isUsingFrontCamera ? .front : .back)
+            self.session.commitConfiguration()
+        }
+    }
+    func stop() { sessionQueue.async { [weak self] in if self?.session.isRunning == true { self?.session.stopRunning() } } }
+
+    func capturePhoto() {
+        let settings = AVCapturePhotoSettings()
+        if videoInput?.device.hasFlash == true { settings.flashMode = flashMode }
+        photoOutput.capturePhoto(with: settings, delegate: self)
+    }
+
+    static var appPhotosDirectory: URL {
+        let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+        let dir = docs.appendingPathComponent("相机照片", isDirectory: true)
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        return dir
+    }
+    static func appPhotos() -> [URL] {
+        let urls = (try? FileManager.default.contentsOfDirectory(at: appPhotosDirectory, includingPropertiesForKeys: [.contentModificationDateKey])) ?? []
+        return urls.filter { ["jpg", "jpeg", "png", "heic"].contains($0.pathExtension.lowercased()) }
+            .sorted { ($0.lastPathComponent) > ($1.lastPathComponent) }
+    }
+}
+
+extension CameraService: AVCapturePhotoCaptureDelegate {
+    func photoOutput(_ output: AVCapturePhotoOutput, didFinishProcessingPhoto photo: AVCapturePhoto, error: Error?) {
+        guard error == nil, let data = photo.fileDataRepresentation(), let image = UIImage(data: data) else {
+            DispatchQueue.main.async { self.errorMessage = "拍照失败，请重试" }
+            return
+        }
+        // 1) 保存到 App 内「相机照片」文件夹（文件管理中可见）
+        let name = "IMG_\(Int(Date().timeIntervalSince1970)).jpg"
+        try? data.write(to: Self.appPhotosDirectory.appendingPathComponent(name))
+        // 2) 同时保存到系统照片库（需相册写入权限，失败不影响 App 内保存）
+        PHPhotoLibrary.requestAuthorization(for: .addOnly) { status in
+            guard status == .authorized || status == .limited else { return }
+            PHPhotoLibrary.shared().performChanges { PHAssetCreationRequest.creationRequestForAsset(from: image) }
+        }
+        DispatchQueue.main.async { self.lastPhoto = image }
+    }
+}
