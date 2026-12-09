@@ -1,1 +1,69 @@
-aW1wb3J0IFN3aWZ0VUkKaW1wb3J0IFBob3Rvc1VJCgpzdHJ1Y3QgUGhvdG9HYWxsZXJ5VmlldzogVmlldyB7CiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgcGhvdG9zOiBbVVJMXSA9IENhbWVyYVNlcnZpY2UuYXBwUGhvdG9zKCkKICAgIEBTdGF0ZSBwcml2YXRlIHZhciBzZWxlY3RlZFBob3RvOiBVUkw/CiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgcGlja2VySXRlbXM6IFtQaG90b3NQaWNrZXJJdGVtXSA9IFtdCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgaW1wb3J0ZWRJbWFnZTogVUlJbWFnZT8KCiAgICBwcml2YXRlIGxldCBjb2x1bW5zID0gW0dyaWRJdGVtKC5mbGV4aWJsZSgpLCBzcGFjaW5nOiAyKSwgR3JpZEl0ZW0oLmZsZXhpYmxlKCksIHNwYWNpbmc6IDIpLCBHcmlkSXRlbSguZmxleGlibGUoKSwgc3BhY2luZzogMildCgogICAgdmFyIGJvZHk6IHNvbWUgVmlldyB7CiAgICAgICAgR3JvdXAgewogICAgICAgICAgICBpZiBwaG90b3MuaXNFbXB0eSAmJiBpbXBvcnRlZEltYWdlID09IG5pbCB7CiAgICAgICAgICAgICAgICBDb250ZW50VW5hdmFpbGFibGVWaWV3KCLov5jmsqHmnInnhafniYciLCBzeXN0ZW1JbWFnZTogInBob3RvLm9uLnJlY3RhbmdsZS5hbmdsZWQiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZXNjcmlwdGlvbjogVGV4dCgi5Zyo55u45py66aG15ouN54Wn5ZCO77yM54Wn54mH5Lya5Ye6546w5Zyo6L+Z6YeM77yb5Lmf5Y+v5Lul5LuO57O757uf55u45YaM6YCJ5LiA5byg6aKE6KeI44CCIikpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBTY3JvbGxWaWV3IHsKICAgICAgICAgICAgICAgICAgICBMYXp5VkdyaWQoY29sdW1uczogY29sdW1ucywgc3BhY2luZzogMikgewogICAgICAgICAgICAgICAgICAgICAgICBpZiBsZXQgaW1nID0gaW1wb3J0ZWRJbWFnZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBJbWFnZSh1aUltYWdlOiBpbWcpLnJlc2l6YWJsZSgpLnNjYWxlZFRvRmlsbCgpLmZyYW1lKGhlaWdodDogMTIwKS5jbGlwcGVkKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBGb3JFYWNoKHBob3RvcywgaWQ6IFwuc2VsZikgeyB1cmwgaW4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIEJ1dHRvbiB7IHNlbGVjdGVkUGhvdG8gPSB1cmwgfSBsYWJlbDogewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIGxldCBkYXRhID0gdHJ5PyBEYXRhKGNvbnRlbnRzT2Y6IHVybCksIGxldCBpbWcgPSBVSUltYWdlKGRhdGE6IGRhdGEpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgSW1hZ2UodWlJbWFnZTogaW1nKS5yZXNpemFibGUoKS5zY2FsZWRUb0ZpbGwoKS5mcmFtZShoZWlnaHQ6IDEyMCkuY2xpcHBlZCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUmVjdGFuZ2xlKCkuZmlsbCguZ3JheS5vcGFjaXR5KDAuMykpLmZyYW1lKGhlaWdodDogMTIwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICAubmF2aWdhdGlvblRpdGxlKCLlupTnlKjlhoXnm7jlhowiKQogICAgICAgIC50b29sYmFyIHsKICAgICAgICAgICAgVG9vbGJhckl0ZW0ocGxhY2VtZW50OiAucHJpbWFyeUFjdGlvbikgewogICAgICAgICAgICAgICAgUGhvdG9zUGlja2VyKHNlbGVjdGlvbjogJHBpY2tlckl0ZW1zLCBtYXhTZWxlY3Rpb25Db3VudDogMSwgbWF0Y2hpbmc6IC5pbWFnZXMpIHsKICAgICAgICAgICAgICAgICAgICBMYWJlbCgi5LuO57O757uf55u45YaM6YCJ5oupIiwgc3lzdGVtSW1hZ2U6ICJwaG90by5iYWRnZS5wbHVzIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICAub25BcHBlYXIgeyBwaG90b3MgPSBDYW1lcmFTZXJ2aWNlLmFwcFBob3RvcygpIH0KICAgICAgICAub25DaGFuZ2Uob2Y6IHBpY2tlckl0ZW1zKSB7IF8sIG5ld0l0ZW1zIGluCiAgICAgICAgICAgIGd1YXJkIGxldCBpdGVtID0gbmV3SXRlbXMuZmlyc3QgZWxzZSB7IHJldHVybiB9CiAgICAgICAgICAgIFRhc2sgewogICAgICAgICAgICAgICAgaWYgbGV0IGRhdGEgPSB0cnk/IGF3YWl0IGl0ZW0ubG9hZFRyYW5zZmVyYWJsZSh0eXBlOiBEYXRhLnNlbGYpLCBsZXQgaW1nID0gVUlJbWFnZShkYXRhOiBkYXRhKSB7CiAgICAgICAgICAgICAgICAgICAgaW1wb3J0ZWRJbWFnZSA9IGltZwogICAgICAgICAgICAgICAgICAgIGxldCBuYW1lID0gIuWvvOWFpV9cKEludChEYXRlKCkudGltZUludGVydmFsU2luY2UxOTcwKSkuanBnIgogICAgICAgICAgICAgICAgICAgIHRyeT8gZGF0YS53cml0ZSh0bzogQ2FtZXJhU2VydmljZS5hcHBQaG90b3NEaXJlY3RvcnkuYXBwZW5kaW5nUGF0aENvbXBvbmVudChuYW1lKSkKICAgICAgICAgICAgICAgICAgICBwaG90b3MgPSBDYW1lcmFTZXJ2aWNlLmFwcFBob3RvcygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLnNoZWV0KGl0ZW06IEJpbmRpbmcoZ2V0OiB7IHNlbGVjdGVkUGhvdG8ubWFwIHsgUGhvdG9QcmV2aWV3KHVybDogJDApIH0gfSwgc2V0OiB7IHNlbGVjdGVkUGhvdG8gPSAkMD8udXJsIH0pKSB7IHByZXZpZXcgaW4KICAgICAgICAgICAgVlN0YWNrIHsKICAgICAgICAgICAgICAgIGlmIGxldCBkYXRhID0gdHJ5PyBEYXRhKGNvbnRlbnRzT2Y6IHByZXZpZXcudXJsKSwgbGV0IGltZyA9IFVJSW1hZ2UoZGF0YTogZGF0YSkgewogICAgICAgICAgICAgICAgICAgIEltYWdlKHVpSW1hZ2U6IGltZykucmVzaXphYmxlKCkuc2NhbGVkVG9GaXQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgVGV4dChwcmV2aWV3LnVybC5sYXN0UGF0aENvbXBvbmVudCkuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpLnBhZGRpbmcoKQogICAgICAgICAgICAgICAgU2hhcmVMaW5rKGl0ZW06IHByZXZpZXcudXJsKSB7IExhYmVsKCLliIbkuqsgLyDlr7zlh7rov5nlvKDnhafniYciLCBzeXN0ZW1JbWFnZTogInNxdWFyZS5hbmQuYXJyb3cudXAiKSB9CiAgICAgICAgICAgICAgICAgICAgLmJ1dHRvblN0eWxlKC5ib3JkZXJlZFByb21pbmVudCkucGFkZGluZyguYm90dG9tKQogICAgICAgICAgICB9LnBhZGRpbmcoKQogICAgICAgIH0KICAgIH0KfQoKc3RydWN0IFBob3RvUHJldmlldzogSWRlbnRpZmlhYmxlIHsgbGV0IHVybDogVVJMOyB2YXIgaWQ6IFVSTCB7IHVybCB9IH0K
+import SwiftUI
+import PhotosUI
+
+struct PhotoGalleryView: View {
+    @State private var photos: [URL] = CameraService.appPhotos()
+    @State private var selectedPhoto: URL?
+    @State private var pickerItems: [PhotosPickerItem] = []
+    @State private var importedImage: UIImage?
+
+    private let columns = [GridItem(.flexible(), spacing: 2), GridItem(.flexible(), spacing: 2), GridItem(.flexible(), spacing: 2)]
+
+    var body: some View {
+        Group {
+            if photos.isEmpty && importedImage == nil {
+                ContentUnavailableView("还没有照片", systemImage: "photo.on.rectangle.angled",
+                                       description: Text("在相机页拍照后，照片会出现在这里；也可以从系统相册选一张预览。"))
+            } else {
+                ScrollView {
+                    LazyVGrid(columns: columns, spacing: 2) {
+                        if let img = importedImage {
+                            Image(uiImage: img).resizable().scaledToFill().frame(height: 120).clipped()
+                        }
+                        ForEach(photos, id: \.self) { url in
+                            Button { selectedPhoto = url } label: {
+                                if let data = try? Data(contentsOf: url), let img = UIImage(data: data) {
+                                    Image(uiImage: img).resizable().scaledToFill().frame(height: 120).clipped()
+                                } else {
+                                    Rectangle().fill(.gray.opacity(0.3)).frame(height: 120)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .navigationTitle("应用内相册")
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                PhotosPicker(selection: $pickerItems, maxSelectionCount: 1, matching: .images) {
+                    Label("从系统相册选择", systemImage: "photo.badge.plus")
+                }
+            }
+        }
+        .onAppear { photos = CameraService.appPhotos() }
+        .onChange(of: pickerItems) { _, newItems in
+            guard let item = newItems.first else { return }
+            Task {
+                if let data = try? await item.loadTransferable(type: Data.self), let img = UIImage(data: data) {
+                    importedImage = img
+                    let name = "导入_\(Int(Date().timeIntervalSince1970)).jpg"
+                    try? data.write(to: CameraService.appPhotosDirectory.appendingPathComponent(name))
+                    photos = CameraService.appPhotos()
+                }
+            }
+        }
+        .sheet(item: Binding(get: { selectedPhoto.map { PhotoPreview(url: $0) } }, set: { selectedPhoto = $0?.url })) { preview in
+            VStack {
+                if let data = try? Data(contentsOf: preview.url), let img = UIImage(data: data) {
+                    Image(uiImage: img).resizable().scaledToFit()
+                }
+                Text(preview.url.lastPathComponent).font(.caption).foregroundStyle(.secondary).padding()
+                ShareLink(item: preview.url) { Label("分享 / 导出这张照片", systemImage: "square.and.arrow.up") }
+                    .buttonStyle(.borderedProminent).padding(.bottom)
+            }.padding()
+        }
+    }
+}
+
+struct PhotoPreview: Identifiable { let url: URL; var id: URL { url } }
