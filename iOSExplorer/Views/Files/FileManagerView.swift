@@ -1,1 +1,161 @@
-aW1wb3J0IFN3aWZ0VUkKaW1wb3J0IFVuaWZvcm1UeXBlSWRlbnRpZmllcnMKaW1wb3J0IFVJS2l0CgpzdHJ1Y3QgRmlsZU1hbmFnZXJWaWV3OiBWaWV3IHsKICAgIEBTdGF0ZU9iamVjdCBwcml2YXRlIHZhciBzZXJ2aWNlID0gRmlsZVNlcnZpY2UoKQogICAgQFN0YXRlIHByaXZhdGUgdmFyIHNvcnQ6IEZpbGVTb3J0T3B0aW9uID0gLm5hbWUKICAgIEBTdGF0ZSBwcml2YXRlIHZhciBxdWVyeSA9ICIiCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgc2hvd05ld0ZvbGRlciA9IGZhbHNlCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgc2hvd05ld0ZpbGUgPSBmYWxzZQogICAgQFN0YXRlIHByaXZhdGUgdmFyIHNob3dJbXBvcnRlciA9IGZhbHNlCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgbmV3TmFtZSA9ICIiCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgcmVuYW1pbmc6IEZpbGVJdGVtPwogICAgQFN0YXRlIHByaXZhdGUgdmFyIHJlbmFtZVRleHQgPSAiIgogICAgQFN0YXRlIHByaXZhdGUgdmFyIG1vdmluZzogRmlsZUl0ZW0/CiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgbW92ZUZvbGRlck5hbWUgPSAiIgogICAgQFN0YXRlIHByaXZhdGUgdmFyIGRlbGV0aW5nOiBGaWxlSXRlbT8KCiAgICB2YXIgYm9keTogc29tZSBWaWV3IHsKICAgICAgICBOYXZpZ2F0aW9uU3RhY2sgewogICAgICAgICAgICBWU3RhY2soc3BhY2luZzogMCkgewogICAgICAgICAgICAgICAgYnJlYWRjcnVtYkJhcgogICAgICAgICAgICAgICAgRGl2aWRlcigpCiAgICAgICAgICAgICAgICBjb250ZW50CiAgICAgICAgICAgICAgICBzdG9yYWdlRm9vdGVyCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLm5hdmlnYXRpb25UaXRsZSgi5paH5Lu2566h55CGIikKICAgICAgICAgICAgLnNlYXJjaGFibGUodGV4dDogJHF1ZXJ5LCBwcm9tcHQ6ICLmkJzntKLlvZPliY3mlofku7blpLkiKQogICAgICAgICAgICAudG9vbGJhciB7CiAgICAgICAgICAgICAgICBUb29sYmFySXRlbShwbGFjZW1lbnQ6IC50b3BCYXJMZWFkaW5nKSB7CiAgICAgICAgICAgICAgICAgICAgTWVudSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFBpY2tlcigi5o6S5bqP5pa55byPIiwgc2VsZWN0aW9uOiAkc29ydCkgeyBGb3JFYWNoKEZpbGVTb3J0T3B0aW9uLmFsbENhc2VzKSB7IFRleHQoJDAucmF3VmFsdWUpLnRhZygkMCkgfSB9CiAgICAgICAgICAgICAgICAgICAgfSBsYWJlbDogeyBMYWJlbCgi5o6S5bqPIiwgc3lzdGVtSW1hZ2U6ICJhcnJvdy51cC5hcnJvdy5kb3duIikgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgVG9vbGJhckl0ZW0ocGxhY2VtZW50OiAucHJpbWFyeUFjdGlvbikgewogICAgICAgICAgICAgICAgICAgIE1lbnUgewogICAgICAgICAgICAgICAgICAgICAgICBCdXR0b24geyBuZXdOYW1lID0gIiI7IHNob3dOZXdGb2xkZXIgPSB0cnVlIH0gbGFiZWw6IHsgTGFiZWwoIuaWsOW7uuaWh+S7tuWkuSIsIHN5c3RlbUltYWdlOiAiZm9sZGVyLmJhZGdlLnBsdXMiKSB9CiAgICAgICAgICAgICAgICAgICAgICAgIEJ1dHRvbiB7IG5ld05hbWUgPSAiIjsgc2hvd05ld0ZpbGUgPSB0cnVlIH0gbGFiZWw6IHsgTGFiZWwoIuaWsOW7uuaWh+acrOaWh+S7tiIsIHN5c3RlbUltYWdlOiAiZG9jLmJhZGdlLnBsdXMiKSB9CiAgICAgICAgICAgICAgICAgICAgICAgIEJ1dHRvbiB7IHNob3dJbXBvcnRlciA9IHRydWUgfSBsYWJlbDogeyBMYWJlbCgi5LuO57O757uf5paH5Lu25a+85YWlIiwgc3lzdGVtSW1hZ2U6ICJzcXVhcmUuYW5kLmFycm93LmRvd24iKSB9CiAgICAgICAgICAgICAgICAgICAgfSBsYWJlbDogeyBJbWFnZShzeXN0ZW1OYW1lOiAicGx1cy5jaXJjbGUuZmlsbCIpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAub25BcHBlYXIgeyBzZXJ2aWNlLmxvYWQoc29ydDogc29ydCwgcXVlcnk6IHF1ZXJ5KSB9CiAgICAgICAgICAgIC5vbkNoYW5nZShvZjogc29ydCkgeyBfLCBfIGluIHNlcnZpY2UubG9hZChzb3J0OiBzb3J0LCBxdWVyeTogcXVlcnkpIH0KICAgICAgICAgICAgLm9uQ2hhbmdlKG9mOiBxdWVyeSkgeyBfLCBfIGluIHNlcnZpY2UubG9hZChzb3J0OiBzb3J0LCBxdWVyeTogcXVlcnkpIH0KICAgICAgICAgICAgLm9uQ2hhbmdlKG9mOiBzZXJ2aWNlLmN1cnJlbnRQYXRoKSB7IF8sIF8gaW4gc2VydmljZS5sb2FkKHNvcnQ6IHNvcnQsIHF1ZXJ5OiBxdWVyeSkgfQogICAgICAgICAgICAuYWxlcnQoIuaWsOW7uuaWh+S7tuWkuSIsIGlzUHJlc2VudGVkOiAkc2hvd05ld0ZvbGRlcikgewogICAgICAgICAgICAgICAgVGV4dEZpZWxkKCLmlofku7blpLnlkI3np7AiLCB0ZXh0OiAkbmV3TmFtZSkKICAgICAgICAgICAgICAgIEJ1dHRvbigi5Y+W5raIIiwgcm9sZTogLmNhbmNlbCkge30KICAgICAgICAgICAgICAgIEJ1dHRvbigi5Yib5bu6IikgeyBpZiAhbmV3TmFtZS5pc0VtcHR5IHsgc2VydmljZS5jcmVhdGVGb2xkZXIobmFtZWQ6IG5ld05hbWUpOyBzZXJ2aWNlLmxvYWQoc29ydDogc29ydCwgcXVlcnk6IHF1ZXJ5KSB9IH0KICAgICAgICAgICAgfQogICAgICAgICAgICAuYWxlcnQoIuaWsOW7uuaWh+acrOaWh+S7tiIsIGlzUHJlc2VudGVkOiAkc2hvd05ld0ZpbGUpIHsKICAgICAgICAgICAgICAgIFRleHRGaWVsZCgi5paH5Lu25ZCN56ewIiwgdGV4dDogJG5ld05hbWUpCiAgICAgICAgICAgICAgICBCdXR0b24oIuWPlua2iCIsIHJvbGU6IC5jYW5jZWwpIHt9CiAgICAgICAgICAgICAgICBCdXR0b24oIuWIm+W7uiIpIHsgaWYgIW5ld05hbWUuaXNFbXB0eSB7IHNlcnZpY2UuY3JlYXRlVGV4dEZpbGUobmFtZWQ6IG5ld05hbWUpOyBzZXJ2aWNlLmxvYWQoc29ydDogc29ydCwgcXVlcnk6IHF1ZXJ5KSB9IH0KICAgICAgICAgICAgfQogICAgICAgICAgICAuYWxlcnQoIumHjeWRveWQjSIsIGlzUHJlc2VudGVkOiBCaW5kaW5nKGdldDogeyByZW5hbWluZyAhPSBuaWwgfSwgc2V0OiB7IGlmICEkMCB7IHJlbmFtaW5nID0gbmlsIH0gfSkpIHsKICAgICAgICAgICAgICAgIFRleHRGaWVsZCgi5paw5ZCN56ewIiwgdGV4dDogJHJlbmFtZVRleHQpCiAgICAgICAgICAgICAgICBCdXR0b24oIuWPlua2iCIsIHJvbGU6IC5jYW5jZWwpIHsgcmVuYW1pbmcgPSBuaWwgfQogICAgICAgICAgICAgICAgQnV0dG9uKCLkv53lrZgiKSB7IGlmIGxldCBpdGVtID0gcmVuYW1pbmcsICFyZW5hbWVUZXh0LmlzRW1wdHkgeyBzZXJ2aWNlLnJlbmFtZShpdGVtLCB0bzogcmVuYW1lVGV4dCk7IHJlbmFtaW5nID0gbmlsOyBzZXJ2aWNlLmxvYWQoc29ydDogc29ydCwgcXVlcnk6IHF1ZXJ5KSB9IH0KICAgICAgICAgICAgfQogICAgICAgICAgICAuYWxlcnQoIuenu+WKqOWIsOaWh+S7tuWkuSIsIGlzUHJlc2VudGVkOiBCaW5kaW5nKGdldDogeyBtb3ZpbmcgIT0gbmlsIH0sIHNldDogeyBpZiAhJDAgeyBtb3ZpbmcgPSBuaWwgfSB9KSkgewogICAgICAgICAgICAgICAgVGV4dEZpZWxkKCLnm67moIfmlofku7blpLnlkI3np7DvvIjlvZPliY3nm67lvZXlhoXvvIkiLCB0ZXh0OiAkbW92ZUZvbGRlck5hbWUpCiAgICAgICAgICAgICAgICBCdXR0b24oIuWPlua2iCIsIHJvbGU6IC5jYW5jZWwpIHsgbW92aW5nID0gbmlsIH0KICAgICAgICAgICAgICAgIEJ1dHRvbigi56e75YqoIikgeyBpZiBsZXQgaXRlbSA9IG1vdmluZywgIW1vdmVGb2xkZXJOYW1lLmlzRW1wdHkgeyBzZXJ2aWNlLm1vdmUoaXRlbSwgdG9Gb2xkZXJOYW1lZDogbW92ZUZvbGRlck5hbWUpOyBtb3ZpbmcgPSBuaWw7IHNlcnZpY2UubG9hZChzb3J0OiBzb3J0LCBxdWVyeTogcXVlcnkpIH0gfQogICAgICAgICAgICB9IG1lc3NhZ2U6IHsgVGV4dCgi5paH5Lu25bCG6KKr56e75Yqo5Yiw5b2T5YmN55uu5b2V5LiL55qE6K+l5paH5Lu25aS55Lit77yM5LiN5a2Y5Zyo5Lya6Ieq5Yqo5Yib5bu644CCIikgfQogICAgICAgICAgICAuY29uZmlybWF0aW9uRGlhbG9nKCLnoa7lrprliKDpmaTjgIxcKGRlbGV0aW5nPy5uYW1lID8/ICIiKeOAjeWQl++8n+atpOaTjeS9nOS4jeWPr+aBouWkjeOAgiIsIGlzUHJlc2VudGVkOiBCaW5kaW5nKGdldDogeyBkZWxldGluZyAhPSBuaWwgfSwgc2V0OiB7IGlmICEkMCB7IGRlbGV0aW5nID0gbmlsIH0gfSksIHRpdGxlVmlzaWJpbGl0eTogLnZpc2libGUpIHsKICAgICAgICAgICAgICAgIEJ1dHRvbigi5Yig6ZmkIiwgcm9sZTogLmRlc3RydWN0aXZlKSB7IGlmIGxldCBpdGVtID0gZGVsZXRpbmcgeyBzZXJ2aWNlLmRlbGV0ZShpdGVtKTsgZGVsZXRpbmcgPSBuaWw7IHNlcnZpY2UubG9hZChzb3J0OiBzb3J0LCBxdWVyeTogcXVlcnkpIH0gfQogICAgICAgICAgICAgICAgQnV0dG9uKCLlj5bmtogiLCByb2xlOiAuY2FuY2VsKSB7IGRlbGV0aW5nID0gbmlsIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAuc2hlZXQoaXNQcmVzZW50ZWQ6ICRzaG93SW1wb3J0ZXIpIHsKICAgICAgICAgICAgICAgIERvY3VtZW50UGlja2VyIHsgdXJsIGluIHNlcnZpY2UuaW1wb3J0RmlsZShmcm9tOiB1cmwpOyBzZXJ2aWNlLmxvYWQoc29ydDogc29ydCwgcXVlcnk6IHF1ZXJ5KSB9CiAgICAgICAgICAgICAgICAgICAgLmlnbm9yZXNTYWZlQXJlYSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLmFsZXJ0KCLmj5DnpLoiLCBpc1ByZXNlbnRlZDogQmluZGluZyhnZXQ6IHsgc2VydmljZS5lcnJvck1lc3NhZ2UgIT0gbmlsIH0sIHNldDogeyBpZiAhJDAgeyBzZXJ2aWNlLmVycm9yTWVzc2FnZSA9IG5pbCB9IH0pKSB7CiAgICAgICAgICAgICAgICBCdXR0b24oIuWlveeahCIsIHJvbGU6IC5jYW5jZWwpIHsgc2VydmljZS5lcnJvck1lc3NhZ2UgPSBuaWwgfQogICAgICAgICAgICB9IG1lc3NhZ2U6IHsgVGV4dChzZXJ2aWNlLmVycm9yTWVzc2FnZSA/PyAiIikgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZhciBicmVhZGNydW1iQmFyOiBzb21lIFZpZXcgewogICAgICAgIFNjcm9sbFZpZXcoLmhvcml6b250YWwsIHNob3dzSW5kaWNhdG9yczogZmFsc2UpIHsKICAgICAgICAgICAgSFN0YWNrKHNwYWNpbmc6IDQpIHsKICAgICAgICAgICAgICAgIGJyZWFkY3J1bWJCdXR0b24odGl0bGU6ICLmraTlupTnlKgiLCBpbmRleDogMCkKICAgICAgICAgICAgICAgIEZvckVhY2goQXJyYXkoc2VydmljZS5jdXJyZW50UGF0aC5lbnVtZXJhdGVkKCkpLCBpZDogXC5vZmZzZXQpIHsgaWR4LCBuYW1lIGluCiAgICAgICAgICAgICAgICAgICAgSW1hZ2Uoc3lzdGVtTmFtZTogImNoZXZyb24ucmlnaHQiKS5mb250KC5jYXB0aW9uMikuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpCiAgICAgICAgICAgICAgICAgICAgYnJlYWRjcnVtYkJ1dHRvbih0aXRsZTogbmFtZSwgaW5kZXg6IGlkeCArIDEpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICB9LnBhZGRpbmcoLmhvcml6b250YWwpLnBhZGRpbmcoLnZlcnRpY2FsLCA4KQogICAgICAgIH0uYmFja2dyb3VuZChDb2xvciguc2Vjb25kYXJ5U3lzdGVtQmFja2dyb3VuZCkpCiAgICB9CiAgICBwcml2YXRlIGZ1bmMgYnJlYWRjcnVtYkJ1dHRvbih0aXRsZTogU3RyaW5nLCBpbmRleDogSW50KSAtPiBzb21lIFZpZXcgewogICAgICAgIEJ1dHRvbiB7IHNlcnZpY2UubmF2aWdhdGUodG9CcmVhZGNydW1iOiBpbmRleCkgfSBsYWJlbDogewogICAgICAgICAgICBUZXh0KHRpdGxlKS5mb250KC5zdWJoZWFkbGluZS53ZWlnaHQoLm1lZGl1bSkpCiAgICAgICAgICAgICAgICAucGFkZGluZyguaG9yaXpvbnRhbCwgMTApLnBhZGRpbmcoLnZlcnRpY2FsLCA1KQogICAgICAgICAgICAgICAgLmJhY2tncm91bmQoaW5kZXggPT0gc2VydmljZS5jdXJyZW50UGF0aC5jb3VudCA/IENvbG9yLmJsdWUub3BhY2l0eSgwLjE1KSA6IENvbG9yLmNsZWFyLCBpbjogQ2Fwc3VsZSgpKQogICAgICAgIH0KICAgIH0KCiAgICBAVmlld0J1aWxkZXIgcHJpdmF0ZSB2YXIgY29udGVudDogc29tZSBWaWV3IHsKICAgICAgICBpZiBzZXJ2aWNlLml0ZW1zLmlzRW1wdHkgewogICAgICAgICAgICBDb250ZW50VW5hdmFpbGFibGVWaWV3KCLmraTmlofku7blpLnkuLrnqboiLCBzeXN0ZW1JbWFnZTogImZvbGRlciIsIGRlc2NyaXB0aW9uOiBUZXh0KCLngrnlj7PkuIrop5IgKyDmlrDlu7rmlofku7blpLnvvIzmiJbku47ns7vnu5/mlofku7blr7zlhaXjgILnm7jmnLrmi43mkYTnmoTnhafniYfkvJrlh7rnjrDlnKjjgIznm7jmnLrnhafniYfjgI3mlofku7blpLnph4zjgIIiKSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBMaXN0KHNlcnZpY2UuaXRlbXMpIHsgaXRlbSBpbgogICAgICAgICAgICAgICAgQnV0dG9uIHsKICAgICAgICAgICAgICAgICAgICBpZiBpdGVtLmlzRGlyZWN0b3J5IHsgc2VydmljZS5lbnRlcihpdGVtKSB9CiAgICAgICAgICAgICAgICB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICAgICAgSFN0YWNrKHNwYWNpbmc6IDEyKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEltYWdlKHN5c3RlbU5hbWU6IGl0ZW0uc3lzdGVtSW1hZ2UpLmZvbnQoLnRpdGxlMykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kU3R5bGUoaXRlbS5pc0RpcmVjdG9yeSA/IC5vcmFuZ2UgOiAuYmx1ZSkuZnJhbWUod2lkdGg6IDMwKQogICAgICAgICAgICAgICAgICAgICAgICBWU3RhY2soYWxpZ25tZW50OiAubGVhZGluZywgc3BhY2luZzogMikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChpdGVtLm5hbWUpLmZvcmVncm91bmRTdHlsZSgucHJpbWFyeSkubGluZUxpbWl0KDEpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KGl0ZW0uaXNEaXJlY3RvcnkgPyAi5paH5Lu25aS5IiA6ICJcKEFwcEZvcm1hdHRlcnMuYnl0ZXMoaXRlbS5zaXplKSkgwrcgXChBcHBGb3JtYXR0ZXJzLmRhdGUoaXRlbS5tb2RpZmljYXRpb25EYXRlKSkiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5mb250KC5jYXB0aW9uKS5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICAgICAgICAgICAgICBpZiBpdGVtLmlzRGlyZWN0b3J5IHsgSW1hZ2Uoc3lzdGVtTmFtZTogImNoZXZyb24ucmlnaHQiKS5mb250KC5jYXB0aW9uKS5mb3JlZ3JvdW5kU3R5bGUoLnRlcnRpYXJ5KSB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLnN3aXBlQWN0aW9ucyhlZGdlOiAudHJhaWxpbmcpIHsKICAgICAgICAgICAgICAgICAgICBCdXR0b24ocm9sZTogLmRlc3RydWN0aXZlKSB7IGRlbGV0aW5nID0gaXRlbSB9IGxhYmVsOiB7IExhYmVsKCLliKDpmaQiLCBzeXN0ZW1JbWFnZTogInRyYXNoIikgfQogICAgICAgICAgICAgICAgICAgIEJ1dHRvbiB7IHJlbmFtaW5nID0gaXRlbTsgcmVuYW1lVGV4dCA9IGl0ZW0ubmFtZSB9IGxhYmVsOiB7IExhYmVsKCLph43lkb3lkI0iLCBzeXN0ZW1JbWFnZTogInBlbmNpbCIpIH0udGludCgub3JhbmdlKQogICAgICAgICAgICAgICAgICAgIEJ1dHRvbiB7IG1vdmluZyA9IGl0ZW07IG1vdmVGb2xkZXJOYW1lID0gIiIgfSBsYWJlbDogeyBMYWJlbCgi56e75YqoIiwgc3lzdGVtSW1hZ2U6ICJmb2xkZXIiKSB9LnRpbnQoLnB1cnBsZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5zd2lwZUFjdGlvbnMoZWRnZTogLmxlYWRpbmcpIHsKICAgICAgICAgICAgICAgICAgICBpZiAhaXRlbS5pc0RpcmVjdG9yeSB7IFNoYXJlTGluayhpdGVtOiBpdGVtLnVybCkgeyBMYWJlbCgi5YiG5LqrIiwgc3lzdGVtSW1hZ2U6ICJzcXVhcmUuYW5kLmFycm93LnVwIikgfS50aW50KC5ibHVlKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0ubGlzdFN0eWxlKC5wbGFpbikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YXIgc3RvcmFnZUZvb3Rlcjogc29tZSBWaWV3IHsKICAgICAgICBIU3RhY2sgewogICAgICAgICAgICBJbWFnZShzeXN0ZW1OYW1lOiAiaW50ZXJuYWxkcml2ZS5maWxsIikuZm9yZWdyb3VuZFN0eWxlKC5ibHVlKQogICAgICAgICAgICBUZXh0KCLlupTnlKjmspnnm5Llt7LljaDnlKggXChBcHBGb3JtYXR0ZXJzLmJ5dGVzKHNlcnZpY2Uuc2FuZGJveFVzZWRCeXRlcykpIMK3IOiuvuWkh+WPr+eUqCBcKEFwcEZvcm1hdHRlcnMuYnl0ZXMoRGV2aWNlSW5mb1NlcnZpY2UuZnJlZVN0b3JhZ2UpKSIpCiAgICAgICAgICAgICAgICAuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpCiAgICAgICAgICAgIFNwYWNlcigpCiAgICAgICAgICAgIGlmICFzZXJ2aWNlLmN1cnJlbnRQYXRoLmlzRW1wdHkgeyBCdXR0b24oIui/lOWbnuS4iue6pyIpIHsgc2VydmljZS5nb1VwKCkgfS5mb250KC5jYXB0aW9uKSB9CiAgICAgICAgfS5wYWRkaW5nKC5ob3Jpem9udGFsKS5wYWRkaW5nKC52ZXJ0aWNhbCwgOCkuYmFja2dyb3VuZChDb2xvciguc2Vjb25kYXJ5U3lzdGVtQmFja2dyb3VuZCkpCiAgICB9Cn0KCnN0cnVjdCBEb2N1bWVudFBpY2tlcjogVUlWaWV3Q29udHJvbGxlclJlcHJlc2VudGFibGUgewogICAgdmFyIG9uUGljazogKFVSTCkgLT4gVm9pZAogICAgZnVuYyBtYWtlVUlWaWV3Q29udHJvbGxlcihjb250ZXh0OiBDb250ZXh0KSAtPiBVSURvY3VtZW50UGlja2VyVmlld0NvbnRyb2xsZXIgewogICAgICAgIGxldCBwaWNrZXIgPSBVSURvY3VtZW50UGlja2VyVmlld0NvbnRyb2xsZXIoZm9yT3BlbmluZ0NvbnRlbnRUeXBlczogW1VUVHlwZS5pdGVtXSwgYXNDb3B5OiB0cnVlKQogICAgICAgIHBpY2tlci5kZWxlZ2F0ZSA9IGNvbnRleHQuY29vcmRpbmF0b3IKICAgICAgICBwaWNrZXIuYWxsb3dzTXVsdGlwbGVTZWxlY3Rpb24gPSBmYWxzZQogICAgICAgIHJldHVybiBwaWNrZXIKICAgIH0KICAgIGZ1bmMgdXBkYXRlVUlWaWV3Q29udHJvbGxlcihfIHZjOiBVSURvY3VtZW50UGlja2VyVmlld0NvbnRyb2xsZXIsIGNvbnRleHQ6IENvbnRleHQpIHt9CiAgICBmdW5jIG1ha2VDb29yZGluYXRvcigpIC0+IENvb3JkaW5hdG9yIHsgQ29vcmRpbmF0b3Iob25QaWNrOiBvblBpY2spIH0KICAgIGZpbmFsIGNsYXNzIENvb3JkaW5hdG9yOiBOU09iamVjdCwgVUlEb2N1bWVudFBpY2tlckRlbGVnYXRlIHsKICAgICAgICBsZXQgb25QaWNrOiAoVVJMKSAtPiBWb2lkCiAgICAgICAgaW5pdChvblBpY2s6IEBlc2NhcGluZyAoVVJMKSAtPiBWb2lkKSB7IHNlbGYub25QaWNrID0gb25QaWNrIH0KICAgICAgICBmdW5jIGRvY3VtZW50UGlja2VyKF8gY29udHJvbGxlcjogVUlEb2N1bWVudFBpY2tlclZpZXdDb250cm9sbGVyLCBkaWRQaWNrRG9jdW1lbnRzQXQgdXJsczogW1VSTF0pIHsKICAgICAgICAgICAgaWYgbGV0IHVybCA9IHVybHMuZmlyc3QgeyBvblBpY2sodXJsKSB9CiAgICAgICAgfQogICAgfQp9Cg==
+import SwiftUI
+import UniformTypeIdentifiers
+import UIKit
+
+struct FileManagerView: View {
+    @StateObject private var service = FileService()
+    @State private var sort: FileSortOption = .name
+    @State private var query = ""
+    @State private var showNewFolder = false
+    @State private var showNewFile = false
+    @State private var showImporter = false
+    @State private var newName = ""
+    @State private var renaming: FileItem?
+    @State private var renameText = ""
+    @State private var moving: FileItem?
+    @State private var moveFolderName = ""
+    @State private var deleting: FileItem?
+
+    var body: some View {
+        NavigationStack {
+            VStack(spacing: 0) {
+                breadcrumbBar
+                Divider()
+                content
+                storageFooter
+            }
+            .navigationTitle("文件管理")
+            .searchable(text: $query, prompt: "搜索当前文件夹")
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Menu {
+                        Picker("排序方式", selection: $sort) { ForEach(FileSortOption.allCases) { Text($0.rawValue).tag($0) } }
+                    } label: { Label("排序", systemImage: "arrow.up.arrow.down") }
+                }
+                ToolbarItem(placement: .primaryAction) {
+                    Menu {
+                        Button { newName = ""; showNewFolder = true } label: { Label("新建文件夹", systemImage: "folder.badge.plus") }
+                        Button { newName = ""; showNewFile = true } label: { Label("新建文本文件", systemImage: "doc.badge.plus") }
+                        Button { showImporter = true } label: { Label("从系统文件导入", systemImage: "square.and.arrow.down") }
+                    } label: { Image(systemName: "plus.circle.fill") }
+                }
+            }
+            .onAppear { service.load(sort: sort, query: query) }
+            .onChange(of: sort) { _, _ in service.load(sort: sort, query: query) }
+            .onChange(of: query) { _, _ in service.load(sort: sort, query: query) }
+            .onChange(of: service.currentPath) { _, _ in service.load(sort: sort, query: query) }
+            .alert("新建文件夹", isPresented: $showNewFolder) {
+                TextField("文件夹名称", text: $newName)
+                Button("取消", role: .cancel) {}
+                Button("创建") { if !newName.isEmpty { service.createFolder(named: newName); service.load(sort: sort, query: query) } }
+            }
+            .alert("新建文本文件", isPresented: $showNewFile) {
+                TextField("文件名称", text: $newName)
+                Button("取消", role: .cancel) {}
+                Button("创建") { if !newName.isEmpty { service.createTextFile(named: newName); service.load(sort: sort, query: query) } }
+            }
+            .alert("重命名", isPresented: Binding(get: { renaming != nil }, set: { if !$0 { renaming = nil } })) {
+                TextField("新名称", text: $renameText)
+                Button("取消", role: .cancel) { renaming = nil }
+                Button("保存") { if let item = renaming, !renameText.isEmpty { service.rename(item, to: renameText); renaming = nil; service.load(sort: sort, query: query) } }
+            }
+            .alert("移动到文件夹", isPresented: Binding(get: { moving != nil }, set: { if !$0 { moving = nil } })) {
+                TextField("目标文件夹名称（当前目录内）", text: $moveFolderName)
+                Button("取消", role: .cancel) { moving = nil }
+                Button("移动") { if let item = moving, !moveFolderName.isEmpty { service.move(item, toFolderNamed: moveFolderName); moving = nil; service.load(sort: sort, query: query) } }
+            } message: { Text("文件将被移动到当前目录下的该文件夹中，不存在会自动创建。") }
+            .confirmationDialog("确定删除「\(deleting?.name ?? "")」吗？此操作不可恢复。", isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } }), titleVisibility: .visible) {
+                Button("删除", role: .destructive) { if let item = deleting { service.delete(item); deleting = nil; service.load(sort: sort, query: query) } }
+                Button("取消", role: .cancel) { deleting = nil }
+            }
+            .sheet(isPresented: $showImporter) {
+                DocumentPicker { url in service.importFile(from: url); service.load(sort: sort, query: query) }
+                    .ignoresSafeArea()
+            }
+            .alert("提示", isPresented: Binding(get: { service.errorMessage != nil }, set: { if !$0 { service.errorMessage = nil } })) {
+                Button("好的", role: .cancel) { service.errorMessage = nil }
+            } message: { Text(service.errorMessage ?? "") }
+        }
+    }
+
+    private var breadcrumbBar: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 4) {
+                breadcrumbButton(title: "此应用", index: 0)
+                ForEach(Array(service.currentPath.enumerated()), id: \.offset) { idx, name in
+                    Image(systemName: "chevron.right").font(.caption2).foregroundStyle(.secondary)
+                    breadcrumbButton(title: name, index: idx + 1)
+                }
+                Spacer()
+            }.padding(.horizontal).padding(.vertical, 8)
+        }.background(Color(.secondarySystemBackground))
+    }
+    private func breadcrumbButton(title: String, index: Int) -> some View {
+        Button { service.navigate(toBreadcrumb: index) } label: {
+            Text(title).font(.subheadline.weight(.medium))
+                .padding(.horizontal, 10).padding(.vertical, 5)
+                .background(index == service.currentPath.count ? Color.blue.opacity(0.15) : Color.clear, in: Capsule())
+        }
+    }
+
+    @ViewBuilder private var content: some View {
+        if service.items.isEmpty {
+            ContentUnavailableView("此文件夹为空", systemImage: "folder", description: Text("点右上角 + 新建文件夹，或从系统文件导入。相机拍摄的照片会出现在「相机照片」文件夹里。"))
+        } else {
+            List(service.items) { item in
+                Button {
+                    if item.isDirectory { service.enter(item) }
+                } label: {
+                    HStack(spacing: 12) {
+                        Image(systemName: item.systemImage).font(.title3)
+                            .foregroundStyle(item.isDirectory ? .orange : .blue).frame(width: 30)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(item.name).foregroundStyle(.primary).lineLimit(1)
+                            Text(item.isDirectory ? "文件夹" : "\(AppFormatters.bytes(item.size)) · \(AppFormatters.date(item.modificationDate))")
+                                .font(.caption).foregroundStyle(.secondary)
+                        }
+                        Spacer()
+                        if item.isDirectory { Image(systemName: "chevron.right").font(.caption).foregroundStyle(.tertiary) }
+                    }
+                }
+                .swipeActions(edge: .trailing) {
+                    Button(role: .destructive) { deleting = item } label: { Label("删除", systemImage: "trash") }
+                    Button { renaming = item; renameText = item.name } label: { Label("重命名", systemImage: "pencil") }.tint(.orange)
+                    Button { moving = item; moveFolderName = "" } label: { Label("移动", systemImage: "folder") }.tint(.purple)
+                }
+                .swipeActions(edge: .leading) {
+                    if !item.isDirectory { ShareLink(item: item.url) { Label("分享", systemImage: "square.and.arrow.up") }.tint(.blue) }
+                }
+            }.listStyle(.plain)
+        }
+    }
+
+    private var storageFooter: some View {
+        HStack {
+            Image(systemName: "internaldrive.fill").foregroundStyle(.blue)
+            Text("应用沙盒已占用 \(AppFormatters.bytes(service.sandboxUsedBytes)) · 设备可用 \(AppFormatters.bytes(DeviceInfoService.freeStorage))")
+                .font(.caption).foregroundStyle(.secondary)
+            Spacer()
+            if !service.currentPath.isEmpty { Button("返回上级") { service.goUp() }.font(.caption) }
+        }.padding(.horizontal).padding(.vertical, 8).background(Color(.secondarySystemBackground))
+    }
+}
+
+struct DocumentPicker: UIViewControllerRepresentable {
+    var onPick: (URL) -> Void
+    func makeUIViewController(context: Context) -> UIDocumentPickerViewController {
+        let picker = UIDocumentPickerViewController(forOpeningContentTypes: [UTType.item], asCopy: true)
+        picker.delegate = context.coordinator
+        picker.allowsMultipleSelection = false
+        return picker
+    }
+    func updateUIViewController(_ vc: UIDocumentPickerViewController, context: Context) {}
+    func makeCoordinator() -> Coordinator { Coordinator(onPick: onPick) }
+    final class Coordinator: NSObject, UIDocumentPickerDelegate {
+        let onPick: (URL) -> Void
+        init(onPick: @escaping (URL) -> Void) { self.onPick = onPick }
+        func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) {
+            if let url = urls.first { onPick(url) }
+        }
+    }
+}
