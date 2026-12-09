@@ -1,1 +1,176 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IFVJS2l0CmltcG9ydCBDb3JlTW90aW9uCmltcG9ydCBMb2NhbEF1dGhlbnRpY2F0aW9uCmltcG9ydCBBVkZvdW5kYXRpb24KaW1wb3J0IENvcmVUZWxlcGhvbnkKI2lmIGNhbkltcG9ydChEYXJ3aW4pCmltcG9ydCBEYXJ3aW4KI2VuZGlmCgplbnVtIERldmljZUluZm9TZXJ2aWNlIHsKICAgIHN0YXRpYyB2YXIgbWFjaGluZUlkZW50aWZpZXI6IFN0cmluZyB7CiAgICAgICAgdmFyIHN5c3RlbUluZm8gPSB1dHNuYW1lKCkKICAgICAgICB1bmFtZSgmc3lzdGVtSW5mbykKICAgICAgICBsZXQgbWlycm9yID0gTWlycm9yKHJlZmxlY3Rpbmc6IHN5c3RlbUluZm8ubWFjaGluZSkKICAgICAgICBsZXQgaWRlbnRpZmllciA9IG1pcnJvci5jaGlsZHJlbi5yZWR1Y2UoIiIpIHsgcGFydGlhbCwgZWxlbWVudCBpbgogICAgICAgICAgICBndWFyZCBsZXQgdmFsdWUgPSBlbGVtZW50LnZhbHVlIGFzPyBJbnQ4LCB2YWx1ZSAhPSAwIGVsc2UgeyByZXR1cm4gcGFydGlhbCB9CiAgICAgICAgICAgIHJldHVybiBwYXJ0aWFsICsgU3RyaW5nKFVuaWNvZGVTY2FsYXIoVUludDgodmFsdWUpKSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGlkZW50aWZpZXIuaXNFbXB0eSA/ICLmnKrnn6UiIDogaWRlbnRpZmllcgogICAgfQoKICAgIHN0YXRpYyB2YXIgdG90YWxTdG9yYWdlOiBJbnQ2NCB7CiAgICAgICAgKHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5hdHRyaWJ1dGVzT2ZGaWxlU3lzdGVtKGZvclBhdGg6IE5TSG9tZURpcmVjdG9yeSgpKSk/Wy5zeXN0ZW1TaXplXSBhcz8gSW50NjQgPz8gMAogICAgfQogICAgc3RhdGljIHZhciBmcmVlU3RvcmFnZTogSW50NjQgewogICAgICAgIGlmIGxldCB1cmwgPSB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQudXJsKGZvcjogLmRvY3VtZW50RGlyZWN0b3J5LCBpbjogLnVzZXJEb21haW5NYXNrLCBhcHByb3ByaWF0ZUZvcjogbmlsLCBjcmVhdGU6IGZhbHNlKSwKICAgICAgICAgICBsZXQgdiA9IHRyeT8gdXJsLnJlc291cmNlVmFsdWVzKGZvcktleXM6IFsudm9sdW1lQXZhaWxhYmxlQ2FwYWNpdHlGb3JJbXBvcnRhbnRVc2FnZUtleV0pLAogICAgICAgICAgIGxldCBjYXAgPSB2LnZvbHVtZUF2YWlsYWJsZUNhcGFjaXR5Rm9ySW1wb3J0YW50VXNhZ2UgeyByZXR1cm4gY2FwIH0KICAgICAgICByZXR1cm4gKHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5hdHRyaWJ1dGVzT2ZGaWxlU3lzdGVtKGZvclBhdGg6IE5TSG9tZURpcmVjdG9yeSgpKSk/Wy5zeXN0ZW1GcmVlU2l6ZV0gYXM/IEludDY0ID8/IDAKICAgIH0KCiAgICBzdGF0aWMgdmFyIHVzZWRNZW1vcnlCeXRlczogSW50NjQgewogICAgICAgIHZhciBpbmZvID0gbWFjaF90YXNrX2Jhc2ljX2luZm8oKQogICAgICAgIHZhciBjb3VudCA9IG1hY2hfbXNnX3R5cGVfbnVtYmVyX3QoTWVtb3J5TGF5b3V0PG1hY2hfdGFza19iYXNpY19pbmZvPi5zaXplIC8gTWVtb3J5TGF5b3V0PGludGVnZXJfdD4uc2l6ZSkKICAgICAgICBsZXQgcmVzdWx0ID0gd2l0aFVuc2FmZU11dGFibGVQb2ludGVyKHRvOiAmaW5mbykgewogICAgICAgICAgICAkMC53aXRoTWVtb3J5UmVib3VuZCh0bzogaW50ZWdlcl90LnNlbGYsIGNhcGFjaXR5OiBJbnQoY291bnQpKSB7CiAgICAgICAgICAgICAgICB0YXNrX2luZm8obWFjaF90YXNrX3NlbGZfLCB0YXNrX2ZsYXZvcl90KE1BQ0hfVEFTS19CQVNJQ19JTkZPKSwgJDAsICZjb3VudCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0ID09IEtFUk5fU1VDQ0VTUyA/IEludDY0KGluZm8ucmVzaWRlbnRfc2l6ZSkgOiAwCiAgICB9CgogICAgc3RhdGljIGZ1bmMgaXBBZGRyZXNzZXMoKSAtPiBbKGludGVyZmFjZTogU3RyaW5nLCBhZGRyZXNzOiBTdHJpbmcpXSB7CiAgICAgICAgdmFyIHJlc3VsdDogWyhTdHJpbmcsIFN0cmluZyldID0gW10KICAgICAgICB2YXIgaWZhZGRyOiBVbnNhZmVNdXRhYmxlUG9pbnRlcjxpZmFkZHJzPj8KICAgICAgICBndWFyZCBnZXRpZmFkZHJzKCZpZmFkZHIpID09IDAsIGxldCBmaXJzdCA9IGlmYWRkciBlbHNlIHsgcmV0dXJuIFtdIH0KICAgICAgICBkZWZlciB7IGZyZWVpZmFkZHJzKGlmYWRkcikgfQogICAgICAgIGZvciBwdHIgaW4gc2VxdWVuY2UoZmlyc3Q6IGZpcnN0LCBuZXh0OiB7ICQwLnBvaW50ZWUuaWZhX25leHQgfSkgewogICAgICAgICAgICBsZXQgZmxhZ3MgPSBJbnQzMihwdHIucG9pbnRlZS5pZmFfZmxhZ3MpCiAgICAgICAgICAgIGd1YXJkIChmbGFncyAmIElGRl9VUCkgPT0gSUZGX1VQLCAoZmxhZ3MgJiBJRkZfTE9PUEJBQ0spID09IDAgZWxzZSB7IGNvbnRpbnVlIH0KICAgICAgICAgICAgZ3VhcmQgbGV0IGFkZHIgPSBwdHIucG9pbnRlZS5pZmFfYWRkciwgYWRkci5wb2ludGVlLnNhX2ZhbWlseSA9PSBVSW50OChBRl9JTkVUKSBlbHNlIHsgY29udGludWUgfQogICAgICAgICAgICB2YXIgaG9zdCA9IFtDQ2hhcl0ocmVwZWF0aW5nOiAwLCBjb3VudDogSW50KE5JX01BWEhPU1QpKQogICAgICAgICAgICBnZXRuYW1laW5mbyhhZGRyLCBzb2NrbGVuX3QoYWRkci5wb2ludGVlLnNhX2xlbiksICZob3N0LCBzb2NrbGVuX3QoaG9zdC5jb3VudCksIG5pbCwgMCwgTklfTlVNRVJJQ0hPU1QpCiAgICAgICAgICAgIGxldCBuYW1lID0gU3RyaW5nKGNTdHJpbmc6IHB0ci5wb2ludGVlLmlmYV9uYW1lKQogICAgICAgICAgICBsZXQgaXAgPSBTdHJpbmcodmFsaWRhdGluZ1VURjg6IGhvc3QpID8/ICIiCiAgICAgICAgICAgIGlmICFpcC5pc0VtcHR5IHsgcmVzdWx0LmFwcGVuZCgobmFtZSwgaXApKSB9CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICBzdGF0aWMgZnVuYyBhbGxTZWN0aW9ucygpIC0+IFtEZXZpY2VJbmZvU2VjdGlvbl0gewogICAgICAgIGxldCBkZXZpY2UgPSBVSURldmljZS5jdXJyZW50CiAgICAgICAgZGV2aWNlLmlzQmF0dGVyeU1vbml0b3JpbmdFbmFibGVkID0gdHJ1ZQogICAgICAgIGxldCBzY3JlZW4gPSBVSVNjcmVlbi5tYWluCiAgICAgICAgbGV0IGJvdW5kcyA9IHNjcmVlbi5ib3VuZHMKICAgICAgICBsZXQgbmF0aXZlID0gc2NyZWVuLm5hdGl2ZUJvdW5kcwogICAgICAgIGxldCB0b3RhbE1lbSA9IFByb2Nlc3NJbmZvLnByb2Nlc3NJbmZvLnBoeXNpY2FsTWVtb3J5CiAgICAgICAgbGV0IGNhcnJpZXIgPSBDVFRlbGVwaG9ueU5ldHdvcmtJbmZvKCkuc2VydmljZVN1YnNjcmliZXJDZWxsdWxhclByb3ZpZGVycz8udmFsdWVzLmZpcnN0CiAgICAgICAgbGV0IG1vdGlvbiA9IENNTW90aW9uTWFuYWdlcigpCiAgICAgICAgbGV0IGxhID0gTEFDb250ZXh0KCkKICAgICAgICB2YXIgbGFFcnJvcjogTlNFcnJvcj8KICAgICAgICBsZXQgY2FuQmlvID0gbGEuY2FuRXZhbHVhdGVQb2xpY3koLmRldmljZU93bmVyQXV0aGVudGljYXRpb25XaXRoQmlvbWV0cmljcywgZXJyb3I6ICZsYUVycm9yKQogICAgICAgIGxldCBiaW9OYW1lOiBTdHJpbmcgPSBzd2l0Y2ggbGEuYmlvbWV0cnlUeXBlIHsKICAgICAgICBjYXNlIC5mYWNlSUQ6ICLpnaLlrrkgSUTvvIhGYWNlIElE77yJ5Y+v55SoIgogICAgICAgIGNhc2UgLnRvdWNoSUQ6ICLop6bmjqcgSUTvvIhUb3VjaCBJRO+8ieWPr+eUqCIKICAgICAgICBjYXNlIC5vcHRpY0lEOiAiT3B0aWMgSUQg5Y+v55SoIgogICAgICAgIGNhc2UgLm5vbmU6ICLml6DnlJ/nianor4bliKvmiJbmnKrorr7nva4iCiAgICAgICAgQHVua25vd24gZGVmYXVsdDogIuacquefpeexu+WeiyIKICAgICAgICB9CiAgICAgICAgbGV0IGNhbWVyYXMgPSBBVkNhcHR1cmVEZXZpY2UuRGlzY292ZXJ5U2Vzc2lvbigKICAgICAgICAgICAgZGV2aWNlVHlwZXM6IFsuYnVpbHRJbldpZGVBbmdsZUNhbWVyYSwgLmJ1aWx0SW5UZWxlcGhvdG9DYW1lcmEsIC5idWlsdEluVWx0cmFXaWRlQ2FtZXJhLCAuYnVpbHRJblRydWVEZXB0aENhbWVyYSwgLmJ1aWx0SW5EdWFsQ2FtZXJhLCAuYnVpbHRJbkR1YWxXaWRlQ2FtZXJhLCAuYnVpbHRJblRyaXBsZUNhbWVyYSwgLmJ1aWx0SW5MaURBUkRlcHRoQ2FtZXJhXSwKICAgICAgICAgICAgbWVkaWFUeXBlOiAudmlkZW8sIHBvc2l0aW9uOiAudW5zcGVjaWZpZWQpLmRldmljZXMKICAgICAgICB2YXIgY2FtZXJhSXRlbXMgPSBjYW1lcmFzLm1hcCB7IGRldiAtPiBEZXZpY2VJbmZvSXRlbSBpbgogICAgICAgICAgICBsZXQgZGltcyA9IENNVmlkZW9Gb3JtYXREZXNjcmlwdGlvbkdldERpbWVuc2lvbnMoZGV2LmFjdGl2ZUZvcm1hdC5mb3JtYXREZXNjcmlwdGlvbikKICAgICAgICAgICAgcmV0dXJuIERldmljZUluZm9JdGVtKHRpdGxlOiBkZXYubG9jYWxpemVkTmFtZSwKICAgICAgICAgICAgICAgIHZhbHVlOiAi5L2N572u77yaXChkZXYucG9zaXRpb24gPT0gLmZyb250ID8gIuWJjee9riIgOiBkZXYucG9zaXRpb24gPT0gLmJhY2sgPyAi5ZCO572uIiA6ICLlhbbku5YiKSDCtyDmnIDlpKfliIbovqjnjofnuqYgXChkaW1zLndpZHRoKcOXXChkaW1zLmhlaWdodCkiLAogICAgICAgICAgICAgICAgc3lzdGVtSW1hZ2U6ICJjYW1lcmEiKQogICAgICAgIH0KICAgICAgICBpZiBjYW1lcmFJdGVtcy5pc0VtcHR5IHsgY2FtZXJhSXRlbXMgPSBbRGV2aWNlSW5mb0l0ZW0odGl0bGU6ICLmkYTlg4/lpLTorr7lpIciLCB2YWx1ZTogIuacquajgOa1i+WIsO+8iOaooeaLn+WZqOaIluaXoOebuOacuuehrOS7tu+8iSIsIHN5c3RlbUltYWdlOiAiY2FtZXJhLnNsYXNoIildIH0KCiAgICAgICAgbGV0IGlwcyA9IGlwQWRkcmVzc2VzKCkKICAgICAgICBsZXQgaXBJdGVtcyA9IGlwcy5pc0VtcHR5CiAgICAgICAgICAgID8gW0RldmljZUluZm9JdGVtKHRpdGxlOiAiSVAg5Zyw5Z2AIiwgdmFsdWU6ICLmnKrojrflj5bliLDvvIjmnKrov57mjqXnvZHnu5zvvIkiLCBzeXN0ZW1JbWFnZTogIm5ldHdvcmsiKV0KICAgICAgICAgICAgOiBpcHMubWFwIHsgRGV2aWNlSW5mb0l0ZW0odGl0bGU6ICQwLmludGVyZmFjZSA9PSAiZW4wIiA/ICLml6Dnur/lsYDln5/nvZHvvIhXaS1Gae+8icK3IFwoJDAuaW50ZXJmYWNlKSIgOiAi572R57uc5o6l5Y+jIMK3IFwoJDAuaW50ZXJmYWNlKSIsIHZhbHVlOiAkMC5hZGRyZXNzLCBzeXN0ZW1JbWFnZTogIm5ldHdvcmsiKSB9CgogICAgICAgIGxldCBiYXR0ZXJ5TGV2ZWwgPSBkZXZpY2UuYmF0dGVyeUxldmVsID49IDAgPyAiXChJbnQoZGV2aWNlLmJhdHRlcnlMZXZlbCAqIDEwMCkpJSIgOiAi5pyq55+l77yI5qih5ouf5Zmo77yJIgogICAgICAgIGxldCBiYXR0ZXJ5U3RhdGU6IFN0cmluZyA9IHN3aXRjaCBkZXZpY2UuYmF0dGVyeVN0YXRlIHsKICAgICAgICBjYXNlIC5jaGFyZ2luZzogIuato+WcqOWFheeUtSIKICAgICAgICBjYXNlIC5mdWxsOiAi5bey5YWF5ruhIgogICAgICAgIGNhc2UgLnVucGx1Z2dlZDogIuacqui/nuaOpeeUtea6kCIKICAgICAgICBkZWZhdWx0OiAi5pyq55+lIgogICAgICAgIH0KICAgICAgICBsZXQgdGhlcm1hbDogU3RyaW5nID0gc3dpdGNoIFByb2Nlc3NJbmZvLnByb2Nlc3NJbmZvLnRoZXJtYWxTdGF0ZSB7CiAgICAgICAgY2FzZSAubm9taW5hbDogIuato+W4uCIKICAgICAgICBjYXNlIC5mYWlyOiAi55Wl54OtIgogICAgICAgIGNhc2UgLnNlcmlvdXM6ICLovoPng63vvIjns7vnu5/lj6/og73pmY3popHvvIkiCiAgICAgICAgY2FzZSAuY3JpdGljYWw6ICLov4fng63vvIjor7flhrfljbTorr7lpIfvvIkiCiAgICAgICAgQHVua25vd24gZGVmYXVsdDogIuacquefpSIKICAgICAgICB9CiAgICAgICAgbGV0IGFyY2ggPSAiYXJtNjTvvIhBcHBsZSDoiq/niYfmnrbmnoTvvIkiCgogICAgICAgIHJldHVybiBbCiAgICAgICAgICAgIERldmljZUluZm9TZWN0aW9uKHRpdGxlOiAi6K6+5aSHIiwgc3lzdGVtSW1hZ2U6ICJpcGhvbmUiLCBpdGVtczogWwogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLorr7lpIflkI3np7AiLCB2YWx1ZTogZGV2aWNlLm5hbWUsIHN5c3RlbUltYWdlOiAidGFnIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuacuuWei+agh+ivhuespiIsIHZhbHVlOiBtYWNoaW5lSWRlbnRpZmllciwgc3lzdGVtSW1hZ2U6ICJudW1iZXIiKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi6K6+5aSH5Z6L5Y+3IiwgdmFsdWU6IGRldmljZS5tb2RlbCwgc3lzdGVtSW1hZ2U6ICJpcGhvbmUiKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi57O757uf5ZCN56ewIiwgdmFsdWU6IGRldmljZS5zeXN0ZW1OYW1lLCBzeXN0ZW1JbWFnZTogImdlYXIiKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi57O757uf54mI5pysIiwgdmFsdWU6IGRldmljZS5zeXN0ZW1WZXJzaW9uLCBzeXN0ZW1JbWFnZTogImluZm8uY2lyY2xlIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuiuvuWkh+WUr+S4gOagh+ivhiIsIHZhbHVlOiAi57O757uf5pyq5byA5pS+55yf5a6eIFVESUTvvJvlupTnlKjlj6rog73ojrflj5bpmo/mnLrkvpvlupTllYbmoIfor4bvvIzljbjovb3ph43oo4Xlj6/og73lj5jljJYiLCBzeXN0ZW1JbWFnZTogImxvY2suc2hpZWxkIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuS+m+W6lOWVhuagh+ivhu+8iElERlbvvIkiLCB2YWx1ZTogZGV2aWNlLmlkZW50aWZpZXJGb3JWZW5kb3I/LnV1aWRTdHJpbmcgPz8gIuS4jeWPr+eUqCIsIHN5c3RlbUltYWdlOiAicGVyc29uLmJhZGdlLmtleSIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLlvZPliY3or63oqIAiLCB2YWx1ZTogTG9jYWxlLnByZWZlcnJlZExhbmd1YWdlcy5maXJzdCA/PyAi5pyq55+lIiwgc3lzdGVtSW1hZ2U6ICJjaGFyYWN0ZXIuYnViYmxlIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuaXtuWMuiIsIHZhbHVlOiBUaW1lWm9uZS5jdXJyZW50LmlkZW50aWZpZXIsIHN5c3RlbUltYWdlOiAiY2xvY2siKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIERldmljZUluZm9TZWN0aW9uKHRpdGxlOiAi5bGP5bmVIiwgc3lzdGVtSW1hZ2U6ICJkaXNwbGF5IiwgaXRlbXM6IFsKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi6YC76L6R5YiG6L6o546HIiwgdmFsdWU6ICJcKEludChib3VuZHMud2lkdGgpKSDDlyBcKEludChib3VuZHMuaGVpZ2h0KSkg54K5Iiwgc3lzdGVtSW1hZ2U6ICJyZWN0YW5nbGUiKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi54mp55CG5YiG6L6o546HIiwgdmFsdWU6ICJcKEludChuYXRpdmUud2lkdGgpKSDDlyBcKEludChuYXRpdmUuaGVpZ2h0KSkg5YOP57SgIiwgc3lzdGVtSW1hZ2U6ICJyZWN0YW5nbGUuZXhwYW5kLnZlcnRpY2FsIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIue8qeaUvuWboOWtkCIsIHZhbHVlOiBTdHJpbmcoZm9ybWF0OiAiQCUuMWZ4Iiwgc2NyZWVuLnNjYWxlKSwgc3lzdGVtSW1hZ2U6ICJtYWduaWZ5aW5nZ2xhc3MiKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi5b2T5YmN5Lqu5bqmIiwgdmFsdWU6IFN0cmluZyhmb3JtYXQ6ICIlLjBmJSUiLCBzY3JlZW4uYnJpZ2h0bmVzcyAqIDEwMCksIHN5c3RlbUltYWdlOiAic3VuLm1heCIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLmnIDlpKfliLfmlrDnjociLCB2YWx1ZTogIlwoc2NyZWVuLm1heGltdW1GcmFtZXNQZXJTZWNvbmQpIEh6XChzY3JlZW4ubWF4aW11bUZyYW1lc1BlclNlY29uZCA+PSAxMjAgPyAi77yI5pSv5oyBIFByb01vdGlvbiDpq5jliLfmlrDnjofvvIkiIDogIiIpIiwgc3lzdGVtSW1hZ2U6ICJ3YXZlZm9ybS5wYXRoIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuW5v+iJsuWfn++8iFAz77yJIiwgdmFsdWU6IHNjcmVlbi50cmFpdENvbGxlY3Rpb24uZGlzcGxheUdhbXV0ID09IC5QMyA/ICLmlK/mjIHmmL7npLogUDMg5bm/6Imy5Z+fIiA6ICJzUkdCIOiJsuWfnyIsIHN5c3RlbUltYWdlOiAicGFpbnRwYWxldHRlIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuWOn+W9qeaYvuekuiIsIHZhbHVlOiAi57O757uf5pyq5ZCR5bqU55So5byA5pS+5Y6f5b2p5byA5YWz54q25oCB77yM6K+35Zyo57O757uf44CM6K6+572uID4g5pi+56S65LiO5Lqu5bqm44CN5Lit5p+l55yLIiwgc3lzdGVtSW1hZ2U6ICJzdW4uYW5kLmhvcml6b24iKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIERldmljZUluZm9TZWN0aW9uKHRpdGxlOiAi5aSE55CG5Zmo5LiO5YaF5a2YIiwgc3lzdGVtSW1hZ2U6ICJjcHUiLCBpdGVtczogWwogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLlpITnkIblmajmoLjlv4PmlbAiLCB2YWx1ZTogIlwoUHJvY2Vzc0luZm8ucHJvY2Vzc0luZm8ucHJvY2Vzc29yQ291bnQpIOaguCIsIHN5c3RlbUltYWdlOiAiY3B1IiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuW9k+WJjea0u+i3g+aguOW/g+aVsCIsIHZhbHVlOiAiXChQcm9jZXNzSW5mby5wcm9jZXNzSW5mby5hY3RpdmVQcm9jZXNzb3JDb3VudCkg5qC4Iiwgc3lzdGVtSW1hZ2U6ICJjcHUuZmlsbCIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLlpITnkIblmajmnrbmnoQiLCB2YWx1ZTogYXJjaCwgc3lzdGVtSW1hZ2U6ICJtZW1vcnljaGlwIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuaAu+eJqeeQhuWGheWtmCIsIHZhbHVlOiBBcHBGb3JtYXR0ZXJzLmJ5dGVzKEludDY0KHRvdGFsTWVtKSksIHN5c3RlbUltYWdlOiAibWVtb3J5Y2hpcC5maWxsIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuacrOW6lOeUqOW9k+WJjeWNoOeUqOWGheWtmCIsIHZhbHVlOiB1c2VkTWVtb3J5Qnl0ZXMgPiAwID8gQXBwRm9ybWF0dGVycy5ieXRlcyh1c2VkTWVtb3J5Qnl0ZXMpIDogIuacquefpSIsIHN5c3RlbUltYWdlOiAiY2hhcnQuYmFyIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuezu+e7n+i/kOihjOaXtumXtCIsIHZhbHVlOiBTdHJpbmcoZm9ybWF0OiAiJS4xZiDlsI/ml7YiLCBQcm9jZXNzSW5mby5wcm9jZXNzSW5mby5zeXN0ZW1VcHRpbWUgLyAzNjAwKSwgc3lzdGVtSW1hZ2U6ICJ0aW1lciIpLAogICAgICAgICAgICBdKSwKICAgICAgICAgICAgRGV2aWNlSW5mb1NlY3Rpb24odGl0bGU6ICLlrZjlgqjnqbrpl7QiLCBzeXN0ZW1JbWFnZTogImludGVybmFsZHJpdmUiLCBpdGVtczogWwogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLmgLvlrrnph48iLCB2YWx1ZTogQXBwRm9ybWF0dGVycy5ieXRlcyh0b3RhbFN0b3JhZ2UpLCBzeXN0ZW1JbWFnZTogImludGVybmFsZHJpdmUiKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi5Y+v55So5a656YePIiwgdmFsdWU6IEFwcEZvcm1hdHRlcnMuYnl0ZXMoZnJlZVN0b3JhZ2UpLCBzeXN0ZW1JbWFnZTogImludGVybmFsZHJpdmUuZmlsbCIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLlt7LnlKjlrrnph48iLCB2YWx1ZTogQXBwRm9ybWF0dGVycy5ieXRlcyhtYXgoMCwgdG90YWxTdG9yYWdlIC0gZnJlZVN0b3JhZ2UpKSwgc3lzdGVtSW1hZ2U6ICJjaGFydC5waWUiKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIERldmljZUluZm9TZWN0aW9uKHRpdGxlOiAi55S15rGgIiwgc3lzdGVtSW1hZ2U6ICJiYXR0ZXJ5LjEwMCIsIGl0ZW1zOiBbCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIueUtemHjyIsIHZhbHVlOiBiYXR0ZXJ5TGV2ZWwsIHN5c3RlbUltYWdlOiAiYmF0dGVyeS43NSIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLlhYXnlLXnirbmgIEiLCB2YWx1ZTogYmF0dGVyeVN0YXRlLCBzeXN0ZW1JbWFnZTogImJvbHQiKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi5L2O55S16YeP5qih5byPIiwgdmFsdWU6IFByb2Nlc3NJbmZvLnByb2Nlc3NJbmZvLmlzTG93UG93ZXJNb2RlRW5hYmxlZCA/ICLlt7LlvIDlkK8iIDogIuacquW8gOWQryIsIHN5c3RlbUltYWdlOiAibGVhZiIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLorr7lpIfng63nirbmgIEiLCB2YWx1ZTogdGhlcm1hbCwgc3lzdGVtSW1hZ2U6ICJ0aGVybW9tZXRlci5tZWRpdW0iKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi55S15rGg5rip5bqmIiwgdmFsdWU6ICLns7vnu5/mnKrlvIDmlL7nlLXmsaDmuKnluqbnrYnmlbDmja7vvIzlhazlvIAgQVBJIOaXoOazleiOt+WPliIsIHN5c3RlbUltYWdlOiAidGhlcm1vbWV0ZXIuc2xhc2giKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIERldmljZUluZm9TZWN0aW9uKHRpdGxlOiAi572R57ucIiwgc3lzdGVtSW1hZ2U6ICJ3aWZpIiwgaXRlbXM6IGlwSXRlbXMgKyBbCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIui/kOiQpeWVhiIsIHZhbHVlOiBjYXJyaWVyPy5jYXJyaWVyTmFtZSA/PyAi5pegIFNJTSDljaHmiJbns7vnu5/mnKrmj5DkvpvvvIhpT1MgMTYg6LW36L+Q6JCl5ZWG5L+h5oGv5Y+X6ZmQ77yJIiwgc3lzdGVtSW1hZ2U6ICJhbnRlbm5hLnJhZGlvd2F2ZXMubGVmdC5hbmQucmlnaHQiKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi56e75Yqo572R57uc5Luj56CBIiwgdmFsdWU6IFtjYXJyaWVyPy5tb2JpbGVDb3VudHJ5Q29kZSwgY2Fycmllcj8ubW9iaWxlTmV0d29ya0NvZGVdLmNvbXBhY3RNYXAgeyAkMCB9LmpvaW5lZChzZXBhcmF0b3I6ICIgLyAiKS5pc0VtcHR5ID8gIuS4jeWPr+eUqCIgOiBbY2Fycmllcj8ubW9iaWxlQ291bnRyeUNvZGUsIGNhcnJpZXI/Lm1vYmlsZU5ldHdvcmtDb2RlXS5jb21wYWN0TWFwIHsgJDAgfS5qb2luZWQoc2VwYXJhdG9yOiAiIC8gIiksIHN5c3RlbUltYWdlOiAic2ltY2FyZCIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLkuLvmnLrlkI0iLCB2YWx1ZTogUHJvY2Vzc0luZm8ucHJvY2Vzc0luZm8uaG9zdE5hbWUsIHN5c3RlbUltYWdlOiAic2VydmVyLnJhY2siKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIERldmljZUluZm9TZWN0aW9uKHRpdGxlOiAi5Lyg5oSf5Zmo5LiO55Sf54mp6K+G5YirIiwgc3lzdGVtSW1hZ2U6ICJzZW5zb3IudGFnLnJhZGlvd2F2ZXMuZm9yd2FyZCIsIGl0ZW1zOiBbCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIueUn+eJqeivhuWIqyIsIHZhbHVlOiBjYW5CaW8gPyBiaW9OYW1lIDogIuS4jeWPr+eUqOaIluacquW9leWFpe+8iFwoYmlvTmFtZSnvvIkiLCBzeXN0ZW1JbWFnZTogImZhY2VpZCIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLpmYDonrrku6oiLCB2YWx1ZTogbW90aW9uLmlzR3lyb0F2YWlsYWJsZSA/ICLlj6/nlKgiIDogIuS4jeWPr+eUqCIsIHN5c3RlbUltYWdlOiAiZ3lyb3Njb3BlIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuWKoOmAn+W6puiuoSIsIHZhbHVlOiBtb3Rpb24uaXNBY2NlbGVyb21ldGVyQXZhaWxhYmxlID8gIuWPr+eUqCIgOiAi5LiN5Y+v55SoIiwgc3lzdGVtSW1hZ2U6ICJtb3ZlLjNkIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIuejgeWKm+iuoSIsIHZhbHVlOiBtb3Rpb24uaXNNYWduZXRvbWV0ZXJBdmFpbGFibGUgPyAi5Y+v55SoIiA6ICLkuI3lj6/nlKgiLCBzeXN0ZW1JbWFnZTogImNvbXBhc3MuZHJhd2luZyIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLorr7lpIfov5DliqjmlbDmja4iLCB2YWx1ZTogbW90aW9uLmlzRGV2aWNlTW90aW9uQXZhaWxhYmxlID8gIuWPr+eUqCIgOiAi5LiN5Y+v55SoIiwgc3lzdGVtSW1hZ2U6ICJmaWd1cmUud2Fsay5tb3Rpb24iKSwKICAgICAgICAgICAgXSksCiAgICAgICAgICAgIERldmljZUluZm9TZWN0aW9uKHRpdGxlOiAi55u45py656Gs5Lu2Iiwgc3lzdGVtSW1hZ2U6ICJjYW1lcmEiLCBpdGVtczogY2FtZXJhSXRlbXMpLAogICAgICAgICAgICBEZXZpY2VJbmZvU2VjdGlvbih0aXRsZTogIuWFtuS7luiDveWKmyIsIHN5c3RlbUltYWdlOiAiZWxsaXBzaXMuY2lyY2xlIiwgaXRlbXM6IFsKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi6JOd54mZIiwgdmFsdWU6ICLok53niZnnirbmgIHpnIDmjojmnYPlkI7nlLHns7vnu5/ok53niZnmoYbmnrbmj5DkvpvvvIzmnKrmjojmnYPml7bkuI3kuLvliqjnlLPor7fvvJvlj6/lnKjns7vnu5/orr7nva7kuK3nrqHnkIYiLCBzeXN0ZW1JbWFnZTogIndhdmUuMy5yaWdodCIpLAogICAgICAgICAgICAgICAgLmluaXQodGl0bGU6ICLlpJrngrnop6bmjqciLCB2YWx1ZTogIuaUr+aMgSIsIHN5c3RlbUltYWdlOiAiaGFuZC50YXAiKSwKICAgICAgICAgICAgICAgIC5pbml0KHRpdGxlOiAi6L6F5Yqp5Yqf6IO9IMK3IOWHj+W8seWKqOaAgeaViOaenCIsIHZhbHVlOiBVSUFjY2Vzc2liaWxpdHkuaXNSZWR1Y2VNb3Rpb25FbmFibGVkID8gIuW3suW8gOWQryIgOiAi5pyq5byA5ZCvIiwgc3lzdGVtSW1hZ2U6ICJhY2Nlc3NpYmlsaXR5IiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIui+heWKqeWKn+iDvSDCtyDnspfkvZPmloflrZciLCB2YWx1ZTogVUlBY2Nlc3NpYmlsaXR5LmlzQm9sZFRleHRFbmFibGVkID8gIuW3suW8gOWQryIgOiAi5pyq5byA5ZCvIiwgc3lzdGVtSW1hZ2U6ICJib2xkIiksCiAgICAgICAgICAgICAgICAuaW5pdCh0aXRsZTogIua3seiJsuaooeW8jyIsIHZhbHVlOiBzY3JlZW4udHJhaXRDb2xsZWN0aW9uLnVzZXJJbnRlcmZhY2VTdHlsZSA9PSAuZGFyayA/ICLlt7LlvIDlkK8iIDogIuacquW8gOWQryAvIOi3n+maj+ezu+e7nyIsIHN5c3RlbUltYWdlOiAibW9vbiIpLAogICAgICAgICAgICBdKSwKICAgICAgICBdCiAgICB9Cn0K
+import Foundation
+import UIKit
+import CoreMotion
+import LocalAuthentication
+import AVFoundation
+import CoreTelephony
+#if canImport(Darwin)
+import Darwin
+#endif
+
+enum DeviceInfoService {
+    static var machineIdentifier: String {
+        var systemInfo = utsname()
+        uname(&systemInfo)
+        let mirror = Mirror(reflecting: systemInfo.machine)
+        let identifier = mirror.children.reduce("") { partial, element in
+            guard let value = element.value as? Int8, value != 0 else { return partial }
+            return partial + String(UnicodeScalar(UInt8(value)))
+        }
+        return identifier.isEmpty ? "未知" : identifier
+    }
+
+    static var totalStorage: Int64 {
+        (try? FileManager.default.attributesOfFileSystem(forPath: NSHomeDirectory()))?[.systemSize] as? Int64 ?? 0
+    }
+    static var freeStorage: Int64 {
+        if let url = try? FileManager.default.url(for: .documentDirectory, in: .userDomainMask, appropriateFor: nil, create: false),
+           let v = try? url.resourceValues(forKeys: [.volumeAvailableCapacityForImportantUsageKey]),
+           let cap = v.volumeAvailableCapacityForImportantUsage { return cap }
+        return (try? FileManager.default.attributesOfFileSystem(forPath: NSHomeDirectory()))?[.systemFreeSize] as? Int64 ?? 0
+    }
+
+    static var usedMemoryBytes: Int64 {
+        var info = mach_task_basic_info()
+        var count = mach_msg_type_number_t(MemoryLayout<mach_task_basic_info>.size / MemoryLayout<integer_t>.size)
+        let result = withUnsafeMutablePointer(to: &info) {
+            $0.withMemoryRebound(to: integer_t.self, capacity: Int(count)) {
+                task_info(mach_task_self_, task_flavor_t(MACH_TASK_BASIC_INFO), $0, &count)
+            }
+        }
+        return result == KERN_SUCCESS ? Int64(info.resident_size) : 0
+    }
+
+    static func ipAddresses() -> [(interface: String, address: String)] {
+        var result: [(String, String)] = []
+        var ifaddr: UnsafeMutablePointer<ifaddrs>?
+        guard getifaddrs(&ifaddr) == 0, let first = ifaddr else { return [] }
+        defer { freeifaddrs(ifaddr) }
+        for ptr in sequence(first: first, next: { $0.pointee.ifa_next }) {
+            let flags = Int32(ptr.pointee.ifa_flags)
+            guard (flags & IFF_UP) == IFF_UP, (flags & IFF_LOOPBACK) == 0 else { continue }
+            guard let addr = ptr.pointee.ifa_addr, addr.pointee.sa_family == UInt8(AF_INET) else { continue }
+            var host = [CChar](repeating: 0, count: Int(NI_MAXHOST))
+            getnameinfo(addr, socklen_t(addr.pointee.sa_len), &host, socklen_t(host.count), nil, 0, NI_NUMERICHOST)
+            let name = String(cString: ptr.pointee.ifa_name)
+            let ip = String(validatingUTF8: host) ?? ""
+            if !ip.isEmpty { result.append((name, ip)) }
+        }
+        return result
+    }
+
+    static func allSections() -> [DeviceInfoSection] {
+        let device = UIDevice.current
+        device.isBatteryMonitoringEnabled = true
+        let screen = UIScreen.main
+        let bounds = screen.bounds
+        let native = screen.nativeBounds
+        let totalMem = ProcessInfo.processInfo.physicalMemory
+        let carrier = CTTelephonyNetworkInfo().serviceSubscriberCellularProviders?.values.first
+        let motion = CMMotionManager()
+        let la = LAContext()
+        var laError: NSError?
+        let canBio = la.canEvaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, error: &laError)
+        let bioName: String = switch la.biometryType {
+        case .faceID: "面容 ID（Face ID）可用"
+        case .touchID: "触控 ID（Touch ID）可用"
+        case .opticID: "Optic ID 可用"
+        case .none: "无生物识别或未设置"
+        @unknown default: "未知类型"
+        }
+        let cameras = AVCaptureDevice.DiscoverySession(
+            deviceTypes: [.builtInWideAngleCamera, .builtInTelephotoCamera, .builtInUltraWideCamera, .builtInTrueDepthCamera, .builtInDualCamera, .builtInDualWideCamera, .builtInTripleCamera, .builtInLiDARDepthCamera],
+            mediaType: .video, position: .unspecified).devices
+        var cameraItems = cameras.map { dev -> DeviceInfoItem in
+            let dims = CMVideoFormatDescriptionGetDimensions(dev.activeFormat.formatDescription)
+            return DeviceInfoItem(title: dev.localizedName,
+                value: "位置：\(dev.position == .front ? "前置" : dev.position == .back ? "后置" : "其他") · 最大分辨率约 \(dims.width)×\(dims.height)",
+                systemImage: "camera")
+        }
+        if cameraItems.isEmpty { cameraItems = [DeviceInfoItem(title: "摄像头设备", value: "未检测到（模拟器或无相机硬件）", systemImage: "camera.slash")] }
+
+        let ips = ipAddresses()
+        let ipItems = ips.isEmpty
+            ? [DeviceInfoItem(title: "IP 地址", value: "未获取到（未连接网络）", systemImage: "network")]
+            : ips.map { DeviceInfoItem(title: $0.interface == "en0" ? "无线局域网（Wi-Fi）· \($0.interface)" : "网络接口 · \($0.interface)", value: $0.address, systemImage: "network") }
+
+        let batteryLevel = device.batteryLevel >= 0 ? "\(Int(device.batteryLevel * 100))%" : "未知（模拟器）"
+        let batteryState: String = switch device.batteryState {
+        case .charging: "正在充电"
+        case .full: "已充满"
+        case .unplugged: "未连接电源"
+        default: "未知"
+        }
+        let thermal: String = switch ProcessInfo.processInfo.thermalState {
+        case .nominal: "正常"
+        case .fair: "略热"
+        case .serious: "较热（系统可能降频）"
+        case .critical: "过热（请冷却设备）"
+        @unknown default: "未知"
+        }
+        let arch = "arm64（Apple 芯片架构）"
+
+        return [
+            DeviceInfoSection(title: "设备", systemImage: "iphone", items: [
+                .init(title: "设备名称", value: device.name, systemImage: "tag"),
+                .init(title: "机型标识符", value: machineIdentifier, systemImage: "number"),
+                .init(title: "设备型号", value: device.model, systemImage: "iphone"),
+                .init(title: "系统名称", value: device.systemName, systemImage: "gear"),
+                .init(title: "系统版本", value: device.systemVersion, systemImage: "info.circle"),
+                .init(title: "设备唯一标识", value: "系统未开放真实 UDID；应用只能获取随机供应商标识，卸载重装可能变化", systemImage: "lock.shield"),
+                .init(title: "供应商标识（IDFV）", value: device.identifierForVendor?.uuidString ?? "不可用", systemImage: "person.badge.key"),
+                .init(title: "当前语言", value: Locale.preferredLanguages.first ?? "未知", systemImage: "character.bubble"),
+                .init(title: "时区", value: TimeZone.current.identifier, systemImage: "clock"),
+            ]),
+            DeviceInfoSection(title: "屏幕", systemImage: "display", items: [
+                .init(title: "逻辑分辨率", value: "\(Int(bounds.width)) × \(Int(bounds.height)) 点", systemImage: "rectangle"),
+                .init(title: "物理分辨率", value: "\(Int(native.width)) × \(Int(native.height)) 像素", systemImage: "rectangle.expand.vertical"),
+                .init(title: "缩放因子", value: String(format: "@%.1fx", screen.scale), systemImage: "magnifyingglass"),
+                .init(title: "当前亮度", value: String(format: "%.0f%%", screen.brightness * 100), systemImage: "sun.max"),
+                .init(title: "最大刷新率", value: "\(screen.maximumFramesPerSecond) Hz\(screen.maximumFramesPerSecond >= 120 ? "（支持 ProMotion 高刷新率）" : "")", systemImage: "waveform.path"),
+                .init(title: "广色域（P3）", value: screen.traitCollection.displayGamut == .P3 ? "支持显示 P3 广色域" : "sRGB 色域", systemImage: "paintpalette"),
+                .init(title: "原彩显示", value: "系统未向应用开放原彩开关状态，请在系统「设置 > 显示与亮度」中查看", systemImage: "sun.and.horizon"),
+            ]),
+            DeviceInfoSection(title: "处理器与内存", systemImage: "cpu", items: [
+                .init(title: "处理器核心数", value: "\(ProcessInfo.processInfo.processorCount) 核", systemImage: "cpu"),
+                .init(title: "当前活跃核心数", value: "\(ProcessInfo.processInfo.activeProcessorCount) 核", systemImage: "cpu.fill"),
+                .init(title: "处理器架构", value: arch, systemImage: "memorychip"),
+                .init(title: "总物理内存", value: AppFormatters.bytes(Int64(totalMem)), systemImage: "memorychip.fill"),
+                .init(title: "本应用当前占用内存", value: usedMemoryBytes > 0 ? AppFormatters.bytes(usedMemoryBytes) : "未知", systemImage: "chart.bar"),
+                .init(title: "系统运行时间", value: String(format: "%.1f 小时", ProcessInfo.processInfo.systemUptime / 3600), systemImage: "timer"),
+            ]),
+            DeviceInfoSection(title: "存储空间", systemImage: "internaldrive", items: [
+                .init(title: "总容量", value: AppFormatters.bytes(totalStorage), systemImage: "internaldrive"),
+                .init(title: "可用容量", value: AppFormatters.bytes(freeStorage), systemImage: "internaldrive.fill"),
+                .init(title: "已用容量", value: AppFormatters.bytes(max(0, totalStorage - freeStorage)), systemImage: "chart.pie"),
+            ]),
+            DeviceInfoSection(title: "电池", systemImage: "battery.100", items: [
+                .init(title: "电量", value: batteryLevel, systemImage: "battery.75"),
+                .init(title: "充电状态", value: batteryState, systemImage: "bolt"),
+                .init(title: "低电量模式", value: ProcessInfo.processInfo.isLowPowerModeEnabled ? "已开启" : "未开启", systemImage: "leaf"),
+                .init(title: "设备热状态", value: thermal, systemImage: "thermometer.medium"),
+                .init(title: "电池温度", value: "系统未开放电池温度等数据，公开 API 无法获取", systemImage: "thermometer.slash"),
+            ]),
+            DeviceInfoSection(title: "网络", systemImage: "wifi", items: ipItems + [
+                .init(title: "运营商", value: carrier?.carrierName ?? "无 SIM 卡或系统未提供（iOS 16 起运营商信息受限）", systemImage: "antenna.radiowaves.left.and.right"),
+                .init(title: "移动网络代码", value: [carrier?.mobileCountryCode, carrier?.mobileNetworkCode].compactMap { $0 }.joined(separator: " / ").isEmpty ? "不可用" : [carrier?.mobileCountryCode, carrier?.mobileNetworkCode].compactMap { $0 }.joined(separator: " / "), systemImage: "simcard"),
+                .init(title: "主机名", value: ProcessInfo.processInfo.hostName, systemImage: "server.rack"),
+            ]),
+            DeviceInfoSection(title: "传感器与生物识别", systemImage: "sensor.tag.radiowaves.forward", items: [
+                .init(title: "生物识别", value: canBio ? bioName : "不可用或未录入（\(bioName)）", systemImage: "faceid"),
+                .init(title: "陀螺仪", value: motion.isGyroAvailable ? "可用" : "不可用", systemImage: "gyroscope"),
+                .init(title: "加速度计", value: motion.isAccelerometerAvailable ? "可用" : "不可用", systemImage: "move.3d"),
+                .init(title: "磁力计", value: motion.isMagnetometerAvailable ? "可用" : "不可用", systemImage: "compass.drawing"),
+                .init(title: "设备运动数据", value: motion.isDeviceMotionAvailable ? "可用" : "不可用", systemImage: "figure.walk.motion"),
+            ]),
+            DeviceInfoSection(title: "相机硬件", systemImage: "camera", items: cameraItems),
+            DeviceInfoSection(title: "其他能力", systemImage: "ellipsis.circle", items: [
+                .init(title: "蓝牙", value: "蓝牙状态需授权后由系统蓝牙框架提供，未授权时不主动申请；可在系统设置中管理", systemImage: "wave.3.right"),
+                .init(title: "多点触控", value: "支持", systemImage: "hand.tap"),
+                .init(title: "辅助功能 · 减弱动态效果", value: UIAccessibility.isReduceMotionEnabled ? "已开启" : "未开启", systemImage: "accessibility"),
+                .init(title: "辅助功能 · 粗体文字", value: UIAccessibility.isBoldTextEnabled ? "已开启" : "未开启", systemImage: "bold"),
+                .init(title: "深色模式", value: screen.traitCollection.userInterfaceStyle == .dark ? "已开启" : "未开启 / 跟随系统", systemImage: "moon"),
+            ]),
+        ]
+    }
+}
