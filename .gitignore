@@ -1,1 +1,8 @@
-YnVpbGQvCkRlcml2ZWREYXRhLwoqLmlwYQpQYXlsb2FkLwp4Y3VzZXJkYXRhLwoqLnhjdXNlcnN0YXRlCi5EU19TdG9yZQouc3dpZnRwbS8K
+build/
+DerivedData/
+*.ipa
+Payload/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+.swiftpm/
