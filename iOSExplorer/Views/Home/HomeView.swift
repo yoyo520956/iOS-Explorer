@@ -42,8 +42,8 @@ struct HomeView: View {
             LinearGradient(colors: [.blue, .purple, .indigo], startPoint: .topLeading, endPoint: .bottomTrailing)
             VStack(alignment: .leading, spacing: 6) {
                 Image(systemName: "iphone.gen3").font(.system(size: 36)).foregroundStyle(.white.opacity(0.9))
-                Text(UIDevice.current.name).font(.title2.bold()).foregroundStyle(.white)
-                Text("\(DeviceInfoService.machineIdentifier) · \(UIDevice.current.systemName) \(UIDevice.current.systemVersion)")
+                Text(DeviceInfoService.marketingName).font(.title2.bold()).foregroundStyle(.white)
+                Text("\(UIDevice.current.name) · \(DeviceInfoService.machineIdentifier) · \(UIDevice.current.systemName) \(UIDevice.current.systemVersion)")
                     .font(.subheadline).foregroundStyle(.white.opacity(0.85))
             }.padding(20)
         }
@@ -83,7 +83,7 @@ struct HomeView: View {
     private var tipsCard: some View {
         VStack(alignment: .leading, spacing: 8) {
             Label("使用小贴士", systemImage: "lightbulb.fill").font(.headline).foregroundStyle(.orange)
-            Text("「文件」页管理的是本应用沙盒内的真实文件；「相机」拍的照片会同时存到应用内文件夹和系统相册；「硬件」页可查看系统公开的全部设备信息，点任意一行即可复制。")
+            Text("本应用只做一件事：查看这台设备的全部硬件信息。「硬件」页按分组列出机型、芯片、内存、存储、屏幕、电池、网络、传感器与相机硬件参数，点任意一行即可复制，也可一键复制全部。系统未开放的数据（如电池健康度）会明确标注。")
                 .font(.subheadline).foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity, alignment: .leading).padding(20)
