@@ -427,7 +427,7 @@ enum DeviceInfoService {
                 .init(title: "时区", value: TimeZone.current.identifier, systemImage: "clock"),
                 .init(title: "首选语言", value: Locale.preferredLanguages.first ?? "未知", systemImage: "character.bubble"),
                 .init(title: "语言与地区", value: Locale.current.identifier, systemImage: "globe"),
-                .init(title: "日历", value: (Locale.current.calendar?.identifier).map { "\($0)" } ?? "未知", systemImage: "calendar"),
+                .init(title: "日历", value: "\(Locale.current.calendar.identifier)", systemImage: "calendar"),
                 .init(title: "旁白（VoiceOver）", value: UIAccessibility.isVoiceOverRunning ? "正在运行" : "未运行", systemImage: "eye"),
                 .init(title: "减弱动态效果", value: UIAccessibility.isReduceMotionEnabled ? "已开启" : "未开启", systemImage: "accessibility"),
                 .init(title: "降低透明度", value: UIAccessibility.isReduceTransparencyEnabled ? "已开启" : "未开启", systemImage: "square.on.square"),
