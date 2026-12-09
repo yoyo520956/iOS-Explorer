@@ -1,1 +1,51 @@
-aW1wb3J0IFN3aWZ0VUkKaW1wb3J0IFVJS2l0CgpzdHJ1Y3QgSGFyZHdhcmVJbmZvVmlldzogVmlldyB7CkBTdGF0ZSBwcml2YXRlIHZhciBzZWN0aW9uczogW0RldmljZUluZm9TZWN0aW9uXSA9IFtdCkBTdGF0ZSBwcml2YXRlIHZhciBjb3BpZWQgPSBmYWxzZQoKdmFyIGJvZHk6IHNvbWUgVmlldyB7Ck5hdmlnYXRpb25TdGFjayB7Ckxpc3QgewppZiBjb3BpZWQgewpTZWN0aW9uIHsgTGFiZWwoIuW3suWkjeWItuWIsOWJqui0tOadvyIsIHN5c3RlbUltYWdlOiAiY2hlY2ttYXJrLmNpcmNsZS5maWxsIikuZm9yZWdyb3VuZFN0eWxlKC5ncmVlbil9Cn0KRm9yRWFjaChzZWN0aW9ucykgeyBzZWN0aW9uIGluClNlY3Rpb24gewpGb3JFYWNoKHNlY3Rpb24uaXRlbXMpIHsgaXRlbSBpbgpIU3RhY2soc3BhY2luZzogMTIpIHsKSW1hZ2Uoc3lzdGVtTmFtZTogaXRlbS5zeXN0ZW1JbWFnZSkuZm9yZWdyb3VuZFN0eWxlKC5ibHVlKS5mcmFtZSh3aWR0aDogMjYpClZTdGFjayhhbGlnbm1lbnQ6LmxlYWRpbmcsIHNwYWNpbmc6IDIpIHsKVGV4dChpdGVtLnRpdGxlKS5mb250KC5zdWJoZWFkbGluZSkuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpClRleHQoaXRlbS52YWx1ZSkuZm9udCguYm9keSkKfQpTcGFjZXIoKQpJbWFnZShzeXN0ZW1OYW1lOiAiZG9jLm9uLmRvYyIpLmZvbnQoLmNhcHRpb24pLmZvcmVncm91bmRTdHlsZSgudGVydGlhcnkpCn0KLmNvbnRlbnRTaGFwZShSZWN0YW5nbGUoKSkKLm9uVGFwR2VzdHVyZSB7ClVJUGFzdGVib2FyZC5nZW5lcmFsLnN0cmluZyA9ICJcKGl0ZW0udGl0bGUp77yaXChpdGVtLnZhbHVlKSIKd2l0aEFuaW1hdGlvbiB7IGNvcGllZCA9IHRydWV9CkRpc3BhdGNoUXVldWUubWFpbi5hc3luY0FmdGVyKGRlYWRsaW5lOi5ub3coKSArIDEuNSkgeyB3aXRoQW5pbWF0aW9uIHsgY29waWVkID0gZmFsc2V9fQp9Cn0KfSBoZWFkZXI6IHsKTGFiZWwoc2VjdGlvbi50aXRsZSwgc3lzdGVtSW1hZ2U6IHNlY3Rpb24uc3lzdGVtSW1hZ2UpCn0KfQpTZWN0aW9uIHsKQnV0dG9uIHsKVUlQYXN0ZWJvYXJkLmdlbmVyYWwuc3RyaW5nID0gc2VjdGlvbnMubWFwIHsgIlxuIiArICQwLml0ZW1zLm1hcCB7ICJcKCQwLnRpdGxlKe+8mlwoJDAudmFsdWUpIn0uam9pbmVkKHNlcGFyYXRvcjogIlxuIil9LmpvaW5lZChzZXBhcmF0b3I6ICJcblxuIikKd2l0aEFuaW1hdGlvbiB7IGNvcGllZCA9IHRydWV9Cn0gbGFiZWw6IHsgTGFiZWwoIuWkjeWItuWFqOmDqOehrOS7tuS/oeaBryIsIHN5c3RlbUltYWdlOiAiZG9jLm9uLmRvYy5maWxsIil9Cn0gZm9vdGVyOiB7ClRleHQoIuivtOaYju+8muS7peS4iuWdh+S4uiBpT1Mg5YWs5byAIEFQSSDmj5DkvpvnmoTkv6Hmga/jgILnnJ/lrp4gVURJROOAgeeUteaxoOa4qeW6puOAgeWOn+W9qeW8gOWFs+etieezu+e7n+acquW8gOaUvueahOaVsOaNruW3suWcqOWvueW6lOihjOazqOaYju+8jOS7u+S9leaZrumAmuW6lOeUqOmDveaXoOazleiOt+WPluOAgueCueWHu+S7u+aEj+S4gOihjOWPr+WkjeWItuivpemhueWGheWuueOAgiIpCn0KfQoubmF2aWdhdGlvblRpdGxlKCLnoazku7bkv6Hmga8iKQoudG9vbGJhciB7IEJ1dHRvbiB7IHNlY3Rpb25zID0gRGV2aWNlSW5mb1NlcnZpY2UuYWxsU2VjdGlvbnMoKX0gbGFiZWw6IHsgTGFiZWwoIuWIt+aWsCIsIHN5c3RlbUltYWdlOiAiYXJyb3cuY2xvY2t3aXNlIil9fQoub25BcHBlYXIgeyBpZiBzZWN0aW9ucy5pc0VtcHR5IHsgc2VjdGlvbnMgPSBEZXZpY2VJbmZvU2VydmljZS5hbGxTZWN0aW9ucygpfX0KfQp9Cn0K
+import SwiftUI
+import UIKit
+
+struct HardwareInfoView: View {
+@State private var sections: [DeviceInfoSection] = []
+@State private var copied = false
+
+var body: some View {
+NavigationStack {
+List {
+if copied {
+Section { Label("已复制到剪贴板", systemImage: "checkmark.circle.fill").foregroundStyle(.green)}
+}
+ForEach(sections) { section in
+Section {
+ForEach(section.items) { item in
+HStack(spacing: 12) {
+Image(systemName: item.systemImage).foregroundStyle(.blue).frame(width: 26)
+VStack(alignment:.leading, spacing: 2) {
+Text(item.title).font(.subheadline).foregroundStyle(.secondary)
+Text(item.value).font(.body)
+}
+Spacer()
+Image(systemName: "doc.on.doc").font(.caption).foregroundStyle(.tertiary)
+}
+.contentShape(Rectangle())
+.onTapGesture {
+UIPasteboard.general.string = "\(item.title)：\(item.value)"
+withAnimation { copied = true}
+DispatchQueue.main.asyncAfter(deadline:.now() + 1.5) { withAnimation { copied = false}}
+}
+}
+} header: {
+Label(section.title, systemImage: section.systemImage)
+}
+}
+Section {
+Button {
+UIPasteboard.general.string = sections.map { "\n" + $0.items.map { "\($0.title)：\($0.value)"}.joined(separator: "\n")}.joined(separator: "\n\n")
+withAnimation { copied = true}
+} label: { Label("复制全部硬件信息", systemImage: "doc.on.doc.fill")}
+} footer: {
+Text("说明：以上均为 iOS 公开 API 提供的信息。真实 UDID、电池温度、原彩开关等系统未开放的数据已在对应行注明，任何普通应用都无法获取。点击任意一行可复制该项内容。")
+}
+}
+.navigationTitle("硬件信息")
+.toolbar { Button { sections = DeviceInfoService.allSections()} label: { Label("刷新", systemImage: "arrow.clockwise")}}
+.onAppear { if sections.isEmpty { sections = DeviceInfoService.allSections()}}
+}
+}
+}
