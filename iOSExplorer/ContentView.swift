@@ -1,1 +1,21 @@
-aW1wb3J0IFN3aWZ0VUkKCnN0cnVjdCBDb250ZW50VmlldzogVmlldyB7CiAgICB2YXIgYm9keTogc29tZSBWaWV3IHsKICAgICAgICBUYWJWaWV3IHsKICAgICAgICAgICAgSG9tZVZpZXcoKQogICAgICAgICAgICAgICAgLnRhYkl0ZW0geyBMYWJlbCgi6aaW6aG1Iiwgc3lzdGVtSW1hZ2U6ICJob3VzZS5maWxsIikgfQogICAgICAgICAgICBGaWxlTWFuYWdlclZpZXcoKQogICAgICAgICAgICAgICAgLnRhYkl0ZW0geyBMYWJlbCgi5paH5Lu2Iiwgc3lzdGVtSW1hZ2U6ICJmb2xkZXIuZmlsbCIpIH0KICAgICAgICAgICAgQ2FtZXJhVmlldygpCiAgICAgICAgICAgICAgICAudGFiSXRlbSB7IExhYmVsKCLnm7jmnLoiLCBzeXN0ZW1JbWFnZTogImNhbWVyYS5maWxsIikgfQogICAgICAgICAgICBIYXJkd2FyZUluZm9WaWV3KCkKICAgICAgICAgICAgICAgIC50YWJJdGVtIHsgTGFiZWwoIuehrOS7tiIsIHN5c3RlbUltYWdlOiAiY3B1LmZpbGwiKSB9CiAgICAgICAgICAgIFNldHRpbmdzVmlldygpCiAgICAgICAgICAgICAgICAudGFiSXRlbSB7IExhYmVsKCLorr7nva4iLCBzeXN0ZW1JbWFnZTogImdlYXJzaGFwZS5maWxsIikgfQogICAgICAgIH0KICAgICAgICAudGludCguYmx1ZSkKICAgIH0KfQoKI1ByZXZpZXcgeyBDb250ZW50VmlldygpIH0K
+import SwiftUI
+
+struct ContentView: View {
+    var body: some View {
+        TabView {
+            HomeView()
+                .tabItem { Label("首页", systemImage: "house.fill") }
+            FileManagerView()
+                .tabItem { Label("文件", systemImage: "folder.fill") }
+            CameraView()
+                .tabItem { Label("相机", systemImage: "camera.fill") }
+            HardwareInfoView()
+                .tabItem { Label("硬件", systemImage: "cpu.fill") }
+            SettingsView()
+                .tabItem { Label("设置", systemImage: "gearshape.fill") }
+        }
+        .tint(.blue)
+    }
+}
+
+#Preview { ContentView() }
