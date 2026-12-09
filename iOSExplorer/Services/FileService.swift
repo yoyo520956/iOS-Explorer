@@ -1,1 +1,84 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IFVJS2l0CgpATWFpbkFjdG9yCmZpbmFsIGNsYXNzIEZpbGVTZXJ2aWNlOiBPYnNlcnZhYmxlT2JqZWN0IHsKICAgIEBQdWJsaXNoZWQgdmFyIGl0ZW1zOiBbRmlsZUl0ZW1dID0gW10KICAgIEBQdWJsaXNoZWQgdmFyIGN1cnJlbnRQYXRoOiBbU3RyaW5nXSA9IFtdICAgLy8g55u45a+55LqOIERvY3VtZW50cyDnmoTot6/lvoTpnaLljIXlsZEKICAgIEBQdWJsaXNoZWQgdmFyIGVycm9yTWVzc2FnZTogU3RyaW5nPwogICAgbGV0IGZtID0gRmlsZU1hbmFnZXIuZGVmYXVsdAoKICAgIHZhciByb290VVJMOiBVUkwgeyBmbS51cmxzKGZvcjogLmRvY3VtZW50RGlyZWN0b3J5LCBpbjogLnVzZXJEb21haW5NYXNrKVswXSB9CiAgICB2YXIgY3VycmVudFVSTDogVVJMIHsgY3VycmVudFBhdGgucmVkdWNlKHJvb3RVUkwpIHsgJDAuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgkMSkgfSB9CiAgICB2YXIgcGhvdG9zVVJMOiBVUkwgewogICAgICAgIGxldCB1ID0gcm9vdFVSTC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCLnm7jmnLrnhafniYciLCBpc0RpcmVjdG9yeTogdHJ1ZSkKICAgICAgICB0cnk/IGZtLmNyZWF0ZURpcmVjdG9yeShhdDogdSwgd2l0aEludGVybWVkaWF0ZURpcmVjdG9yaWVzOiB0cnVlKQogICAgICAgIHJldHVybiB1CiAgICB9CgogICAgZnVuYyBsb2FkKHNvcnQ6IEZpbGVTb3J0T3B0aW9uID0gLm5hbWUsIHF1ZXJ5OiBTdHJpbmcgPSAiIikgewogICAgICAgIGRvIHsKICAgICAgICAgICAgbGV0IHVybHMgPSB0cnkgZm0uY29udGVudHNPZkRpcmVjdG9yeShhdDogY3VycmVudFVSTCwgaW5jbHVkaW5nUHJvcGVydGllc0ZvcktleXM6IFsuaXNEaXJlY3RvcnlLZXksIC5maWxlU2l6ZUtleSwgLmNvbnRlbnRNb2RpZmljYXRpb25EYXRlS2V5XSwgb3B0aW9uczogWy5za2lwc0hpZGRlbkZpbGVzXSkKICAgICAgICAgICAgdmFyIG1hcHBlZDogW0ZpbGVJdGVtXSA9IHRyeSB1cmxzLm1hcCB7IHVybCBpbgogICAgICAgICAgICAgICAgbGV0IHYgPSB0cnkgdXJsLnJlc291cmNlVmFsdWVzKGZvcktleXM6IFsuaXNEaXJlY3RvcnlLZXksIC5maWxlU2l6ZUtleSwgLmNvbnRlbnRNb2RpZmljYXRpb25EYXRlS2V5XSkKICAgICAgICAgICAgICAgIGxldCBzaXplOiBJbnQ2NCA9ICh2LmlzRGlyZWN0b3J5ID8/IGZhbHNlKSA/IEludDY0KGRpcmVjdG9yeVNpemUodXJsKSkgOiBJbnQ2NCh2LmZpbGVTaXplID8/IDApCiAgICAgICAgICAgICAgICByZXR1cm4gRmlsZUl0ZW0odXJsOiB1cmwsIG5hbWU6IHVybC5sYXN0UGF0aENvbXBvbmVudCwgaXNEaXJlY3Rvcnk6IHYuaXNEaXJlY3RvcnkgPz8gZmFsc2UsIHNpemU6IHNpemUsIG1vZGlmaWNhdGlvbkRhdGU6IHYuY29udGVudE1vZGlmaWNhdGlvbkRhdGUgPz8gRGF0ZSgpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICFxdWVyeS5pc0VtcHR5IHsgbWFwcGVkID0gbWFwcGVkLmZpbHRlciB7ICQwLm5hbWUubG9jYWxpemVkQ2FzZUluc2Vuc2l0aXZlQ29udGFpbnMocXVlcnkpIH0gfQogICAgICAgICAgICBtYXBwZWQuc29ydCB7CiAgICAgICAgICAgICAgICBpZiAkMC5pc0RpcmVjdG9yeSAhPSAkMS5pc0RpcmVjdG9yeSB7IHJldHVybiAkMC5pc0RpcmVjdG9yeSB9CiAgICAgICAgICAgICAgICBzd2l0Y2ggc29ydCB7CiAgICAgICAgICAgICAgICBjYXNlIC5uYW1lOiByZXR1cm4gJDAubmFtZS5sb2NhbGl6ZWRTdGFuZGFyZENvbXBhcmUoJDEubmFtZSkgPT0gLm9yZGVyZWRBc2NlbmRpbmcKICAgICAgICAgICAgICAgIGNhc2UgLnNpemU6IHJldHVybiAkMC5zaXplID4gJDEuc2l6ZQogICAgICAgICAgICAgICAgY2FzZSAuZGF0ZTogcmV0dXJuICQwLm1vZGlmaWNhdGlvbkRhdGUgPiAkMS5tb2RpZmljYXRpb25EYXRlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaXRlbXMgPSBtYXBwZWQKICAgICAgICB9IGNhdGNoIHsgZXJyb3JNZXNzYWdlID0gIuivu+WPluaWh+S7tuWkueWksei0pe+8mlwoZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24pIiB9CiAgICB9CgogICAgZnVuYyBkaXJlY3RvcnlTaXplKF8gdXJsOiBVUkwpIC0+IEludCB7CiAgICAgICAgZ3VhcmQgbGV0IGUgPSBmbS5lbnVtZXJhdG9yKGF0OiB1cmwsIGluY2x1ZGluZ1Byb3BlcnRpZXNGb3JLZXlzOiBbLmZpbGVTaXplS2V5XSkgZWxzZSB7IHJldHVybiAwIH0KICAgICAgICByZXR1cm4gZS5yZWR1Y2UoMCkgeyBhY2MsIGl0ZW0gaW4gYWNjICsgKCgoaXRlbSBhcz8gVVJMKS5mbGF0TWFwIHsgdHJ5PyAkMC5yZXNvdXJjZVZhbHVlcyhmb3JLZXlzOiBbLmZpbGVTaXplS2V5XSkuZmlsZVNpemUgfSkgPz8gMCkgfQogICAgfQogICAgdmFyIHNhbmRib3hVc2VkQnl0ZXM6IEludDY0IHsgSW50NjQoZGlyZWN0b3J5U2l6ZShyb290VVJMKSkgfQoKICAgIGZ1bmMgZW50ZXIoXyBpdGVtOiBGaWxlSXRlbSkgeyBndWFyZCBpdGVtLmlzRGlyZWN0b3J5IGVsc2UgeyByZXR1cm4gfTsgY3VycmVudFBhdGguYXBwZW5kKGl0ZW0ubmFtZSk7IH0KICAgIGZ1bmMgbmF2aWdhdGUodG9CcmVhZGNydW1iIGluZGV4OiBJbnQpIHsgY3VycmVudFBhdGggPSBBcnJheShjdXJyZW50UGF0aC5wcmVmaXgoaW5kZXgpKSB9IC8vIGluZGV4IDAgPSDmoLnnm67lvZUKICAgIGZ1bmMgZ29VcCgpIHsgaWYgIWN1cnJlbnRQYXRoLmlzRW1wdHkgeyBjdXJyZW50UGF0aC5yZW1vdmVMYXN0KCkgfSB9CgogICAgZnVuYyBjcmVhdGVGb2xkZXIobmFtZWQgbmFtZTogU3RyaW5nKSB7CiAgICAgICAgZG8geyB0cnkgZm0uY3JlYXRlRGlyZWN0b3J5KGF0OiBjdXJyZW50VVJMLmFwcGVuZGluZ1BhdGhDb21wb25lbnQobmFtZSksIHdpdGhJbnRlcm1lZGlhdGVEaXJlY3RvcmllczogZmFsc2UpIH0KICAgICAgICBjYXRjaCB7IGVycm9yTWVzc2FnZSA9ICLmlrDlu7rmlofku7blpLnlpLHotKXvvJpcKGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKSIgfQogICAgfQogICAgZnVuYyBjcmVhdGVUZXh0RmlsZShuYW1lZCBuYW1lOiBTdHJpbmcpIHsKICAgICAgICBsZXQgdXJsID0gY3VycmVudFVSTC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KG5hbWUuaGFzU3VmZml4KCIudHh0IikgPyBuYW1lIDogbmFtZSArICIudHh0IikKICAgICAgICB0cnk/ICLov5nmmK/nlLHjgIxpT1Mg5o6i57Si6ICF44CN5Yib5bu655qE56S65L6L5paH5Lu244CCXG7liJvlu7rml7bpl7TvvJpcKEFwcEZvcm1hdHRlcnMuZGF0ZShEYXRlKCkpKVxuIi53cml0ZSh0bzogdXJsLCBhdG9taWNhbGx5OiB0cnVlLCBlbmNvZGluZzogLnV0ZjgpCiAgICB9CiAgICBmdW5jIGRlbGV0ZShfIGl0ZW06IEZpbGVJdGVtKSB7CiAgICAgICAgZG8geyB0cnkgZm0ucmVtb3ZlSXRlbShhdDogaXRlbS51cmwpIH0gY2F0Y2ggeyBlcnJvck1lc3NhZ2UgPSAi5Yig6Zmk5aSx6LSl77yaXChlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbikiIH0KICAgIH0KICAgIGZ1bmMgcmVuYW1lKF8gaXRlbTogRmlsZUl0ZW0sIHRvIG5ld05hbWU6IFN0cmluZykgewogICAgICAgIGRvIHsgdHJ5IGZtLm1vdmVJdGVtKGF0OiBpdGVtLnVybCwgdG86IGl0ZW0udXJsLmRlbGV0aW5nTGFzdFBhdGhDb21wb25lbnQoKS5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KG5ld05hbWUpKSB9CiAgICAgICAgY2F0Y2ggeyBlcnJvck1lc3NhZ2UgPSAi6YeN5ZG95ZCN5aSx6LSl77yaXChlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbikiIH0KICAgIH0KICAgIGZ1bmMgbW92ZShfIGl0ZW06IEZpbGVJdGVtLCB0b0ZvbGRlck5hbWVkIGZvbGRlcjogU3RyaW5nKSB7CiAgICAgICAgLy8g56e75Yqo5Yiw5b2T5YmN55uu5b2V5LiL55qE5oyH5a6a5paH5Lu25aS577yI5paH5Lu25aS55LiN5a2Y5Zyo5YiZ5YWI5Yib5bu677yJCiAgICAgICAgZG8gewogICAgICAgICAgICBsZXQgZGVzdERpciA9IGN1cnJlbnRVUkwuYXBwZW5kaW5nUGF0aENvbXBvbmVudChmb2xkZXIsIGlzRGlyZWN0b3J5OiB0cnVlKQogICAgICAgICAgICB0cnkgZm0uY3JlYXRlRGlyZWN0b3J5KGF0OiBkZXN0RGlyLCB3aXRoSW50ZXJtZWRpYXRlRGlyZWN0b3JpZXM6IHRydWUpCiAgICAgICAgICAgIHRyeSBmbS5tb3ZlSXRlbShhdDogaXRlbS51cmwsIHRvOiBkZXN0RGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoaXRlbS5uYW1lKSkKICAgICAgICB9IGNhdGNoIHsgZXJyb3JNZXNzYWdlID0gIuenu+WKqOWksei0pe+8mlwoZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24pIiB9CiAgICB9CiAgICBmdW5jIGltcG9ydEZpbGUoZnJvbSBzb3VyY2U6IFVSTCkgewogICAgICAgIGxldCBzZWN1cmVkID0gc291cmNlLnN0YXJ0QWNjZXNzaW5nU2VjdXJpdHlTY29wZWRSZXNvdXJjZSgpCiAgICAgICAgZGVmZXIgeyBpZiBzZWN1cmVkIHsgc291cmNlLnN0b3BBY2Nlc3NpbmdTZWN1cml0eVNjb3BlZFJlc291cmNlKCkgfSB9CiAgICAgICAgZG8gewogICAgICAgICAgICB2YXIgZGVzdCA9IGN1cnJlbnRVUkwuYXBwZW5kaW5nUGF0aENvbXBvbmVudChzb3VyY2UubGFzdFBhdGhDb21wb25lbnQpCiAgICAgICAgICAgIGlmIGZtLmZpbGVFeGlzdHMoYXRQYXRoOiBkZXN0LnBhdGgpIHsKICAgICAgICAgICAgICAgIGRlc3QgPSBjdXJyZW50VVJMLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoIlwoc291cmNlLmRlbGV0aW5nUGF0aEV4dGVuc2lvbigpLmxhc3RQYXRoQ29tcG9uZW50KS3lia/mnKwuXChzb3VyY2UucGF0aEV4dGVuc2lvbikiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRyeSBmbS5jb3B5SXRlbShhdDogc291cmNlLCB0bzogZGVzdCkKICAgICAgICB9IGNhdGNoIHsgZXJyb3JNZXNzYWdlID0gIuWvvOWFpeWksei0pe+8mlwoZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24pIiB9CiAgICB9Cn0K
+import Foundation
+import UIKit
+
+@MainActor
+final class FileService: ObservableObject {
+    @Published var items: [FileItem] = []
+    @Published var currentPath: [String] = []   // 相对于 Documents 的路径面包屑
+    @Published var errorMessage: String?
+    let fm = FileManager.default
+
+    var rootURL: URL { fm.urls(for: .documentDirectory, in: .userDomainMask)[0] }
+    var currentURL: URL { currentPath.reduce(rootURL) { $0.appendingPathComponent($1) } }
+    var photosURL: URL {
+        let u = rootURL.appendingPathComponent("相机照片", isDirectory: true)
+        try? fm.createDirectory(at: u, withIntermediateDirectories: true)
+        return u
+    }
+
+    func load(sort: FileSortOption = .name, query: String = "") {
+        do {
+            let urls = try fm.contentsOfDirectory(at: currentURL, includingPropertiesForKeys: [.isDirectoryKey, .fileSizeKey, .contentModificationDateKey], options: [.skipsHiddenFiles])
+            var mapped: [FileItem] = try urls.map { url in
+                let v = try url.resourceValues(forKeys: [.isDirectoryKey, .fileSizeKey, .contentModificationDateKey])
+                let size: Int64 = (v.isDirectory ?? false) ? Int64(directorySize(url)) : Int64(v.fileSize ?? 0)
+                return FileItem(url: url, name: url.lastPathComponent, isDirectory: v.isDirectory ?? false, size: size, modificationDate: v.contentModificationDate ?? Date())
+            }
+            if !query.isEmpty { mapped = mapped.filter { $0.name.localizedCaseInsensitiveContains(query) } }
+            mapped.sort {
+                if $0.isDirectory != $1.isDirectory { return $0.isDirectory }
+                switch sort {
+                case .name: return $0.name.localizedStandardCompare($1.name) == .orderedAscending
+                case .size: return $0.size > $1.size
+                case .date: return $0.modificationDate > $1.modificationDate
+                }
+            }
+            items = mapped
+        } catch { errorMessage = "读取文件夹失败：\(error.localizedDescription)" }
+    }
+
+    func directorySize(_ url: URL) -> Int {
+        guard let e = fm.enumerator(at: url, includingPropertiesForKeys: [.fileSizeKey]) else { return 0 }
+        return e.reduce(0) { acc, item in acc + (((item as? URL).flatMap { try? $0.resourceValues(forKeys: [.fileSizeKey]).fileSize }) ?? 0) }
+    }
+    var sandboxUsedBytes: Int64 { Int64(directorySize(rootURL)) }
+
+    func enter(_ item: FileItem) { guard item.isDirectory else { return }; currentPath.append(item.name); }
+    func navigate(toBreadcrumb index: Int) { currentPath = Array(currentPath.prefix(index)) } // index 0 = 根目录
+    func goUp() { if !currentPath.isEmpty { currentPath.removeLast() } }
+
+    func createFolder(named name: String) {
+        do { try fm.createDirectory(at: currentURL.appendingPathComponent(name), withIntermediateDirectories: false) }
+        catch { errorMessage = "新建文件夹失败：\(error.localizedDescription)" }
+    }
+    func createTextFile(named name: String) {
+        let url = currentURL.appendingPathComponent(name.hasSuffix(".txt") ? name : name + ".txt")
+        try? "这是由「iOS 探索者」创建的示例文件。\n创建时间：\(AppFormatters.date(Date()))\n".write(to: url, atomically: true, encoding: .utf8)
+    }
+    func delete(_ item: FileItem) {
+        do { try fm.removeItem(at: item.url) } catch { errorMessage = "删除失败：\(error.localizedDescription)" }
+    }
+    func rename(_ item: FileItem, to newName: String) {
+        do { try fm.moveItem(at: item.url, to: item.url.deletingLastPathComponent().appendingPathComponent(newName)) }
+        catch { errorMessage = "重命名失败：\(error.localizedDescription)" }
+    }
+    func move(_ item: FileItem, toFolderNamed folder: String) {
+        // 移动到当前目录下的指定文件夹（文件夹不存在则先创建）
+        do {
+            let destDir = currentURL.appendingPathComponent(folder, isDirectory: true)
+            try fm.createDirectory(at: destDir, withIntermediateDirectories: true)
+            try fm.moveItem(at: item.url, to: destDir.appendingPathComponent(item.name))
+        } catch { errorMessage = "移动失败：\(error.localizedDescription)" }
+    }
+    func importFile(from source: URL) {
+        let secured = source.startAccessingSecurityScopedResource()
+        defer { if secured { source.stopAccessingSecurityScopedResource() } }
+        do {
+            var dest = currentURL.appendingPathComponent(source.lastPathComponent)
+            if fm.fileExists(atPath: dest.path) {
+                dest = currentURL.appendingPathComponent("\(source.deletingPathExtension().lastPathComponent)-副本.\(source.pathExtension)")
+            }
+            try fm.copyItem(at: source, to: dest)
+        } catch { errorMessage = "导入失败：\(error.localizedDescription)" }
+    }
+}
