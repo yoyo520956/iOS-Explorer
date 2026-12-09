@@ -1,1 +1,120 @@
-aW1wb3J0IFN3aWZ0VUkKaW1wb3J0IEFWRm91bmRhdGlvbgppbXBvcnQgVUlLaXQKCnN0cnVjdCBDYW1lcmFQcmV2aWV3VmlldzogVUlWaWV3UmVwcmVzZW50YWJsZSB7CiAgICBsZXQgc2Vzc2lvbjogQVZDYXB0dXJlU2Vzc2lvbgogICAgZnVuYyBtYWtlVUlWaWV3KGNvbnRleHQ6IENvbnRleHQpIC0+IFByZXZpZXdVSVZpZXcgeyBsZXQgdiA9IFByZXZpZXdVSVZpZXcoKTsgdi5wcmV2aWV3TGF5ZXIuc2Vzc2lvbiA9IHNlc3Npb247IHYucHJldmlld0xheWVyLnZpZGVvR3Jhdml0eSA9IC5yZXNpemVBc3BlY3RGaWxsOyByZXR1cm4gdiB9CiAgICBmdW5jIHVwZGF0ZVVJVmlldyhfIHZpZXc6IFByZXZpZXdVSVZpZXcsIGNvbnRleHQ6IENvbnRleHQpIHt9CiAgICBmaW5hbCBjbGFzcyBQcmV2aWV3VUlWaWV3OiBVSVZpZXcgewogICAgICAgIG92ZXJyaWRlIGNsYXNzIHZhciBsYXllckNsYXNzOiBBbnlDbGFzcyB7IEFWQ2FwdHVyZVZpZGVvUHJldmlld0xheWVyLnNlbGYgfQogICAgICAgIHZhciBwcmV2aWV3TGF5ZXI6IEFWQ2FwdHVyZVZpZGVvUHJldmlld0xheWVyIHsgbGF5ZXIgYXMhIEFWQ2FwdHVyZVZpZGVvUHJldmlld0xheWVyIH0KICAgIH0KfQoKc3RydWN0IENhbWVyYVZpZXc6IFZpZXcgewogICAgc3RhdGljIGZ1bmMgbGF0ZXN0U2F2ZWRQaG90bygpIC0+IFVJSW1hZ2U/IHsKICAgICAgICBndWFyZCBsZXQgdXJsID0gQ2FtZXJhU2VydmljZS5hcHBQaG90b3MoKS5maXJzdCwKICAgICAgICAgICAgICBsZXQgZGF0YSA9IHRyeT8gRGF0YShjb250ZW50c09mOiB1cmwpIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICByZXR1cm4gVUlJbWFnZShkYXRhOiBkYXRhKQogICAgfQogICAgQFN0YXRlT2JqZWN0IHByaXZhdGUgdmFyIGNhbWVyYSA9IENhbWVyYVNlcnZpY2UoKQogICAgQFN0YXRlIHByaXZhdGUgdmFyIHNob3dHcmlkID0gZmFsc2UKICAgIEBTdGF0ZSBwcml2YXRlIHZhciBwZXJtaXNzaW9uOiBBVkF1dGhvcml6YXRpb25TdGF0dXMgPSBBVkNhcHR1cmVEZXZpY2UuYXV0aG9yaXphdGlvblN0YXR1cyhmb3I6IC52aWRlbykKCiAgICB2YXIgYm9keTogc29tZSBWaWV3IHsKICAgICAgICBOYXZpZ2F0aW9uU3RhY2sgewogICAgICAgICAgICBaU3RhY2sgewogICAgICAgICAgICAgICAgQ29sb3IuYmxhY2suaWdub3Jlc1NhZmVBcmVhKCkKICAgICAgICAgICAgICAgIGlmIHBlcm1pc3Npb24gPT0gLmF1dGhvcml6ZWQgewogICAgICAgICAgICAgICAgICAgIENhbWVyYVByZXZpZXdWaWV3KHNlc3Npb246IGNhbWVyYS5zZXNzaW9uKS5pZ25vcmVzU2FmZUFyZWEoZWRnZXM6IC5ob3Jpem9udGFsKQogICAgICAgICAgICAgICAgICAgIGlmIHNob3dHcmlkIHsgZ3JpZE92ZXJsYXkgfQogICAgICAgICAgICAgICAgICAgIFZTdGFjayB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRvcEJhcgogICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICAgICAgICAgICAgICBib3R0b21CYXIKICAgICAgICAgICAgICAgICAgICB9LnBhZGRpbmcoKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBwZXJtaXNzaW9uVmlldwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5uYXZpZ2F0aW9uVGl0bGUoIuebuOacuiIpCiAgICAgICAgICAgIC5uYXZpZ2F0aW9uQmFyVGl0bGVEaXNwbGF5TW9kZSguaW5saW5lKQogICAgICAgICAgICAudG9vbGJhckJhY2tncm91bmQoLmhpZGRlbiwgZm9yOiAubmF2aWdhdGlvbkJhcikKICAgICAgICAgICAgLm9uQXBwZWFyIHsKICAgICAgICAgICAgICAgIHBlcm1pc3Npb24gPSBBVkNhcHR1cmVEZXZpY2UuYXV0aG9yaXphdGlvblN0YXR1cyhmb3I6IC52aWRlbykKICAgICAgICAgICAgICAgIGlmIHBlcm1pc3Npb24gPT0gLmF1dGhvcml6ZWQgeyBjYW1lcmEuY29uZmlndXJlKCkgfQogICAgICAgICAgICAgICAgZWxzZSBpZiBwZXJtaXNzaW9uID09IC5ub3REZXRlcm1pbmVkIHsKICAgICAgICAgICAgICAgICAgICBBVkNhcHR1cmVEZXZpY2UucmVxdWVzdEFjY2Vzcyhmb3I6IC52aWRlbykgeyBncmFudGVkIGluCiAgICAgICAgICAgICAgICAgICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luYyB7IHBlcm1pc3Npb24gPSBncmFudGVkID8gLmF1dGhvcml6ZWQgOiAuZGVuaWVkOyBpZiBncmFudGVkIHsgY2FtZXJhLmNvbmZpZ3VyZSgpIH0gfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAub25EaXNhcHBlYXIgeyBjYW1lcmEuc3RvcCgpIH0KICAgICAgICAgICAgLmFsZXJ0KCLmj5DnpLoiLCBpc1ByZXNlbnRlZDogQmluZGluZyhnZXQ6IHsgY2FtZXJhLmVycm9yTWVzc2FnZSAhPSBuaWwgfSwgc2V0OiB7IGlmICEkMCB7IGNhbWVyYS5lcnJvck1lc3NhZ2UgPSBuaWwgfSB9KSkgewogICAgICAgICAgICAgICAgQnV0dG9uKCLlpb3nmoQiLCByb2xlOiAuY2FuY2VsKSB7IGNhbWVyYS5lcnJvck1lc3NhZ2UgPSBuaWwgfQogICAgICAgICAgICB9IG1lc3NhZ2U6IHsgVGV4dChjYW1lcmEuZXJyb3JNZXNzYWdlID8/ICIiKSB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgdmFyIGdyaWRPdmVybGF5OiBzb21lIFZpZXcgewogICAgICAgIEdlb21ldHJ5UmVhZGVyIHsgZ2VvIGluCiAgICAgICAgICAgIFBhdGggeyBwIGluCiAgICAgICAgICAgICAgICBmb3IgaSBpbiAxLi4uMiB7CiAgICAgICAgICAgICAgICAgICAgbGV0IHggPSBnZW8uc2l6ZS53aWR0aCAvIDMgKiBDR0Zsb2F0KGkpOyBwLm1vdmUodG86IENHUG9pbnQoeDogeCwgeTogMCkpOyBwLmFkZExpbmUodG86IENHUG9pbnQoeDogeCwgeTogZ2VvLnNpemUuaGVpZ2h0KSkKICAgICAgICAgICAgICAgICAgICBsZXQgeSA9IGdlby5zaXplLmhlaWdodCAvIDMgKiBDR0Zsb2F0KGkpOyBwLm1vdmUodG86IENHUG9pbnQoeDogMCwgeTogeSkpOyBwLmFkZExpbmUodG86IENHUG9pbnQoeDogZ2VvLnNpemUud2lkdGgsIHk6IHkpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LnN0cm9rZShDb2xvci53aGl0ZS5vcGFjaXR5KDAuNSksIGxpbmVXaWR0aDogMC43KQogICAgICAgIH0uYWxsb3dzSGl0VGVzdGluZyhmYWxzZSkKICAgIH0KCiAgICBwcml2YXRlIHZhciB0b3BCYXI6IHNvbWUgVmlldyB7CiAgICAgICAgSFN0YWNrIHsKICAgICAgICAgICAgQnV0dG9uIHsgY2FtZXJhLmN5Y2xlRmxhc2goKSB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICBMYWJlbCgi6Zeq5YWJ54Gv77yaXChjYW1lcmEuZmxhc2hNb2RlVGV4dCkiLCBzeXN0ZW1JbWFnZTogY2FtZXJhLmZsYXNoTW9kZSA9PSAub2ZmID8gImJvbHQuc2xhc2guZmlsbCIgOiAiYm9sdC5maWxsIikKICAgICAgICAgICAgICAgICAgICAuZm9udCguc3ViaGVhZGxpbmUud2VpZ2h0KC5tZWRpdW0pKS5wYWRkaW5nKC5ob3Jpem9udGFsLCAxMikucGFkZGluZygudmVydGljYWwsIDgpCiAgICAgICAgICAgICAgICAgICAgLmJhY2tncm91bmQoLmJsYWNrLm9wYWNpdHkoMC40NSksIGluOiBDYXBzdWxlKCkpLmZvcmVncm91bmRTdHlsZSgud2hpdGUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgU3BhY2VyKCkKICAgICAgICAgICAgQnV0dG9uIHsgc2hvd0dyaWQudG9nZ2xlKCkgfSBsYWJlbDogewogICAgICAgICAgICAgICAgTGFiZWwoc2hvd0dyaWQgPyAi5YWz6Zet572R5qC8IiA6ICLnvZHmoLznur8iLCBzeXN0ZW1JbWFnZTogImdyaWQiKQogICAgICAgICAgICAgICAgICAgIC5mb250KC5zdWJoZWFkbGluZS53ZWlnaHQoLm1lZGl1bSkpLnBhZGRpbmcoLmhvcml6b250YWwsIDEyKS5wYWRkaW5nKC52ZXJ0aWNhbCwgOCkKICAgICAgICAgICAgICAgICAgICAuYmFja2dyb3VuZCguYmxhY2sub3BhY2l0eSgwLjQ1KSwgaW46IENhcHN1bGUoKSkuZm9yZWdyb3VuZFN0eWxlKC53aGl0ZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZhciBib3R0b21CYXI6IHNvbWUgVmlldyB7CiAgICAgICAgSFN0YWNrKGFsaWdubWVudDogLmNlbnRlcikgewogICAgICAgICAgICBOYXZpZ2F0aW9uTGluayB7IFBob3RvR2FsbGVyeVZpZXcoKSB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICBHcm91cCB7CiAgICAgICAgICAgICAgICAgICAgaWYgbGV0IGltZyA9IGNhbWVyYS5sYXN0UGhvdG8gPz8gU2VsZi5sYXRlc3RTYXZlZFBob3RvKCkgewogICAgICAgICAgICAgICAgICAgICAgICBJbWFnZSh1aUltYWdlOiBpbWcpLnJlc2l6YWJsZSgpLnNjYWxlZFRvRmlsbCgpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsgSW1hZ2Uoc3lzdGVtTmFtZTogInBob3RvLm9uLnJlY3RhbmdsZS5hbmdsZWQiKS5mb3JlZ3JvdW5kU3R5bGUoLndoaXRlKSB9CiAgICAgICAgICAgICAgICB9LmZyYW1lKHdpZHRoOiA1MiwgaGVpZ2h0OiA1MikuYmFja2dyb3VuZChDb2xvci53aGl0ZS5vcGFjaXR5KDAuMikpLmNsaXBTaGFwZShSb3VuZGVkUmVjdGFuZ2xlKGNvcm5lclJhZGl1czogMTApKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNwYWNlcigpCiAgICAgICAgICAgIEJ1dHRvbiB7IGNhbWVyYS5jYXB0dXJlUGhvdG8oKSB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICBaU3RhY2sgeyBDaXJjbGUoKS5zdHJva2UoQ29sb3Iud2hpdGUsIGxpbmVXaWR0aDogNCkuZnJhbWUod2lkdGg6IDc0LCBoZWlnaHQ6IDc0KTsgQ2lyY2xlKCkuZmlsbChDb2xvci53aGl0ZSkuZnJhbWUod2lkdGg6IDYyLCBoZWlnaHQ6IDYyKSB9CiAgICAgICAgICAgIH0uYWNjZXNzaWJpbGl0eUxhYmVsKCLmi43nhaciKQogICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICBCdXR0b24geyBjYW1lcmEuc3dpdGNoQ2FtZXJhKCkgfSBsYWJlbDogewogICAgICAgICAgICAgICAgSW1hZ2Uoc3lzdGVtTmFtZTogImFycm93LnRyaWFuZ2xlLjIuY2lyY2xlcGF0aC5jYW1lcmEuZmlsbCIpLmZvbnQoLnRpdGxlMikuZm9yZWdyb3VuZFN0eWxlKC53aGl0ZSkKICAgICAgICAgICAgICAgICAgICAuZnJhbWUod2lkdGg6IDUyLCBoZWlnaHQ6IDUyKS5iYWNrZ3JvdW5kKENvbG9yLndoaXRlLm9wYWNpdHkoMC4yKSwgaW46IENpcmNsZSgpKQogICAgICAgICAgICB9LmFjY2Vzc2liaWxpdHlMYWJlbCgi5YiH5o2i5YmN5ZCO5pGE5YOP5aS0IikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YXIgcGVybWlzc2lvblZpZXc6IHNvbWUgVmlldyB7CiAgICAgICAgVlN0YWNrKHNwYWNpbmc6IDE2KSB7CiAgICAgICAgICAgIEltYWdlKHN5c3RlbU5hbWU6ICJjYW1lcmEuc2xhc2guZmlsbCIpLmZvbnQoLnN5c3RlbShzaXplOiA1MikpLmZvcmVncm91bmRTdHlsZSgud2hpdGUub3BhY2l0eSgwLjcpKQogICAgICAgICAgICBUZXh0KCLpnIDopoHnm7jmnLrmnYPpmZDmiY3og73mi43nhaciKS5mb250KC5oZWFkbGluZSkuZm9yZWdyb3VuZFN0eWxlKC53aGl0ZSkKICAgICAgICAgICAgVGV4dCgi5pys5bqU55So5L2/55So55u45py65LuF55So5LqO5Y+W5pmv5LiO5ouN54Wn77yM54Wn54mH5L+d5a2Y5Zyo5bqU55So5YaF5paH5Lu25aS55ZKM5L2g55qE57O757uf55u45YaM5Lit77yM5LiN5Lya5LiK5Lyg5Yiw5Lu75L2V5pyN5Yqh5Zmo44CC6K+35Zyo57O757uf6K6+572u5Lit5YWB6K6455u45py65p2D6ZmQ44CCIikKICAgICAgICAgICAgICAgIC5mb250KC5zdWJoZWFkbGluZSkuZm9yZWdyb3VuZFN0eWxlKC53aGl0ZS5vcGFjaXR5KDAuNzUpKS5tdWx0aWxpbmVUZXh0QWxpZ25tZW50KC5jZW50ZXIpLnBhZGRpbmcoLmhvcml6b250YWwpCiAgICAgICAgICAgIEJ1dHRvbigi5YmN5b6A57O757uf6K6+572u5byA5ZCv5p2D6ZmQIikgewogICAgICAgICAgICAgICAgaWYgbGV0IHVybCA9IFVSTChzdHJpbmc6IFVJQXBwbGljYXRpb24ub3BlblNldHRpbmdzVVJMU3RyaW5nKSB7IFVJQXBwbGljYXRpb24uc2hhcmVkLm9wZW4odXJsKSB9CiAgICAgICAgICAgIH0uYnV0dG9uU3R5bGUoLmJvcmRlcmVkUHJvbWluZW50KQogICAgICAgICAgICBUZXh0KCLmj5DnpLrvvJrmqKHmi5/lmajmsqHmnInnnJ/lrp7nm7jmnLrnoazku7bvvIzor7flnKjnnJ/mnLrkuIrkvb/nlKjnm7jmnLrlip/og73jgIIiKS5mb250KC5jYXB0aW9uKS5mb3JlZ3JvdW5kU3R5bGUoLndoaXRlLm9wYWNpdHkoMC42KSkKICAgICAgICB9CiAgICB9Cn0K
+import SwiftUI
+import AVFoundation
+import UIKit
+
+struct CameraPreviewView: UIViewRepresentable {
+    let session: AVCaptureSession
+    func makeUIView(context: Context) -> PreviewUIView { let v = PreviewUIView(); v.previewLayer.session = session; v.previewLayer.videoGravity = .resizeAspectFill; return v }
+    func updateUIView(_ view: PreviewUIView, context: Context) {}
+    final class PreviewUIView: UIView {
+        override class var layerClass: AnyClass { AVCaptureVideoPreviewLayer.self }
+        var previewLayer: AVCaptureVideoPreviewLayer { layer as! AVCaptureVideoPreviewLayer }
+    }
+}
+
+struct CameraView: View {
+    static func latestSavedPhoto() -> UIImage? {
+        guard let url = CameraService.appPhotos().first,
+              let data = try? Data(contentsOf: url) else { return nil }
+        return UIImage(data: data)
+    }
+    @StateObject private var camera = CameraService()
+    @State private var showGrid = false
+    @State private var permission: AVAuthorizationStatus = AVCaptureDevice.authorizationStatus(for: .video)
+
+    var body: some View {
+        NavigationStack {
+            ZStack {
+                Color.black.ignoresSafeArea()
+                if permission == .authorized {
+                    CameraPreviewView(session: camera.session).ignoresSafeArea(edges: .horizontal)
+                    if showGrid { gridOverlay }
+                    VStack {
+                        topBar
+                        Spacer()
+                        bottomBar
+                    }.padding()
+                } else {
+                    permissionView
+                }
+            }
+            .navigationTitle("相机")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbarBackground(.hidden, for: .navigationBar)
+            .onAppear {
+                permission = AVCaptureDevice.authorizationStatus(for: .video)
+                if permission == .authorized { camera.configure() }
+                else if permission == .notDetermined {
+                    AVCaptureDevice.requestAccess(for: .video) { granted in
+                        DispatchQueue.main.async { permission = granted ? .authorized : .denied; if granted { camera.configure() } }
+                    }
+                }
+            }
+            .onDisappear { camera.stop() }
+            .alert("提示", isPresented: Binding(get: { camera.errorMessage != nil }, set: { if !$0 { camera.errorMessage = nil } })) {
+                Button("好的", role: .cancel) { camera.errorMessage = nil }
+            } message: { Text(camera.errorMessage ?? "") }
+        }
+    }
+
+    private var gridOverlay: some View {
+        GeometryReader { geo in
+            Path { p in
+                for i in 1...2 {
+                    let x = geo.size.width / 3 * CGFloat(i); p.move(to: CGPoint(x: x, y: 0)); p.addLine(to: CGPoint(x: x, y: geo.size.height))
+                    let y = geo.size.height / 3 * CGFloat(i); p.move(to: CGPoint(x: 0, y: y)); p.addLine(to: CGPoint(x: geo.size.width, y: y))
+                }
+            }.stroke(Color.white.opacity(0.5), lineWidth: 0.7)
+        }.allowsHitTesting(false)
+    }
+
+    private var topBar: some View {
+        HStack {
+            Button { camera.cycleFlash() } label: {
+                Label("闪光灯：\(camera.flashModeText)", systemImage: camera.flashMode == .off ? "bolt.slash.fill" : "bolt.fill")
+                    .font(.subheadline.weight(.medium)).padding(.horizontal, 12).padding(.vertical, 8)
+                    .background(.black.opacity(0.45), in: Capsule()).foregroundStyle(.white)
+            }
+            Spacer()
+            Button { showGrid.toggle() } label: {
+                Label(showGrid ? "关闭网格" : "网格线", systemImage: "grid")
+                    .font(.subheadline.weight(.medium)).padding(.horizontal, 12).padding(.vertical, 8)
+                    .background(.black.opacity(0.45), in: Capsule()).foregroundStyle(.white)
+            }
+        }
+    }
+
+    private var bottomBar: some View {
+        HStack(alignment: .center) {
+            NavigationLink { PhotoGalleryView() } label: {
+                Group {
+                    if let img = camera.lastPhoto ?? Self.latestSavedPhoto() {
+                        Image(uiImage: img).resizable().scaledToFill()
+                    } else { Image(systemName: "photo.on.rectangle.angled").foregroundStyle(.white) }
+                }.frame(width: 52, height: 52).background(Color.white.opacity(0.2)).clipShape(RoundedRectangle(cornerRadius: 10))
+            }
+            Spacer()
+            Button { camera.capturePhoto() } label: {
+                ZStack { Circle().stroke(Color.white, lineWidth: 4).frame(width: 74, height: 74); Circle().fill(Color.white).frame(width: 62, height: 62) }
+            }.accessibilityLabel("拍照")
+            Spacer()
+            Button { camera.switchCamera() } label: {
+                Image(systemName: "arrow.triangle.2.circlepath.camera.fill").font(.title2).foregroundStyle(.white)
+                    .frame(width: 52, height: 52).background(Color.white.opacity(0.2), in: Circle())
+            }.accessibilityLabel("切换前后摄像头")
+        }
+    }
+
+    private var permissionView: some View {
+        VStack(spacing: 16) {
+            Image(systemName: "camera.slash.fill").font(.system(size: 52)).foregroundStyle(.white.opacity(0.7))
+            Text("需要相机权限才能拍照").font(.headline).foregroundStyle(.white)
+            Text("本应用使用相机仅用于取景与拍照，照片保存在应用内文件夹和你的系统相册中，不会上传到任何服务器。请在系统设置中允许相机权限。")
+                .font(.subheadline).foregroundStyle(.white.opacity(0.75)).multilineTextAlignment(.center).padding(.horizontal)
+            Button("前往系统设置开启权限") {
+                if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+            }.buttonStyle(.borderedProminent)
+            Text("提示：模拟器没有真实相机硬件，请在真机上使用相机功能。").font(.caption).foregroundStyle(.white.opacity(0.6))
+        }
+    }
+}
