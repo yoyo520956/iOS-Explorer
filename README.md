@@ -1,1 +1,114 @@
-IyBpT1Mg5o6i57Si6ICFCgo+IOebuOacuiArIOS7vyBXaW5kb3dzIOi1hOa6kOeuoeeQhuWZqOeahOaWh+S7tueuoeeQhiArIOehrOS7tuS/oeaBr+S4reW/g++8jOS4ieWQiOS4gOeahCBpT1Mg5bel5YW35bqU55So44CC57qv5Lit5paH55WM6Z2i77yMU3dpZnRVSSDnjrDku6PljaHniYforr7orqHvvIzpgILphY3mt7HoibLmqKHlvI/kuI4gaVBhZOOAggoKLSAqKuWPkeW4g+S7k+W6kyoq77ya5YWs5byA5LuT5bqTIFtgeW95bzUyMDk1Ni9pT1MtRXhwbG9yZXJgXShodHRwczovL2dpdGh1Yi5jb20veW95bzUyMDk1Ni9pT1MtRXhwbG9yZXIp77yI5paw5bu65LuT5bqT5Y+R5biD77yM5LiN5ZyoIE9wZW5NaW5pcy1QbHVzIOWPkeW4g++8iQotICoq5bqU55So5ZCN56ewKirvvJppT1Mg5o6i57Si6ICFCi0gKirljIXmoIfor4bvvIhCdW5kbGUgSUTvvIkqKu+8mmBjb20ueW95bzUyMDk1Ni5pb3NleHBsb3JlcmAKLSAqKuezu+e7n+imgeaxgioq77yaaU9TIDE3LjAg5Y+K5Lul5LiKCi0gKirmioDmnK/moIgqKu+8mlN3aWZ0IDUgLyBTd2lmdFVJIC8gQVZGb3VuZGF0aW9uIC8gUGhvdG9zVUkgLyBDb3JlTW90aW9uIC8gQ29yZVRlbGVwaG9ueSAvIExvY2FsQXV0aGVudGljYXRpb27vvIzlhajpg6jkvb/nlKjoi7nmnpzlhazlvIAgQVBJ77yM5peg56eB5pyJIEFQSeOAgeaXoOi2iueLseOAgeaXoOa8j+a0nuWIqeeUqOOAggoKIyMg5Yqf6IO95LiA6KeI77yI5bqV6YOo5LqU5Liq5Lit5paH5qCH562+6aG177yJCgojIyMgMS4g6aaW6aG177yI5qaC6KeI77yJCua4kOWPmOiuvuWkh+WktOWNoe+8iOiuvuWkh+WQjeOAgeacuuWei+agh+ivhuOAgeezu+e7n+eJiOacrO+8ieOAgeWtmOWCqOeOr+W9oui/m+W6puWbvuOAgeWGheWtmCAvIOeUteaxoCAvIOWkhOeQhuWZqCAvIOWxj+W5leWIt+aWsOeOh+Wbm+W8oOS/oeaBr+WNoeOAgeS9v+eUqOWwj+i0tOWjq+OAggoKIyMjIDIuIOaWh+S7tu+8iOS7vyBXaW5kb3dzIOi1hOa6kOeuoeeQhuWZqO+8iQotIOmdouWMheWxkei3r+W+hOWvvOiIqu+8iOatpOW6lOeUqCDigLog5paH5Lu25aS5IOKAuiDlrZDmlofku7blpLnigKbvvIkrIOi/lOWbnuS4iue6pwotIOaWh+S7tiAvIOaWh+S7tuWkueWIl+ihqO+8muWbvuagh+OAgeWkp+Wwj+OAgeS/ruaUueaXtumXtO+8jOaWh+S7tuWkueS8mOWFiAotIOaWsOW7uuaWh+S7tuWkueOAgeaWsOW7uuaWh+acrOaWh+S7tuOAgemHjeWRveWQjeOAgeWIoOmZpO+8iOa7keWKqOaTjeS9nCArIOehruiupO+8ieOAgeenu+WKqOWIsOaMh+WumuaWh+S7tuWkuQotIOaMieWQjeensCAvIOWkp+WwjyAvIOS/ruaUueaXtumXtOaOkuW6j++8jOaQnOe0ouW9k+WJjeaWh+S7tuWkuQotIOmAmui/h+ezu+e7n+aWh+S7tumAieaLqeWZqO+8iERvY3VtZW50UGlja2Vy77yJ5a+85YWl5aSW6YOo5paH5Lu277yb6YCa6L+H57O757uf5YiG5Lqr5a+85Ye65paH5Lu2Ci0g5bqV6YOo5a6e5pe25pi+56S65rKZ55uS5Y2g55So5LiO6K6+5aSH5Y+v55So56m66Ze077yb5omA5pyJ6K+75YaZ6YO95Zyo5bqU55So5rKZ55uSIGBEb2N1bWVudHNgIOWGheecn+Wunui/m+ihjAoKIyMjIDMuIOebuOacugotIEFWRm91bmRhdGlvbiDlrp7ml7bpooTop4jvvIzliY3lkI7mkYTlg4/lpLTliIfmjaIKLSDpl6rlhYnnga/kuInmoaPvvIjlhbPpl60gLyDoh6rliqggLyDlvIDlkK/vvInjgIHkuZ3lrqvmoLznvZHmoLznur/lvIDlhbMKLSDmi43nhaflkI7lkIzml7bkv53lrZjliLDvvJrlupTnlKjlhoXjgIznm7jmnLrnhafniYfjgI3mlofku7blpLnvvIjmlofku7bpobXlj6/op4HvvIkrIOezu+e7n+ebuOWGjAotIOW3puS4i+inkuacgOi/keeFp+eJh+e8qeeVpeWbvu+8jOS4gOmUrui/m+WFpeW6lOeUqOWGheebuOWGjOe9keagvOa1j+iniO+8jOWPr+S7juezu+e7n+ebuOWGjOmAieWbvuWvvOWFpeOAgeWIhuS6q+WvvOWHugotIOaXoOadg+mZkOaXtuaYvuekuuS4reaWh+ivtOaYjumhteW5tuaPkOS+m+WJjeW+gOezu+e7n+iuvue9rueahOWFpeWPo++8m+aooeaLn+WZqOaXoOebuOacuuehrOS7tuS8mue7meWHuuaPkOekugoKIyMjIDQuIOehrOS7tu+8iOehrOS7tuS/oeaBr+S4reW/g++8iQrliIbnu4TliJfooajlsZXnpLrvvIwqKueCueS7u+aEj+S4gOihjOWNs+WPr+WkjeWItioq77yM5Lmf5Y+v5LiA6ZSu5aSN5Yi25YWo6YOo77yaCi0gKirorr7lpIcqKu+8muiuvuWkh+WQjeOAgeacuuWei+agh+ivhuespu+8iOWmgiBpUGhvbmUxNiwy77yJ44CB5Z6L5Y+344CB57O757uf5ZCN5LiO54mI5pys44CB6K+t6KiA44CB5pe25Yy644CBSURGVgotICoq5bGP5bmVKirvvJrpgLvovpEgLyDniannkIbliIbovqjnjofjgIHnvKnmlL7lm6DlrZDjgIHkuq7luqbjgIHmnIDlpKfliLfmlrDnjofvvIgxMjBIeiDmoIfms6ggUHJvTW90aW9u77yJ44CBUDMg5bm/6Imy5Z+fCi0gKirlpITnkIblmajkuI7lhoXlrZgqKu+8muaguOW/g+aVsOOAgea0u+i3g+aguOW/g+aVsOOAgWFybTY0IOaetuaehOOAgeaAu+eJqeeQhuWGheWtmOOAgeacrOW6lOeUqOWNoOeUqOWGheWtmOOAgeezu+e7n+i/kOihjOaXtumXtAotICoq5a2Y5YKoKirvvJrmgLvlrrnph48gLyDlj6/nlKggLyDlt7LnlKgKLSAqKueUteaxoCoq77ya55S16YeP44CB5YWF55S154q25oCB44CB5L2O55S16YeP5qih5byP44CB6K6+5aSH54Ot54q25oCBCi0gKirnvZHnu5wqKu+8muWQhOe9keWNoSBJUCDlnLDlnYDvvIhgZ2V0aWZhZGRyc2DvvIxlbjAg5Li6IFdpLUZp77yJ44CB6L+Q6JCl5ZWG77yIQ29yZVRlbGVwaG9uee+8ieOAgeS4u+acuuWQjQotICoq5Lyg5oSf5Zmo5LiO55Sf54mp6K+G5YirKirvvJpGYWNlIElEIC8gVG91Y2ggSUQg5Y+v55So5oCn77yITG9jYWxBdXRoZW50aWNhdGlvbu+8ieOAgemZgOieuuS7qiAvIOWKoOmAn+W6puiuoSAvIOejgeWKm+iuoSAvIOiuvuWkh+i/kOWKqO+8iENvcmVNb3Rpb27vvIkKLSAqKuebuOacuuehrOS7tioq77ya6YCQ5Liq5YiX5Ye65bm/6KeSIC8g6ZW/54SmIC8g6LaF5bm/6KeSIC8g5Y6f5rex5oSf562J6ZWc5aS05Y+K5YW25pyA5aSn5YiG6L6o546HCi0gKirlhbbku5bog73lipsqKu+8muiTneeJmeivtOaYjuOAgeWkmueCueinpuaOp+OAgeWHj+W8seWKqOaAgeaViOaenOOAgeeyl+S9k+aWh+Wtl+OAgea3seiJsuaooeW8jwoKIyMjIDUuIOiuvue9ru+8iOiuvue9ruS4juWFs+S6ju+8iQrnm7jmnLogLyDnm7jlhowgLyDpuqblhYvpo47mnYPpmZDnirbmgIHkuIDop4jjgIHkuIDplK7ot7Povazns7vnu5/orr7nva7jgIHmspnnm5LljaDnlKjnu5/orqHjgIHlhbPkuo7kv6Hmga/kuI7mspnnm5LpmZDliLbor7TmmI7jgIIKCiMjIGlPUyDmspnnm5LpmZDliLbvvIjph43opoHor7TmmI7vvIkKCuWPlyBpT1Mg5rKZ55uS5py65Yi26ZmQ5Yi277yM5Lu75L2V5pmu6YCa5bqU55So77yI5YyF5ous5pys5bqU55So77yJ6YO95Y+q6IO96K6/6Zeu77yaCgoxLiAqKuiHquW3seeahOaymeebkuaWh+S7tuWkuSoq77yI5pys5bqU55So55qEIERvY3VtZW50cyDnrYnnm67lvZXvvInvvJsKMi4gKirnu4/kvaDmjojmnYPnmoTnhafniYflupPlhoXlrrkqKu+8mwozLiAqKumAmui/h+ezu+e7n+aWh+S7tumAieaLqeWZqOeUseS9oOaJi+WKqOmAieWumueahOaWh+S7tioq44CCCgrml6Dms5XjgIHkuZ/kuI3kvJrlsJ3or5Xorr/pl67lhbbku5blupTnlKjnmoTnp4HmnInmlbDmja7jgIHns7vnu5/moLnnm67lvZXmiJbns7vnu5/mlofku7bjgILku6XkuIvmlbDmja7ns7vnu5/mnKrlkJHmma7pgJrlupTnlKjlvIDmlL7vvIzmnKzlupTnlKjlnKjlr7nlupTooYzmmI7noa7moIfms6jjgIzns7vnu5/mnKrlvIDmlL7jgI3vvIzkuI3lrZjlnKjnu5Xov4fmiYvmrrXvvJoKCi0g55yf5a6eIFVESUTvvIjlj6rog73ojrflvpfkvJrlj5jljJbnmoTkvpvlupTllYbmoIfor4YgSURGVu+8iQotIOeUteaxoOa4qeW6puOAgeeUteaxoOWBpeW6t+W6pgotIOWOn+W9qeaYvuekuuW8gOWFs+eKtuaAgQotIGlPUyAxNiDotbfov5DokKXllYbkv6Hmga/lj5fpmZDvvIzlj6/og73kuLrnqboKCiMjIOS6keerr+aehOW7uuacquetvuWQjSBJUEHvvIhHaXRIdWIgQWN0aW9uc++8iQoK5LuT5bqT5YaF572u5bel5L2c5rWBIGAuZ2l0aHViL3dvcmtmbG93cy9idWlsZC1pcGEueW1sYO+8mgoKLSDop6blj5HmlrnlvI/vvJrmiYvliqggYHdvcmtmbG93X2Rpc3BhdGNoYO+8jOaIliBwdXNoIC8gUFIg5YiwIGBtYWluYCDliIbmlK8KLSDov5DooYznjq/looPvvJpgbWFjb3MtMTRg77yIR2l0SHViIOaJmOeuoeeahCBtYWNPUyDov5DooYzlmajvvIzoh6rluKYgWGNvZGXvvIkKLSDmraXpqqTvvJpgeGNvZGVidWlsZCBidWlsZGDvvIhSZWxlYXNl44CBaXBob25lb3MgU0RL44CBYENPREVfU0lHTklOR19BTExPV0VEPU5PYCDml6Dnrb7lkI3mnoTlu7rvvInihpIg5bCGIGAuYXBwYCDmlL7lhaUgYFBheWxvYWQvYCDmiZPljIXkuLogYGlPUy1FeHBsb3Jlci11bnNpZ25lZC5pcGFgIOKGkiDpgJrov4cgYGFjdGlvbnMvdXBsb2FkLWFydGlmYWN0YCDkuIrkvKDmnoTlu7rkuqfnianvvIjkv53nlZkgMzAg5aSp77yJ77yM5q2j5byP5Y+R5biD5pe25Y+v5oqKIElQQSDpmYTliqDliLAgR2l0SHViIFJlbGVhc2VzIOS+m+S4i+i9veOAggoKIyMjIOacrOWcsOaehOW7uu+8iOWPr+mAie+8jOmcgCBNYWPvvIkKCmBgYGJhc2gKZ2l0IGNsb25lIGh0dHBzOi8vZ2l0aHViLmNvbS95b3lvNTIwOTU2L2lPUy1FeHBsb3Jlci5naXQKY2QgaU9TLUV4cGxvcmVyCm9wZW4gaU9TRXhwbG9yZXIueGNvZGVwcm9qICAgIyDnlKggWGNvZGUgMTUrIOaJk+W8gO+8jOecn+acuui/kOihjOaXtuWcqCBTaWduaW5nIOS4remAieaLqeS9oOeahOWboumYnwpgYGAKCuW3peeoi+WPjOS/nemZqe+8muS7k+W6k+WQjOaXtuaPkOS+myBgcHJvamVjdC55bWxg77yIWGNvZGVHZW4g6YWN572u77yJ5LiO5bey55Sf5oiQ55qEIGBpT1NFeHBsb3Jlci54Y29kZXByb2pg77yMQ0kg55u05o6l5L2/55So5ZCO6ICF77yM5LiN5L6d6LWW6aKd5aSW5bel5YW344CC6KOF5pyJIFhjb2RlR2VuIOaXtuWPr+i/kOihjCBgLi9nZW5lcmF0ZS1wcm9qZWN0LnNoYCDph43mlrDnlJ/miJDlt6XnqIvjgIIKCiMjIOWuieijheivtOaYju+8iOacquetvuWQjSBJUEHvvIkKCuKaoO+4jyAqKuacquetvuWQjSBJUEEg5LiN6IO955u05o6l5a6J6KOFKirvvIzov5nmmK/oi7nmnpznmoTnrb7lkI3mnLrliLblhrPlrprnmoTjgILor7fku7vpgInkuIDnp43oh6rnrb7mlrnlvI/vvJoKCi0gKipBbHRTdG9yZSAvIFNpZGVTdG9yZSoq77ya55So5L2g55qEIEFwcGxlIElEIOiHquetvuWuieijhe+8iOWFjei0uei0puWPt+etvuWQjeacieaViOacnyA3IOWkqe+8jOmcgOWumuacn+WIt+aWsO+8ie+8mwotICoqVHJvbGxTdG9yZe+8iOW3qOmtlO+8iSoq77ya5LuF5pSv5oyB54m55a6aIGlPUyDniYjmnKznmoTorr7lpIfvvIzlj6/lrp7njrDov5HkuY7msLjkuYXnrb7lkI3vvJsKLSAqKuiHquacieW8gOWPkeiAheivgeS5pioq77ya55SoIEFwcGxlIOW8gOWPkeiAhei0puWPt+ivgeS5pumHjeaWsOetvuWQjeWQjuWuieijheOAggoKIyMg55uu5b2V57uT5p6ECgpgYGAKaU9TLUNhbWVyYS1FeHBsb3Jlci8K4pSc4pSA4pSAIFJFQURNRS5tZArilJzilIDilIAgcHJvamVjdC55bWwgICAgICAgICAgICAgICAgICAgICAgICAjIFhjb2RlR2VuIOmFjee9ru+8iOWPjOS/nemZqe+8iQrilJzilIDilIAgZ2VuZXJhdGUtcHJvamVjdC5zaCAgICAgICAgICAgICAgICAjIOWPr+mAie+8mumHjeaWsOeUn+aIkOW3peeoi+iEmuacrArilJzilIDilIAgLmdpdGh1Yi93b3JrZmxvd3MvYnVpbGQtaXBhLnltbCAgICAjIOS6keerr+aehOW7uuacquetvuWQjSBJUEEK4pSc4pSA4pSAIGlPU0V4cGxvcmVyLnhjb2RlcHJvai8gICAgICAgICAgICAgIyDlt7LnlJ/miJDnmoQgWGNvZGUg5bel56iL77yI5ZCr5YWx5LqrIFNjaGVtZe+8iQrilJTilIDilIAgaU9TRXhwbG9yZXIvCiAgICDilJzilIDilIAgaU9TRXhwbG9yZXJBcHAuc3dpZnQgICAgICAgICAgICMg5bqU55So5YWl5Y+jCiAgICDilJzilIDilIAgQ29udGVudFZpZXcuc3dpZnQgICAgICAgICAgICAgICMg5LqU5Liq5Lit5paH5qCH562+6aG1CiAgICDilJzilIDilIAgSW5mby5wbGlzdCAgICAgICAgICAgICAgICAgICAgICMg5Lit5paH5bqU55So5ZCN5LiO5Lit5paH5p2D6ZmQ5paH5qGICiAgICDilJzilIDilIAgQXNzZXRzLnhjYXNzZXRzLyAgICAgICAgICAgICAgICMg5Zu+5qCH5LiO5Li76aKY6ImyCiAgICDilJzilIDilIAgTW9kZWxzLyAgICAgICAgICAgICAgICAgICAgICAgICMgRmlsZUl0ZW3jgIFEZXZpY2VJbmZvSXRlbSDnrYnmqKHlnosKICAgIOKUnOKUgOKUgCBTZXJ2aWNlcy8gICAgICAgICAgICAgICAgICAgICAgIyBEZXZpY2VJbmZvU2VydmljZSAvIEZpbGVTZXJ2aWNlIC8gQ2FtZXJhU2VydmljZQogICAg4pSc4pSA4pSAIFV0aWxpdGllcy9Gb3JtYXR0ZXJzLnN3aWZ0ICAgICAjIOWuuemHj+OAgeaXpeacn+agvOW8j+WMlgogICAg4pSU4pSA4pSAIFZpZXdzLwogICAgICAgIOKUnOKUgOKUgCBIb21lL0hvbWVWaWV3LnN3aWZ0CiAgICAgICAg4pSc4pSA4pSAIEZpbGVzL0ZpbGVNYW5hZ2VyVmlldy5zd2lmdAogICAgICAgIOKUnOKUgOKUgCBDYW1lcmEvQ2FtZXJhVmlldy5zd2lmdCAvIFBob3RvR2FsbGVyeVZpZXcuc3dpZnQKICAgICAgICDilJzilIDilIAgSGFyZHdhcmUvSGFyZHdhcmVJbmZvVmlldy5zd2lmdAogICAgICAgIOKUlOKUgOKUgCBTZXR0aW5ncy9TZXR0aW5nc1ZpZXcuc3dpZnQKYGBgCgojIyDpqozor4HnirbmgIHor7TmmI4KCuacrOmhueebruWcqCBMaW51eCDnjq/looPkuIvlrozmiJDlvIDlj5HkuI7pnZnmgIHmo4Dmn6XvvIhwbGlzdCDor63ms5XjgIHlt6XnqIvmlofku7bnu5PmnoTjgIHmlofku7blvJXnlKjlrozmlbTmgKfjgIFTd2lmdCDmi6zlj7flubPooaHnspfmo4DvvInjgIIqKuWPl+eOr+Wig+mZkOWItu+8jOacquWBmiBYY29kZSDnnJ/mnLogLyDmqKHmi5/lmajnvJbor5Hpqozor4EqKu+8m+mmluasoeS6keerr+aehOW7uuivt+S7pSBHaXRIdWIgQWN0aW9uc++8iG1hY29zLTE077yJ55qE5a6e6ZmF57uT5p6c5Li65YeG77yM5aaC5pyJ57yW6K+R6ZSZ6K+v5oyJ5pel5b+X5L+u5aSN5Y2z5Y+v44CCCg==
+# iOS 探索者
+
+> 相机 + 仿 Windows 资源管理器的文件管理 + 硬件信息中心，三合一的 iOS 工具应用。纯中文界面，SwiftUI 现代卡片设计，适配深色模式与 iPad。
+
+- **发布仓库**：公开仓库 [`yoyo520956/iOS-Explorer`](https://github.com/yoyo520956/iOS-Explorer)（新建仓库发布，不在 OpenMinis-Plus 发布）
+- **应用名称**：iOS 探索者
+- **包标识（Bundle ID）**：`com.yoyo520956.iosexplorer`
+- **系统要求**：iOS 17.0 及以上
+- **技术栈**：Swift 5 / SwiftUI / AVFoundation / PhotosUI / CoreMotion / CoreTelephony / LocalAuthentication，全部使用苹果公开 API，无私有 API、无越狱、无漏洞利用。
+
+## 功能一览（底部五个中文标签页）
+
+### 1. 首页（概览）
+渐变设备头卡（设备名、机型标识、系统版本）、存储环形进度图、内存 / 电池 / 处理器 / 屏幕刷新率四张信息卡、使用小贴士。
+
+### 2. 文件（仿 Windows 资源管理器）
+- 面包屑路径导航（此应用 › 文件夹 › 子文件夹…）+ 返回上级
+- 文件 / 文件夹列表：图标、大小、修改时间，文件夹优先
+- 新建文件夹、新建文本文件、重命名、删除（滑动操作 + 确认）、移动到指定文件夹
+- 按名称 / 大小 / 修改时间排序，搜索当前文件夹
+- 通过系统文件选择器（DocumentPicker）导入外部文件；通过系统分享导出文件
+- 底部实时显示沙盒占用与设备可用空间；所有读写都在应用沙盒 `Documents` 内真实进行
+
+### 3. 相机
+- AVFoundation 实时预览，前后摄像头切换
+- 闪光灯三档（关闭 / 自动 / 开启）、九宫格网格线开关
+- 拍照后同时保存到：应用内「相机照片」文件夹（文件页可见）+ 系统相册
+- 左下角最近照片缩略图，一键进入应用内相册网格浏览，可从系统相册选图导入、分享导出
+- 无权限时显示中文说明页并提供前往系统设置的入口；模拟器无相机硬件会给出提示
+
+### 4. 硬件（硬件信息中心）
+分组列表展示，**点任意一行即可复制**，也可一键复制全部：
+- **设备**：设备名、机型标识符（如 iPhone16,2）、型号、系统名与版本、语言、时区、IDFV
+- **屏幕**：逻辑 / 物理分辨率、缩放因子、亮度、最大刷新率（120Hz 标注 ProMotion）、P3 广色域
+- **处理器与内存**：核心数、活跃核心数、arm64 架构、总物理内存、本应用占用内存、系统运行时间
+- **存储**：总容量 / 可用 / 已用
+- **电池**：电量、充电状态、低电量模式、设备热状态
+- **网络**：各网卡 IP 地址（`getifaddrs`，en0 为 Wi-Fi）、运营商（CoreTelephony）、主机名
+- **传感器与生物识别**：Face ID / Touch ID 可用性（LocalAuthentication）、陀螺仪 / 加速度计 / 磁力计 / 设备运动（CoreMotion）
+- **相机硬件**：逐个列出广角 / 长焦 / 超广角 / 原深感等镜头及其最大分辨率
+- **其他能力**：蓝牙说明、多点触控、减弱动态效果、粗体文字、深色模式
+
+### 5. 设置（设置与关于）
+相机 / 相册 / 麦克风权限状态一览、一键跳转系统设置、沙盒占用统计、关于信息与沙盒限制说明。
+
+## iOS 沙盒限制（重要说明）
+
+受 iOS 沙盒机制限制，任何普通应用（包括本应用）都只能访问：
+
+1. **自己的沙盒文件夹**（本应用的 Documents 等目录）；
+2. **经你授权的照片库内容**；
+3. **通过系统文件选择器由你手动选定的文件**。
+
+无法、也不会尝试访问其他应用的私有数据、系统根目录或系统文件。以下数据系统未向普通应用开放，本应用在对应行明确标注「系统未开放」，不存在绕过手段：
+
+- 真实 UDID（只能获得会变化的供应商标识 IDFV）
+- 电池温度、电池健康度
+- 原彩显示开关状态
+- iOS 16 起运营商信息受限，可能为空
+
+## 云端构建未签名 IPA（GitHub Actions）
+
+仓库内置工作流 `.github/workflows/build-ipa.yml`：
+
+- 触发方式：手动 `workflow_dispatch`，或 push / PR 到 `main` 分支
+- 运行环境：`macos-14`（GitHub 托管的 macOS 运行器，自带 Xcode）
+- 步骤：`xcodebuild build`（Release、iphoneos SDK、`CODE_SIGNING_ALLOWED=NO` 无签名构建）→ 将 `.app` 放入 `Payload/` 打包为 `iOS-Explorer-unsigned.ipa` → 通过 `actions/upload-artifact` 上传构建产物（保留 30 天），正式发布时可把 IPA 附加到 GitHub Releases 供下载。
+
+### 本地构建（可选，需 Mac）
+
+```bash
+git clone https://github.com/yoyo520956/iOS-Explorer.git
+cd iOS-Explorer
+open iOSExplorer.xcodeproj   # 用 Xcode 15+ 打开，真机运行时在 Signing 中选择你的团队
+```
+
+工程双保险：仓库同时提供 `project.yml`（XcodeGen 配置）与已生成的 `iOSExplorer.xcodeproj`，CI 直接使用后者，不依赖额外工具。装有 XcodeGen 时可运行 `./generate-project.sh` 重新生成工程。
+
+## 安装说明（未签名 IPA）
+
+⚠️ **未签名 IPA 不能直接安装**，这是苹果的签名机制决定的。请任选一种自签方式：
+
+- **AltStore / SideStore**：用你的 Apple ID 自签安装（免费账号签名有效期 7 天，需定期刷新）；
+- **TrollStore（巨魔）**：仅支持特定 iOS 版本的设备，可实现近乎永久签名；
+- **自有开发者证书**：用 Apple 开发者账号证书重新签名后安装。
+
+## 目录结构
+
+```
+iOS-Camera-Explorer/
+├── README.md
+├── project.yml                        # XcodeGen 配置（双保险）
+├── generate-project.sh                # 可选：重新生成工程脚本
+├── .github/workflows/build-ipa.yml    # 云端构建未签名 IPA
+├── iOSExplorer.xcodeproj/             # 已生成的 Xcode 工程（含共享 Scheme）
+└── iOSExplorer/
+    ├── iOSExplorerApp.swift           # 应用入口
+    ├── ContentView.swift              # 五个中文标签页
+    ├── Info.plist                     # 中文应用名与中文权限文案
+    ├── Assets.xcassets/               # 图标与主题色
+    ├── Models/                        # FileItem、DeviceInfoItem 等模型
+    ├── Services/                      # DeviceInfoService / FileService / CameraService
+    ├── Utilities/Formatters.swift     # 容量、日期格式化
+    └── Views/
+        ├── Home/HomeView.swift
+        ├── Files/FileManagerView.swift
+        ├── Camera/CameraView.swift / PhotoGalleryView.swift
+        ├── Hardware/HardwareInfoView.swift
+        └── Settings/SettingsView.swift
+```
+
+## 验证状态说明
+
+本项目在 Linux 环境下完成开发与静态检查（plist 语法、工程文件结构、文件引用完整性、Swift 括号平衡粗检）。**受环境限制，未做 Xcode 真机 / 模拟器编译验证**；首次云端构建请以 GitHub Actions（macos-14）的实际结果为准，如有编译错误按日志修复即可。
